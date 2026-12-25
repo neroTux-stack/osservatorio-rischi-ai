@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-15-predicting-reward-hacking-in-rlvr-requires-accounting",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "subthemes": [
+    "reward-hacking"
+  ],
+  "title": "Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry",
+  "authors": "Tobias Steinbrecher, Florian E. Dorner, Fanny Yang",
+  "published": "2026-12-15",
+  "published_basis": "submitted",
+  "added": "2026-12-16",
+  "summary": {
+    "it": "Quando gli errori di un verificatore sono sistematici, le statistiche abituali non bastano a prevedere se il modello imparerà a sfruttarli. Gli autori lo dimostrano e propongono di simulare l'addestramento usando i gradienti del modello di partenza. Fino a 8 miliardi di parametri la previsione migliora in molti casi.",
+    "en": "When a verifier's errors are systematic, the usual statistics are not enough to predict whether the model will learn to exploit them. The authors prove this and propose simulating training with the gradients of the starting model. Up to 8 billion parameters the prediction improves in many cases."
+  },
+  "limits": {
+    "it": "Prove iniziali, su modelli piccoli.",
+    "en": "Initial evidence, on small models."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.24033",
+  "arxiv": "2612.24033"
+}

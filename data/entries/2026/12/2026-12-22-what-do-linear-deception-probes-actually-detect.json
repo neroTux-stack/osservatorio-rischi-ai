@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-22-what-do-linear-deception-probes-actually-detect",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "mitigation"
+  ],
+  "title": "What Do Linear Deception Probes Actually~Detect?",
+  "authors": "Bo Ni, Ngoc N. Tran, Ryan A. Rossi, Franck Dernoncourt et al.",
+  "published": "2026-12-22",
+  "published_basis": "submitted",
+  "added": "2026-12-23",
+  "summary": {
+    "it": "Le sonde più usate per scoprire l'inganno rilevano in realtà il ruolo che le istruzioni assegnano al modello, non se la risposta è falsa. Anche innocui giochi di ruolo le attivano. Costruirle confrontando risposte vere e false con le stesse istruzioni riduce il difetto e migliora quattro prove su cinque.",
+    "en": "The probes most used to detect deception actually pick up the role that instructions give the model, not whether the answer is false. Even harmless role play triggers them. Building them by comparing true and false answers under the same instructions reduces the flaw and improves four tests out of five."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.36358",
+  "arxiv": "2612.36358"
+}

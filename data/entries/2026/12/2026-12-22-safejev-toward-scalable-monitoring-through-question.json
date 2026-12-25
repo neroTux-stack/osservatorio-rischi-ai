@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-22-safejev-toward-scalable-monitoring-through-question",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+  "authors": "Hongjian Zhou, Sean Wu, Jinge Wu, Jaewon Lee et al.",
+  "published": "2026-12-22",
+  "published_basis": "submitted",
+  "added": "2026-12-23",
+  "summary": {
+    "it": "SafeJev-9B controlla più comportamenti insieme leggendo una sola volta le attivazioni di un modello. Su sei compiti ottiene un AUROC medio di 0,768 contro 0,692 di una sonda guidata da istruzioni. Il vantaggio viene quasi tutto da un solo compito, scoprire chi finge di non sapere; senza quello le medie si equivalgono.",
+    "en": "SafeJev-9B checks several behaviours at once by reading a model's activations a single time. On six tasks it reaches a mean AUROC of 0.768 against 0.692 for a prompted probe. Almost all the gain comes from one task, detecting denied knowledge; without it the averages are about equal."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.37326",
+  "arxiv": "2612.37326"
+}

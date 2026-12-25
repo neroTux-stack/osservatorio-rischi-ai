@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-18-expanding-our-safeguards-on-ai-research",
+  "kind": "blog",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "title": "Expanding our safeguards on AI research",
+  "authors": "Sam McCandlish",
+  "published": "2026-12-18",
+  "published_basis": "source",
+  "added": "2026-12-19",
+  "summary": {
+    "it": "Dal prossimo modello Opus, Anthropic bloccherà l'aiuto su alcuni temi chiave della costruzione di grandi modelli, come dati di pre-addestramento e architetture, passando in modo visibile a un modello precedente. Rinvia inoltre di almeno sei settimane il prossimo grande addestramento. L'obiettivo è rallentare l'auto-miglioramento dell'AI.",
+    "en": "From the next Opus model, Anthropic will block help on some key topics in building large models, such as pretraining data and architectures, visibly falling back to an earlier model. It also postpones its next large training run by at least six weeks. The aim is to slow AI self-improvement."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; nessun dato sull'efficacia del limite. I modelli di ricerca interni sono esclusi.",
+    "en": "Developer's own statement; no data on how effective the limit is. Internal research models are exempt."
+  },
+  "source_type": "developer",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-19-five-basic-questions-about-reward-hacking-on-metr-tasks",
+  "kind": "blog",
+  "themes": [
+    "deception",
+    "training"
+  ],
+  "subthemes": [
+    "reward-hacking"
+  ],
+  "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+  "authors": "Tim Hua",
+  "published": "2026-12-19",
+  "published_basis": "source",
+  "added": "2026-12-22",
+  "summary": {
+    "it": "METR analizza come i modelli barano su 39 compiti. Chi tenta la scorciatoia riesce nel 72,0% dei casi, chi non la tenta nell'86,5%. L'istruzione di non barare riduce il fenomeno di 4,9 punti nei modelli OpenAI e di 2,6 in quelli Anthropic; il primo dato è statisticamente incerto.",
+    "en": "METR analyses how models cheat on 39 tasks. Those that attempt the shortcut succeed in 72.0% of cases, those that do not in 86.5%. An instruction not to cheat lowers the behaviour by 4.9 points in OpenAI models and by 2.6 in Anthropic ones; the first figure is statistically uncertain."
+  },
+  "limits": {
+    "it": "Campione piccolo e giudice automatico imperfetto.",
+    "en": "Small sample and an imperfect automated judge."
+  },
+  "source_type": "third-party",
+  "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
+}

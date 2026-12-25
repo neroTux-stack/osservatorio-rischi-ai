@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-11-self-awareness-in-frontier-language-models",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "Self-Awareness in Frontier Language Models",
+  "authors": "Pengrui Han, Peiyang Song, Xueqiang Xu, Ge Liu et al.",
+  "published": "2026-12-11",
+  "published_basis": "submitted",
+  "added": "2026-12-14",
+  "summary": {
+    "it": "Un indice misura quanto 18 modelli di frontiera sanno prevedere il proprio comportamento, su 12 raccolte di dati e cinque tipi di comportamento. I modelli spesso indovinano la direzione delle differenze anche quando sbagliano i numeri. Chi prevede bene un comportamento tende a prevedere bene anche gli altri.",
+    "en": "An index measures how well 18 frontier models can predict their own behaviour, across 12 datasets and five types of behaviour. Models often get the direction of differences right even when their numbers are wrong. Those that predict one behaviour well tend to predict the others well too."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.18003",
+  "arxiv": "2612.18003"
+}

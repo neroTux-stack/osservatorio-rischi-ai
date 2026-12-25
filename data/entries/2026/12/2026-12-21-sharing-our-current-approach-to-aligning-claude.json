@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-21-sharing-our-current-approach-to-aligning-claude",
+  "kind": "blog",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "title": "Sharing our current approach to aligning Claude",
+  "authors": "Anthropic",
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "added": "2026-12-25",
+  "summary": {
+    "it": "Anthropic riassume come cerca di allineare Claude nelle varie fasi: filtro dei dati iniziali, esempi e apprendimento per rinforzo. Riconosce che le proprie valutazioni individuano meglio il disallineamento evidente di quello sottile.",
+    "en": "Anthropic summarises how it tries to align Claude at each stage: filtering of initial data, examples and reinforcement learning. It acknowledges that its evaluations catch overt misalignment better than subtle misalignment."
+  },
+  "limits": {
+    "it": "Nessun dato numerico; i rapporti tecnici collegati non sono stati letti.",
+    "en": "No numerical data; the linked technical reports were not read."
+  },
+  "source_type": "developer",
+  "url": "https://www.anthropic.com/research/aligning-claude"
+}

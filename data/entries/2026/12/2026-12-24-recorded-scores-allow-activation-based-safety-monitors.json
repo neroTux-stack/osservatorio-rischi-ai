@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-24-recorded-scores-allow-activation-based-safety-monitors",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
+  "authors": "Woo Seob Sim, Yu Rang Park",
+  "published": "2026-12-24",
+  "published_basis": "submitted",
+  "added": "2026-12-25",
+  "summary": {
+    "it": "I controlli basati sulle attivazioni vanno rifatti quando il modello viene aggiornato. ArcPort li ricostruisce usando solo le richieste registrate e i vecchi punteggi, senza il modello originale. Su 39 aggiornamenti di otto modelli rende come i metodi che richiedono più dati (AUROC 0,870), e meglio dopo modifiche che rimuovono i rifiuti (0,858 contro 0,809).",
+    "en": "Activation-based monitors have to be rebuilt when the model is updated. ArcPort rebuilds them using only logged prompts and old scores, without the original model. Across 39 updates of eight models it performs like methods that need more data (AUROC 0.870), and better after edits that remove refusals (0.858 against 0.809)."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.40172",
+  "arxiv": "2612.40172"
+}

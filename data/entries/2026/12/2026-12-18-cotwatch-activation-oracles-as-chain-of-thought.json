@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-18-cotwatch-activation-oracles-as-chain-of-thought",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+  "authors": "Danial Namazifard, Peter Schneider-Kamp, Lukas Galke Poech",
+  "published": "2026-12-18",
+  "published_basis": "submitted",
+  "added": "2026-12-21",
+  "summary": {
+    "it": "Modelli addestrati a rispondere a domande sulle attivazioni di un altro modello possono sorvegliarne il ragionamento. Il nuovo MonitorAO supera un controllo che legge lo stesso tratto di ragionamento scritto, ma non uno che lo legge per intero. La prova comprende sette compiti e quattro lingue oltre all'inglese.",
+    "en": "Models trained to answer questions about another model's activations can monitor its reasoning. The new MonitorAO beats a monitor that reads the same stretch of written reasoning, but not one that reads all of it. The benchmark covers seven tasks and four languages besides English."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.30946",
+  "arxiv": "2612.30946"
+}

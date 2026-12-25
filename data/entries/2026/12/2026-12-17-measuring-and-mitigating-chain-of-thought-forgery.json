@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-17-measuring-and-mitigating-chain-of-thought-forgery",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "misuse"
+  ],
+  "title": "Measuring and Mitigating Chain-of-Thought Forgery",
+  "authors": "Sanjay Kariyappa, G. Edward Suh",
+  "published": "2026-12-17",
+  "published_basis": "submitted",
+  "added": "2026-12-21",
+  "summary": {
+    "it": "Inserire in un documento testo che imita il ragionamento del modello può indurlo a violare le istruzioni. Il metodo proposto genera questi attacchi con successo oltre il 76% su sei modelli aperti. L'addestramento con gli stessi attacchi li riduce sotto il 12% su Gemma 4 12B-IT, e sotto lo 0,3% segnalando al modello chi parla.",
+    "en": "Placing text that imitates the model's own reasoning in a document can lead it to break its instructions. The proposed method generates such attacks with success above 76% on six open models. Training on the same attacks lowers them below 12% on Gemma 4 12B-IT, and below 0.3% when the model is also told who is speaking."
+  },
+  "limits": {
+    "it": "La difesa è misurata su un solo modello.",
+    "en": "The defence is measured on a single model."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.29723",
+  "arxiv": "2612.29723",
+  "score": 9
+}

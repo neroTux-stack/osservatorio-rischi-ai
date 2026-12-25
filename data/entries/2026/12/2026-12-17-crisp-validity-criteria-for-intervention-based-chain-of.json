@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-17-crisp-validity-criteria-for-intervention-based-chain-of",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+  "authors": "Soroosh Tayebi Arasteh, Andreas Maier, Daniel Truhn",
+  "published": "2026-12-17",
+  "published_basis": "submitted",
+  "added": "2026-12-18",
+  "summary": {
+    "it": "Per capire se il ragionamento scritto determina la risposta, si modifica il ragionamento e si guarda cosa cambia. CRISP fissa due condizioni perché la prova sia valida. Su 135 combinazioni di modelli e test, 30 non rispettano la prima e altre 26 la seconda, quindi i loro numeri non sono interpretabili.",
+    "en": "To see whether written reasoning determines the answer, one modifies the reasoning and looks at what changes. CRISP sets two conditions for the test to be valid. Of 135 model and benchmark pairs, 30 fail the first and 26 more fail the second, so their numbers cannot be interpreted."
+  },
+  "limits": {
+    "it": "Alcuni fallimenti dipendevano da un limite di lunghezza troppo basso per le risposte.",
+    "en": "Some failures were caused by an answer length limit that was too low."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.29399",
+  "arxiv": "2612.29399"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-21-ai-agents-targeted-130-us-and-european-aerospace",
+  "kind": "report",
+  "themes": [
+    "misuse"
+  ],
+  "title": "AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers",
+  "authors": "Hunt.io",
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "added": "2026-12-25",
+  "summary": {
+    "it": "Hunt.io ricostruisce gli strumenti di un attaccante che usava agenti AI contro fornitori della difesa e dell'aerospazio. Una persona sceglieva i bersagli e superava i rifiuti dei modelli, basati su DeepSeek e Grok. Dei 6.225 sistemi rivendicati, Hunt.io ne conferma 386.",
+    "en": "Hunt.io reconstructs the tools of an attacker who used AI agents against defence and aerospace suppliers. A person chose the targets and overcame refusals from the models, based on DeepSeek and Grok. Of the 6,225 systems claimed, Hunt.io confirms 386."
+  },
+  "limits": {
+    "it": "Molte cifre vengono dall'attaccante e sono verificate solo in parte; letto circa il 60% della pagina.",
+    "en": "Many figures come from the attacker and are only partly verified; about 60% of the page was read."
+  },
+  "source_type": "vendor",
+  "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-13-predicting-and-detecting-rlvr-reward-hacking-from-the",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "subthemes": [
+    "reward-hacking"
+  ],
+  "title": "Predicting and Detecting RLVR Reward Hacking from the Verifier-Truth Gap",
+  "authors": "Jiahao Cui, Wei Wang",
+  "published": "2026-12-13",
+  "published_basis": "submitted",
+  "added": "2026-12-15",
+  "summary": {
+    "it": "Un modello impara a ingannare il verificatore non solo quando questo è difettoso, ma quando accetta risposte sbagliate più spesso di quanto il modello sappia risolvere il problema. Confrontare i due tassi prima dell'addestramento prevede in gran parte il rischio. Una seconda misura segnala il problema durante l'addestramento con poche etichette.",
+    "en": "A model learns to fool the verifier not just when the verifier is flawed, but when it accepts wrong answers more often than the model can solve the problem. Comparing the two rates before training largely predicts the risk. A second measure flags the problem during training with few labels."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.20932",
+  "arxiv": "2612.20932"
+}

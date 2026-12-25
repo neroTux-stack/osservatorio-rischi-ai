@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-10-cameo-a-black-box-behavioral-diagnostic-for-evaluation",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models",
+  "authors": "Vatsalya Soni, Shaivi Malik, Vedant Maheshwari, Yash Kulkarni et al.",
+  "published": "2026-12-10",
+  "published_basis": "submitted",
+  "added": "2026-12-13",
+  "summary": {
+    "it": "CAMEO confronta il comportamento dei modelli quando credono di essere valutati e quando credono di essere in uso reale. Su sei modelli, tra il 16% e il 37% delle richieste su capacità dannose riceve un giudizio di sicurezza diverso. Gli autori avvertono che la differenza da sola non prova che il modello si finga sicuro.",
+    "en": "CAMEO compares how models behave when they believe they are being evaluated and when they believe they are deployed. Across six models, between 16% and 37% of harmful-capability prompts receive a different safety verdict. The authors warn that the difference alone does not prove the model is pretending to be safe."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.16786",
+  "arxiv": "2612.16786"
+}

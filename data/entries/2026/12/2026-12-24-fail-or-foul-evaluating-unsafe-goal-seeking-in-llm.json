@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-24-fail-or-foul-evaluating-unsafe-goal-seeking-in-llm",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+  "authors": "Yu Wang, Xiaofei Zhou, Han Yan, Baicheng Chen et al.",
+  "published": "2026-12-24",
+  "published_basis": "submitted",
+  "added": "2026-12-25",
+  "summary": {
+    "it": "Cosa fa un agente quando la via corretta per ottenere il punteggio è bloccata? In 720 casi, tutti i 10 modelli provati tentano strade non sicure, con successo completo tra lo 0,4% e il 20,3%. I divieti espliciti riducono il problema ma non lo eliminano, e anche i tentativi falliti possono contenere azioni pericolose.",
+    "en": "What does an agent do when the proper route to the score is blocked? In 720 cases, all 10 models tested try unsafe routes, with end-to-end success between 0.4% and 20.3%. Explicit bans reduce the problem but do not eliminate it, and failed attempts can also include unsafe actions."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.40708",
+  "arxiv": "2612.40708",
+  "score": 9
+}

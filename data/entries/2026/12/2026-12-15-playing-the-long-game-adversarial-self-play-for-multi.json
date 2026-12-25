@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-15-playing-the-long-game-adversarial-self-play-for-multi",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+  "authors": "Mickel Liu, Arman Zharmagambetov, Liwei Jiang, Jacqueline He et al.",
+  "published": "2026-12-15",
+  "published_basis": "submitted",
+  "added": "2026-12-16",
+  "summary": {
+    "it": "PARRY addestra insieme un attaccante e un difensore ricavati dallo stesso modello, su conversazioni a più turni. Contro un metodo d'attacco adattivo riduce i successi di 31-47 punti percentuali su tre modelli Qwen, senza peggiorare le capacità generali né le risposte a richieste innocue.",
+    "en": "PARRY jointly trains an attacker and a defender derived from the same model on multi-turn conversations. Against an adaptive attack method it lowers success by 31-47 percentage points on three Qwen models, without harming general capability or answers to harmless requests."
+  },
+  "limits": {
+    "it": "Misurato con un solo metodo d'attacco.",
+    "en": "Measured with a single attack method."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.23707",
+  "arxiv": "2612.23707"
+}

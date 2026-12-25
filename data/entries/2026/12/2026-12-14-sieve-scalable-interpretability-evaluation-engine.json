@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-14-sieve-scalable-interpretability-evaluation-engine",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+  "authors": "Jonathan F. Jao, Victoria R. Li, Yuxin Xie, Edward Sun et al.",
+  "published": "2026-12-14",
+  "published_basis": "submitted",
+  "added": "2026-12-16",
+  "summary": {
+    "it": "SIEVE è un'infrastruttura aperta per controllare modelli su larga scala: raccoglie conversazioni, estrae attivazioni e addestra sonde. In 84 giorni ha eseguito oltre tremila verifiche e addestrato più di ottomila sonde su 11 modelli. Una serie di 1.076 verifiche è terminata in 42,5 ore.",
+    "en": "SIEVE is open infrastructure for checking models at scale: it collects conversations, extracts activations and trains probes. Over 84 days it ran more than three thousand audits and trained over eight thousand probes on 11 models. One sweep of 1,076 audits finished in 42.5 hours."
+  },
+  "limits": {
+    "it": "Descrive uno strumento, non risultati di sicurezza.",
+    "en": "Describes a tool, not safety findings."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.24307",
+  "arxiv": "2612.24307"
+}

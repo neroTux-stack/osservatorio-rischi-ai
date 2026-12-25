@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-17-coordinating-ai-agent-emergency-shutdowns",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Coordinating AI Agent Emergency Shutdowns",
+  "authors": "Leon Staufer, Sam Boger, Oskar Galeev, Mick Yang et al.",
+  "published": "2026-12-17",
+  "published_basis": "submitted",
+  "added": "2026-12-18",
+  "summary": {
+    "it": "Spegnere un agente dannoso richiede che chi vede il danno possa avvisare chi ha il comando. Gli autori trovano che oggi manca questo collegamento e che le proposte di legge impongono l'interruttore ma non la comunicazione. Propongono canali di segnalazione riservati e un centro che raccolga le prove.",
+    "en": "Shutting down a harmful agent requires that those who see the harm can alert those in control. The authors find this link is missing today, and that legislative proposals require the switch but not the communication. They propose dedicated reporting channels and a clearinghouse that gathers evidence."
+  },
+  "limits": {
+    "it": "Proposta di governance senza esperimenti.",
+    "en": "Governance proposal without experiments."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.29291",
+  "arxiv": "2612.29291"
+}

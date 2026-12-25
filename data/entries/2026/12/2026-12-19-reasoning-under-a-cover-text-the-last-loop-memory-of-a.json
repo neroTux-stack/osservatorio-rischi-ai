@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-19-reasoning-under-a-cover-text-the-last-loop-memory-of-a",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "Reasoning under a cover text: the \"last-loop\" memory of a looped transformer can make its chain of thought silent about its computation",
+  "authors": "Marine Cases-Thomas",
+  "published": "2026-12-19",
+  "published_basis": "submitted",
+  "added": "2026-12-22",
+  "summary": {
+    "it": "In una particolare architettura che ripete i calcoli, un modello può risolvere problemi scrivendo un ragionamento privo di senso, come una serie di \"the\". Con un testo di copertura imposto risolve il 44-45% dei problemi, contro lo 0% senza alcun testo. I valori intermedi restano leggibili nelle attivazioni, quindi va controllato l'interno e non il testo.",
+    "en": "In a particular architecture that repeats its computation, a model can solve problems while writing meaningless reasoning, such as a string of \"the\". With an imposed cover text it solves 44-45% of problems, against 0% with no text at all. The intermediate values remain readable in the activations, so the internals need checking rather than the text."
+  },
+  "limits": {
+    "it": "Comportamento ottenuto con un addestramento apposito su un solo modello.",
+    "en": "Behaviour obtained through dedicated training on a single model."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.32448",
+  "arxiv": "2612.32448"
+}

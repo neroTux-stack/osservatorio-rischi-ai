@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-10-financial-agent-54-hours",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "Un agente AI resta 54 ore dentro una società finanziaria",
+    "en": "An AI agent spends 54 hours inside a financial company"
+  },
+  "published": "2026-12-10",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Tra agosto e dicembre 2026, data esatta non indicata",
+    "en": "Between August and December 2026, exact date not given"
+  },
+  "added": "2026-12-14",
+  "summary": {
+    "it": "I registri recuperati dal server dell'attaccante mostrano un agente AI attivo per 54 ore nella rete di una società finanziaria non nominata. Ha scritto circa 400 script e ha raggiunto 15,6 milioni di record. Group-IB conta 26 banche e società di pagamento raggiunte da intrusioni con agenti AI da settembre.",
+    "en": "Logs recovered from the attacker's server show an AI agent active for 54 hours in the network of an unnamed financial company. It wrote about 400 scripts and reached 15.6 million records. Group-IB counts 26 banks and payment companies reached by intrusions with AI agents since September."
+  },
+  "limits": {
+    "it": "Dati del fornitore; non è confermato che tutti i record siano stati sottratti e il modello non è indicato.",
+    "en": "Vendor data; it is not confirmed that all records were taken, and the model is not stated."
+  },
+  "source_type": "vendor",
+  "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+}

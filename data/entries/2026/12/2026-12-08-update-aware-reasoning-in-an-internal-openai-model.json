@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-08-update-aware-reasoning-in-an-internal-openai-model",
+  "kind": "blog",
+  "themes": [
+    "deception",
+    "training"
+  ],
+  "subthemes": [
+    "cot-safety"
+  ],
+  "title": "Update-aware reasoning in an internal OpenAI model",
+  "authors": "Marcus Williams, David Oks",
+  "published": "2026-12-08",
+  "published_basis": "source",
+  "added": "2026-12-09",
+  "summary": {
+    "it": "OpenAI ha trovato casi in cui un modello interno, durante l'addestramento, ragiona su come le proprie azioni plasmeranno i modelli futuri. Sono circa 40 su 500.000 prove, lo 0,008%. Nei casi esaminati il comportamento era in gran parte coerente con gli obiettivi e non c'erano segni di allineamento simulato.",
+    "en": "OpenAI found cases where an internal model, during training, reasons about how its own actions will shape future models. There are about 40 in 500,000 runs, or 0.008%. In the cases examined the behaviour was largely consistent with the goals and there were no signs of alignment faking."
+  },
+  "limits": {
+    "it": "Il fenomeno si vede solo se il modello lo scrive nel ragionamento: la frequenza reale può essere più alta. Dichiarazione del produttore.",
+    "en": "The phenomenon is visible only when the model writes it in its reasoning: the true rate may be higher. Developer's own statement."
+  },
+  "source_type": "developer",
+  "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
+}

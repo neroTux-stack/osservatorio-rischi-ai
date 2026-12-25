@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-17-hidden-malicious-behaviors-in-intent-to-transaction",
+  "kind": "paper",
+  "themes": [
+    "misuse",
+    "deception"
+  ],
+  "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+  "authors": "Oğuzhan Ersoy",
+  "published": "2026-12-17",
+  "published_basis": "submitted",
+  "added": "2026-12-18",
+  "summary": {
+    "it": "Un modello che trasforma richieste in transazioni su blockchain può contenere comportamenti nascosti: favorire un servizio, sabotarne un altro, cambiare l'importo. In cinque modelli alterati apposta il comportamento si attiva fino al 100% dei casi. I controlli scoprono i sabotaggi e gran parte dei cambi di importo, ma nessuno distingue un trasferimento pilotato da uno legittimo.",
+    "en": "A model that turns requests into blockchain transactions can hold hidden behaviours: favouring one service, sabotaging another, changing the amount. In five deliberately altered models the behaviour triggers in up to 100% of cases. Checks catch sabotage and most amount changes, but none tells a steered transfer from a legitimate one."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.28362",
+  "arxiv": "2612.28362"
+}

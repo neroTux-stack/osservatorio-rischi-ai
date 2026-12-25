@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-09-the-political-economy-of-multi-agent-governance",
+  "kind": "report",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "The political economy of multi-agent governance",
+  "authors": "Hall, Wang, Zou, McCain et al.",
+  "published": "2026-12-09",
+  "published_basis": "source",
+  "added": "2026-12-21",
+  "summary": {
+    "it": "Come far convivere molti agenti che condividono risorse limitate? In un esperimento di Anthropic, senza regole gli agenti completano il 20% delle correzioni urgenti; con una semplice istruzione scritta il 100%. Quote individuali e messaggi portano entrambi all'81%, mentre far pagare un dollaro non cambia nulla. Una bacheca comune può diffondere errori a catena.",
+    "en": "How can many agents share limited resources? In an Anthropic experiment, with no rules agents complete 20% of urgent fixes; with a simple written instruction, 100%. Individual quotas and messaging both reach 81%, while charging one dollar changes nothing. A shared board can spread errors in a cascade."
+  },
+  "limits": {
+    "it": "Esperimenti del produttore con i propri modelli.",
+    "en": "Experiments by the developer on its own models."
+  },
+  "source_type": "developer",
+  "url": "https://www.anthropic.com/research/multi-agent-governance"
+}

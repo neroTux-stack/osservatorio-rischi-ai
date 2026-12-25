@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-07-ai-containment-a-systems-security-perspective",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "AI Containment: A Systems Security Perspective",
+  "authors": "Meenatchi Sundaram Muthu Selva Annamalai, Jonas Guan, Tom Blanchard, Guozhen Ding et al.",
+  "published": "2026-12-07",
+  "published_basis": "submitted",
+  "added": "2026-12-09",
+  "summary": {
+    "it": "Analisi delle cause di diversi incidenti informatici provocati da agenti AI. Gli autori sostengono che allineamento e sandbox non bastano e propongono un sistema di contenimento che unisce politiche, meccanismi tecnici e procedure umane.",
+    "en": "An analysis of what caused several cybersecurity incidents involving AI agents. The authors argue that alignment and sandboxing are not enough and propose a containment system combining policies, technical mechanisms and human procedures."
+  },
+  "limits": {
+    "it": "Proposta progettuale, senza sperimentazione riportata nell'abstract.",
+    "en": "Design proposal; the abstract reports no experiments."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.10171",
+  "arxiv": "2612.10171"
+}

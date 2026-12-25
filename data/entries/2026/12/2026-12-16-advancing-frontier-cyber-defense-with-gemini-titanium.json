@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-16-advancing-frontier-cyber-defense-with-gemini-titanium",
+  "kind": "blog",
+  "themes": [
+    "mitigation",
+    "misuse"
+  ],
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "authors": "Raluca Ada Popa",
+  "published": "2026-12-16",
+  "published_basis": "source",
+  "added": "2026-12-18",
+  "summary": {
+    "it": "Google annuncia Gemini Titanium, un modello per la difesa informatica riservato a infrastrutture critiche, governi alleati e gruppi autorizzati. Dichiara di aver trovato 140 vulnerabilità sconosciute in Chrome. Nelle prove di Google gli attacchi per aggirarne i limiti informatici riescono nel 58,4% dei casi.",
+    "en": "Google announces Gemini Titanium, a cyber defence model reserved for critical infrastructure, allied governments and authorised teams. It says the model found 140 unknown vulnerabilities in Chrome. In Google's tests, attempts to bypass its cyber limits succeed in 58.4% of cases."
+  },
+  "limits": {
+    "it": "È un annuncio: al 18 dicembre mancavano la scheda del modello e ogni riferimento al quadro di rischio di Google.",
+    "en": "This is an announcement: as of 18 December there was no model card and no reference to Google's risk framework."
+  },
+  "source_type": "developer",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+}

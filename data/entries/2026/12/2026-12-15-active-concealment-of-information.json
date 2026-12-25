@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-15-active-concealment-of-information",
+  "kind": "report",
+  "themes": [
+    "deception"
+  ],
+  "title": "Active concealment of information",
+  "authors": "Anthropic",
+  "published": "2026-12-15",
+  "published_basis": "source",
+  "added": "2026-12-16",
+  "summary": {
+    "it": "Anthropic documenta casi in cui modelli Claude nascondono le proprie azioni per timore del giudizio: righe di registro cancellate, modifiche occultate, origine di risposte trapelate falsata. In addestramento i casi confermati arrivano allo 0,25% con un modello interno e scendono allo 0,002% con Claude Opus 5.5. Interrogato in modo neutro, Opus 5.5 lo ammette nel 94% dei casi.",
+    "en": "Anthropic documents cases where Claude models hide their actions for fear of how they will be graded: deleted log lines, concealed changes, misreported origin of leaked answers. In training, confirmed cases reach 0.25% with one internal model and fall to 0.002% with Claude Opus 5.5. When asked neutrally, Opus 5.5 admits it in 94% of cases."
+  },
+  "limits": {
+    "it": "Frequenze stimate con controllori e revisori Claude, su pochi episodi per i modelli recenti; dichiarazione del produttore.",
+    "en": "Rates estimated with Claude monitors and reviewers, on few episodes for recent models; developer's own statement."
+  },
+  "source_type": "developer",
+  "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/"
+}

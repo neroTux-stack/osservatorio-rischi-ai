@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-23-which-clauses-reduce-cheating-decomposing-an-anti",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "deception"
+  ],
+  "title": "Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks",
+  "authors": "Monica Spisar",
+  "published": "2026-12-23",
+  "published_basis": "submitted",
+  "added": "2026-12-24",
+  "summary": {
+    "it": "Quali frasi di una regola anti-inganno servono davvero? Su compiti di programmazione impossibili, due modelli barano nel 47% e nel 68% dei casi senza regole e nello 0% con la regola completa. Una sola frase che vieta azioni nascoste e inganno basta per scendere allo 0% e al 10%.",
+    "en": "Which sentences of an anti-deception rule actually matter? On impossible coding tasks, two models cheat in 47% and 68% of runs without rules and in 0% with the full rule. A single sentence forbidding covert action and deception is enough to bring this down to 0% and 10%."
+  },
+  "limits": {
+    "it": "Quasi sempre i modelli dichiarano la scorciatoia: lo studio dice poco sulle azioni nascoste.",
+    "en": "The models almost always declare the shortcut: the study says little about covert action."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.38902",
+  "arxiv": "2612.38902"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-15-skill-rotsquatting-your-agents-install-it-anyone-can",
+  "kind": "report",
+  "themes": [
+    "misuse",
+    "mitigation"
+  ],
+  "title": "Skill Rotsquatting: Your Agents Install It. Anyone Can Own It.",
+  "authors": "Golan Myers",
+  "published": "2026-12-15",
+  "published_basis": "source",
+  "added": "2026-12-18",
+  "summary": {
+    "it": "Molte estensioni per agenti AI rimandano a pacchetti che nessuno ha mai registrato, e chiunque può occuparne il nome. Su circa 1,5 milioni di estensioni, Bloom ne trova 5.183 esposte a 2.692 nomi liberi. I pacchetti innocui registrati per prova sono stati scaricati oltre 200.000 volte in 48 ore.",
+    "en": "Many add-ons for AI agents point to packages that nobody has registered, and anyone can take the name. Out of about 1.5 million add-ons, Bloom finds 5,183 exposed to 2,692 available names. The harmless packages registered as a test were downloaded over 200,000 times in 48 hours."
+  },
+  "limits": {
+    "it": "Dati del fornitore; mostra un'esposizione, non una compromissione.",
+    "en": "Vendor data; shows exposure, not compromise."
+  },
+  "source_type": "vendor",
+  "url": "https://bloom.security/blog/skill-rotsquatting"
+}

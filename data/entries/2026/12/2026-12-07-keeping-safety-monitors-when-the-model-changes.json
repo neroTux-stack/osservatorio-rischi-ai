@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-07-keeping-safety-monitors-when-the-model-changes",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Keeping Safety Monitors When the Model Changes",
+  "authors": "Antonio-Gabriel Chacón Menke, Marcos Galván-López",
+  "published": "2026-12-07",
+  "published_basis": "submitted",
+  "added": "2026-12-09",
+  "summary": {
+    "it": "I rilevatori che leggono le attivazioni interne funzionano solo sul modello per cui sono stati addestrati. Una semplice regressione, costruita su poche centinaia di conversazioni comuni, li trasferisce a un nuovo modello perdendo in media circa 0,02 punti di AUROC rispetto a rifarli da zero. La prova copre otto modelli e sette comportamenti.",
+    "en": "Detectors that read internal activations only work on the model they were trained on. A simple regression, built on a few hundred ordinary chats, moves them to a new model losing on average about 0.02 AUROC compared with retraining from scratch. The test covers eight models and seven behaviours."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.11554",
+  "arxiv": "2612.11554"
+}

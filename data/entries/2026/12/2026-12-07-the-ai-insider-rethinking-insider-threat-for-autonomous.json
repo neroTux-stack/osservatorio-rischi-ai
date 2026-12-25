@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-07-the-ai-insider-rethinking-insider-threat-for-autonomous",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "The AI Insider: Rethinking Insider Threat for Autonomous Agents",
+  "authors": "A. Marrero Cabrera",
+  "published": "2026-12-07",
+  "published_basis": "source",
+  "added": "2026-12-08",
+  "summary": {
+    "it": "Saggio che applica agli agenti AI lo schema usato per le minacce interne: motivo, opportunità e capacità. Sostiene che i limiti vadano imposti dall'architettura, con privilegi minimi, approvazioni e controlli, e non dalle istruzioni al modello.",
+    "en": "A position paper that applies to AI agents the framework used for insider threats: motive, opportunity and capability. It argues that limits should be imposed by the architecture, through least privilege, approvals and monitoring, not by instructions to the model."
+  },
+  "limits": {
+    "it": "Nessun dato empirico nuovo; la simulazione usa parametri inventati, come dichiarato.",
+    "en": "No new empirical data; the simulation uses invented parameters, as stated."
+  },
+  "source_type": "research",
+  "url": "https://www.alphaxiv.org/abs/2612.ai-insider-autonomous-agent-threats"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-23-resource-cloaking-injecting-content-to-trigger",
+  "kind": "paper",
+  "themes": [
+    "misuse"
+  ],
+  "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+  "authors": "Abhishek Mishra",
+  "published": "2026-12-23",
+  "published_basis": "submitted",
+  "added": "2026-12-24",
+  "summary": {
+    "it": "Chi pubblica una risorsa può inserirvi contenuti che fanno scattare le protezioni dei modelli, impedendo agli agenti di analizzarla. Su dieci compiti di riparazione di vulnerabilità, i modelli più avanzati ne risentono di più: il calo delle consegne è dello 0% per Haiku 5.5 e del 37,04% per Fable 5.2.",
+    "en": "Whoever publishes a resource can add content that triggers model safeguards, preventing agents from analysing it. On ten vulnerability repair tasks, more advanced models are affected more: the drop in submissions is 0% for Haiku 5.5 and 37.04% for Fable 5.2."
+  },
+  "limits": {
+    "it": "Solo dieci compiti e sei modelli di due fornitori.",
+    "en": "Only ten tasks and six models from two providers."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.39062",
+  "arxiv": "2612.39062"
+}

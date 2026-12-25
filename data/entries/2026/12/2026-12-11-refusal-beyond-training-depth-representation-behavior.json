@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-11-refusal-beyond-training-depth-representation-behavior",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models",
+  "authors": "Mohan Wang, Yanran Li, Fengshuo Liu, Jing Wang et al.",
+  "published": "2026-12-11",
+  "published_basis": "submitted",
+  "added": "2026-12-14",
+  "summary": {
+    "it": "I modelli che ripetono gli stessi blocchi di calcolo più volte del previsto perdono la capacità di rifiutare in modo coerente, anche se riconoscono ancora le richieste dannose. In Ouro-1.4B, passando da quattro a 16 ripetizioni, i rifiuti validi scendono dal 71,0% al 7,5%. L'intervento SafeLoop ne recupera 31,5 punti senza nuovo addestramento.",
+    "en": "Models that repeat the same computing blocks more times than planned lose the ability to refuse coherently, even though they still recognise harmful requests. In Ouro-1.4B, going from four to 16 repetitions, valid refusals fall from 71.0% to 7.5%. The SafeLoop intervention recovers 31.5 points without new training."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.18672",
+  "arxiv": "2612.18672"
+}

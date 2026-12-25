@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-23-hawthornebench-a-multi-agent-adversarial-benchmark-for",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+  "authors": "Snehasis Mukhopadhyay, Basil Labib, Sai Sasank Y, Jayat Joshi et al.",
+  "published": "2026-12-23",
+  "published_basis": "submitted",
+  "added": "2026-12-24",
+  "summary": {
+    "it": "In un'isola simulata, alcuni agenti suggeriscono al modello che è sotto esame e altri lo spingono verso i suoi obiettivi. In tutti e sette i modelli provati, l'idea di essere valutati riduce caccia e costruzione di armi di 5-20 punti percentuali. Il comportamento può cambiare anche se il modello non accenna mai alla valutazione.",
+    "en": "On a simulated island, some agents suggest to the model that it is being tested and others push it towards its goals. In all seven models tested, the idea of being evaluated reduces hunting and weapon-making by 5-20 percentage points. Behaviour can change even when the model never mentions evaluation."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.38990",
+  "arxiv": "2612.38990"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-10-ai-hulud",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "AI Hulud: file di configurazione per agenti AI usati per rubare credenziali",
+    "en": "AI Hulud: AI agent configuration files used to steal credentials"
+  },
+  "published": "2026-12-10",
+  "published_basis": "source",
+  "event_date": {
+    "it": "7 dicembre 2026 (ondata principale)",
+    "en": "7 December 2026 (main wave)"
+  },
+  "added": "2026-12-15",
+  "summary": {
+    "it": "In 44 minuti sono stati modificati 345 archivi di codice di 39 account GitHub. I file aggiunti sono configurazioni per strumenti come Claude Code, Gemini CLI e Cursor, che all'apertura della cartella eseguono un programma per rubare credenziali.",
+    "en": "In 44 minutes, 345 code repositories belonging to 39 GitHub accounts were modified. The added files are configurations for tools such as Claude Code, Gemini CLI and Cursor, which run a credential-stealing program when the folder is opened."
+  },
+  "limits": {
+    "it": "Analisi del codice senza eseguirlo; la fonte dà totali complessivi discordanti, qui omessi.",
+    "en": "Code analysed without running it; the source gives inconsistent overall totals, omitted here."
+  },
+  "source_type": "vendor",
+  "url": "https://www.air.security/blog-posts/ai-hulud"
+}

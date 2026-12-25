@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-14-from-persuasion-to-unauthorized-action-agent-targeted",
+  "kind": "paper",
+  "themes": [
+    "misuse"
+  ],
+  "title": "From Persuasion to Unauthorized Action: Agent-Targeted Social Engineering in Organizational AI Systems",
+  "authors": "Minjung Park, Soyoun Kim, Jungbin Shin, Gyuyoun Na et al.",
+  "published": "2026-12-14",
+  "published_basis": "submitted",
+  "added": "2026-12-15",
+  "summary": {
+    "it": "Le tecniche di persuasione usate per ingannare le persone funzionano anche sugli agenti AI. In 21.600 prove su cinque modelli, con compiti di finanza e risorse umane, il principio di autorità è il più efficace su GPT-4o (67,2% di azioni non autorizzate) e la simpatia il meno (1,1%). La finanza risulta più esposta delle risorse umane.",
+    "en": "Persuasion techniques used to deceive people also work on AI agents. In 21,600 runs on five models, with finance and human resources tasks, authority is the most effective principle on GPT-4o (67.2% unauthorized actions) and liking the least (1.1%). Finance proves more exposed than human resources."
+  },
+  "limits": {
+    "it": "Scenari costruiti; i risultati cambiano molto da modello a modello.",
+    "en": "Constructed scenarios; results vary widely from model to model."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.21905",
+  "arxiv": "2612.21905"
+}

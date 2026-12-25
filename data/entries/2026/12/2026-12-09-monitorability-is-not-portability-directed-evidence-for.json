@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-09-monitorability-is-not-portability-directed-evidence-for",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse",
+  "authors": "Zhuang Qiang Bok, Zhongtian Sun",
+  "published": "2026-12-09",
+  "published_basis": "submitted",
+  "added": "2026-12-10",
+  "summary": {
+    "it": "Un sistema di controllo affidabile su un agente può diventare inutile su un altro, o perfino scambiare comportamenti sicuri per dannosi. Né un modello più capace né un ambiente simile garantiscono che funzioni. Provarlo direttamente su un massimo di 20 esempi etichettati è più affidabile delle previsioni statistiche complesse.",
+    "en": "A monitor that is reliable on one agent can become useless on another, or even mistake safe behaviour for harmful behaviour. Neither a more capable model nor a similar environment guarantees that it will work. Testing it directly on up to 20 labelled examples is more reliable than complex statistical prediction."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.14846",
+  "arxiv": "2612.14846"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-14-deepseek-v4-1-flash-1214",
+  "kind": "system-card",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "DeepSeek-V4.1-Flash-1214",
+  "authors": "DeepSeek-AI",
+  "published": "2026-12-14",
+  "published_basis": "source",
+  "added": "2026-12-17",
+  "summary": {
+    "it": "Scheda di un modello a pesi aperti di DeepSeek pensato per compiti da agente. Riporta solo prestazioni e istruzioni d'uso. Non contiene informazioni su rischi, protezioni o valutazioni esterne: è registrata qui proprio per questa assenza.",
+    "en": "Card for an open-weight DeepSeek model aimed at agent tasks. It reports only performance and usage instructions. It contains no information on risks, safeguards or external evaluations: it is recorded here precisely because of that absence."
+  },
+  "limits": {
+    "it": "Nessun contenuto di sicurezza.",
+    "en": "No safety content."
+  },
+  "source_type": "developer",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-16-gemini-live-duplex-1-model-card",
+  "kind": "system-card",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Gemini Live Duplex 1 - Model Card",
+  "authors": "Google DeepMind",
+  "published": "2026-12-16",
+  "published_basis": "source",
+  "added": "2026-12-17",
+  "summary": {
+    "it": "Scheda di Gemini Live Duplex 1, modello che ascolta e parla allo stesso tempo. Come per Gemini Live 1, le valutazioni di rischio sono ereditate da modelli precedenti e nessuna soglia critica risulta raggiunta.",
+    "en": "Card for Gemini Live Duplex 1, a model that listens and speaks at the same time. As with Gemini Live 1, risk evaluations are inherited from earlier models and no critical threshold is reported as reached."
+  },
+  "limits": {
+    "it": "Nessuna valutazione di allineamento.",
+    "en": "No alignment evaluation."
+  },
+  "source_type": "developer",
+  "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/"
+}

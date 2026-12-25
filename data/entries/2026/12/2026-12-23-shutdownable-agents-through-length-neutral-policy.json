@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-23-shutdownable-agents-through-length-neutral-policy",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "training"
+  ],
+  "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+  "authors": "Alec Harris, Leo Richter, Elliott Thornley",
+  "published": "2026-12-23",
+  "published_basis": "submitted",
+  "added": "2026-12-24",
+  "summary": {
+    "it": "LNPO addestra gli agenti a essere indifferenti alla durata del proprio compito, così da non opporsi allo spegnimento. In ambienti a griglia la resistenza cala del 42-76% senza perdere prestazioni. Con due modelli linguistici funziona su giochi e problemi matematici, ma non quando si chiede loro apertamente se si opporrebbero.",
+    "en": "LNPO trains agents to be indifferent to how long their task lasts, so that they do not resist shutdown. In gridworlds resistance falls by 42-76% with no loss of performance. With two language models it works on games and maths problems, but not when they are asked openly whether they would resist."
+  },
+  "limits": {
+    "it": "Ambienti molto semplificati e modelli da 7 miliardi di parametri.",
+    "en": "Highly simplified environments and 7-billion-parameter models."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.39056",
+  "arxiv": "2612.39056",
+  "score": 9
+}

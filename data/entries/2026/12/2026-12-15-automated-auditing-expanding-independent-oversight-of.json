@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-15-automated-auditing-expanding-independent-oversight-of",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "ethics"
+  ],
+  "subthemes": [
+    "power-concentration"
+  ],
+  "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+  "authors": "Joshua C. Yang, Catherine Ge-Wang, Addie Foote, Alejandro Tlaie Boria et al.",
+  "published": "2026-12-15",
+  "published_basis": "submitted",
+  "added": "2026-12-16",
+  "summary": {
+    "it": "Gli autori propongono che agenti AI aiutino revisori umani indipendenti a controllare le aziende di frontiera dall'interno. Indicano cinque requisiti minimi: registri completi e non alterabili, accesso protetto alle prove, revisori AI affidabili, risultati verificabili e indipendenza dall'azienda controllata. Discutono anche i rischi, tra cui le false rassicurazioni.",
+    "en": "The authors propose that AI agents help independent human auditors examine frontier companies from the inside. They set out five minimum requirements: complete, tamper-evident logs, protected access to evidence, reliable AI auditors, reviewable findings and independence from the audited company. They also discuss the risks, including false assurance."
+  },
+  "limits": {
+    "it": "Proposta di metodo; diversi autori lavorano nelle aziende interessate.",
+    "en": "Methodological proposal; several authors work at the companies concerned."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.23541",
+  "arxiv": "2612.23541"
+}

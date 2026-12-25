@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-15-an-empirical-study-of-the-nuances-in-probe-design-for",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "title": "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL",
+  "authors": "Siddharth Gadepalli, Lan Dinh, Arnav Mahajan",
+  "published": "2026-12-15",
+  "published_basis": "submitted",
+  "added": "2026-12-16",
+  "summary": {
+    "it": "Sonde che leggono le attivazioni possono penalizzare lo sfruttamento delle ricompense durante l'addestramento, ma conta su quali dati sono state costruite. In 144 prove, le 48 con sonde ricavate dallo stesso compito finiscono con tassi di scorrettezza tra 9,1% e 38,5%; tra le 96 con testi generici, 50 falliscono. Una sonda più complessa non fa meglio di una semplice.",
+    "en": "Probes that read activations can penalise reward hacking during training, but it matters which data they were built on. In 144 runs, the 48 with probes derived from the same task end with hack rates between 9.1% and 38.5%; of the 96 using generic text, 50 fail. A more complex probe does no better than a simple one."
+  },
+  "limits": {
+    "it": "Un solo ambiente di prova.",
+    "en": "A single test environment."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.23605",
+  "arxiv": "2612.23605"
+}

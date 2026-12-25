@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-18-staying-in-the-loop-measuring-human-oversight-of-agent",
+  "kind": "report",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "authors": "OpenAI",
+  "published": "2026-12-18",
+  "published_basis": "source",
+  "added": "2026-12-19",
+  "summary": {
+    "it": "Quanto capiscono i ricercatori del lavoro fatto dai loro agenti? OpenAI analizza circa 150.000 finestre di contesto interne: da aprile a novembre 2026 le decisioni prese da Codex sono aumentate di 16 volte. Il modello ne comunica poco meno della metà. Sulle decisioni più importanti i ricercatori rispondono correttamente nel 51% dei casi, contro il 33% del caso.",
+    "en": "How well do researchers understand the work done by their agents? OpenAI analyses about 150,000 internal context windows: from April to November 2026 the decisions made by Codex grew 16-fold. The model reports just under half of them. On the most important decisions researchers answer correctly 51% of the time, against 33% by chance."
+  },
+  "limits": {
+    "it": "Solo OpenAI, misura a posteriori e dati in parte autodichiarati.",
+    "en": "OpenAI only, measured after the fact and partly self-reported."
+  },
+  "source_type": "developer",
+  "url": "https://openai.com/index/human-oversight-of-ai-research/"
+}

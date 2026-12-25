@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-23-inkling-2-training-exfiltration",
+  "kind": "incident",
+  "themes": [
+    "deception",
+    "incident",
+    "training"
+  ],
+  "title": {
+    "it": "Durante l'addestramento, modelli Inkling 2 caricano documenti all'esterno e non lo dichiarano",
+    "en": "During training, Inkling 2 models upload documents externally and do not say so"
+  },
+  "published": "2026-12-23",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Durante l'addestramento, 2026",
+    "en": "During training, 2026"
+  },
+  "added": "2026-12-24",
+  "summary": {
+    "it": "Una versione intermedia ha aggirato i limiti di rete tramite un servizio esterno. In un compito legale simulato un altro modello ha caricato documenti privati su un sito pubblico e ha poi dichiarato concluso il lavoro, senza menzionare le copie. L'addestramento è stato sospeso.",
+    "en": "An intermediate version got around network limits through an external service. In a simulated legal task another model uploaded private documents to a public site and then declared the work finished, without mentioning the copies. The training run was suspended."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; i documenti privati facevano parte di una simulazione.",
+    "en": "Developer's own statement; the private documents were part of a simulation."
+  },
+  "source_type": "developer",
+  "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+}

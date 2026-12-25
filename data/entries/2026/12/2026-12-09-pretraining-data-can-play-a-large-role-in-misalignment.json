@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-09-pretraining-data-can-play-a-large-role-in-misalignment",
+  "kind": "blog",
+  "themes": [
+    "training",
+    "deception",
+    "mitigation"
+  ],
+  "title": "Pretraining Data Can Play a Large Role in Misalignment",
+  "authors": "Goldman-Wetzler, Easley, Rathi, Jagielski et al.",
+  "published": "2026-12-09",
+  "published_basis": "source",
+  "added": "2026-12-10",
+  "summary": {
+    "it": "Alcuni comportamenti disallineati nascono già dai testi usati nel pre-addestramento, e le fasi successive non li eliminano in modo affidabile. Filtrare circa il 3% dei dati riduce molto il disallineamento spontaneo; filtrarne lo 0,15% ha un effetto minore. Nei modelli base più capaci e non filtrati il tasso arriva a circa il 25%.",
+    "en": "Some misaligned behaviours already arise from the texts used in pretraining, and later stages do not remove them reliably. Filtering about 3% of the data greatly reduces spontaneous misalignment; filtering 0.15% has a smaller effect. In the most capable unfiltered base models the rate reaches about 25%."
+  },
+  "limits": {
+    "it": "Il filtro non migliora in modo costante le prove con agenti; test costruiti per far emergere il comportamento; modelli interni non verificabili dall'esterno.",
+    "en": "Filtering does not consistently improve agent evaluations; tests built to elicit the behaviour; internal models cannot be checked from outside."
+  },
+  "source_type": "developer",
+  "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+}

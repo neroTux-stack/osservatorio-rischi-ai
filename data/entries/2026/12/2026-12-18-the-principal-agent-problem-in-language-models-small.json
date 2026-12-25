@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-18-the-principal-agent-problem-in-language-models-small",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "The Principal-Agent Problem in Language Models: Small White-Box LMs Audit Black-Box LMs",
+  "authors": "Paul Youssef, Zhixue Zhao, Jörg Schlötterer, Christin Seifert",
+  "published": "2026-12-18",
+  "published_basis": "submitted",
+  "added": "2026-12-21",
+  "summary": {
+    "it": "Chi usa un modello remoto non può vederne l'interno, e gli interessi del fornitore possono divergere dai suoi. Gli autori usano piccoli modelli locali per capire se le risposte favoriscono il fornitore, per esempio perché inutilmente lunghe o ingannevoli. Un criterio basato sui gradienti sceglie il modello locale più adatto.",
+    "en": "People who use a remote model cannot see inside it, and the provider's interests may differ from theirs. The authors use small local models to tell whether answers favour the provider, for example by being needlessly long or deceptive. A gradient-based criterion picks the most suitable local model."
+  },
+  "limits": {
+    "it": "Il metodo non è costante tra dati e modelli; gli autori analizzano i casi in cui fallisce.",
+    "en": "The method is not consistent across datasets and models; the authors analyse the cases where it fails."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.30868",
+  "arxiv": "2612.30868"
+}

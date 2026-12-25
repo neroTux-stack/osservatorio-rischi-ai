@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-22-ivanti-storm-3429",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "Ivanti sospende un servizio cloud dopo un attacco automatizzato con strumenti AI",
+    "en": "Ivanti suspends a cloud service after an automated attack with AI tools"
+  },
+  "published": "2026-12-22",
+  "published_basis": "source",
+  "event_date": {
+    "it": "18–21 dicembre 2026",
+    "en": "18–21 December 2026"
+  },
+  "added": "2026-12-23",
+  "summary": {
+    "it": "Credenziali di integrazione dei clienti di Ivanti sono state usate per entrare nei loro sistemi Microsoft 365, mappare le organizzazioni e cercare nelle caselle di posta. Microsoft ritiene che l'attacco sia stato automatizzato da un sistema ad agenti; Ivanti cita strumenti AI che comprendono almeno ARTEX. L'azienda ha sospeso il servizio cloud colpito.",
+    "en": "Integration credentials of Ivanti customers were used to enter their Microsoft 365 systems, map the organisations and search mailboxes. Microsoft assesses that an agent-based system automated the attack; Ivanti cites AI tools including at least ARTEX. The company suspended the affected cloud service."
+  },
+  "limits": {
+    "it": "Indagine in corso; il modello AI non è indicato.",
+    "en": "Investigation ongoing; the AI model is not stated."
+  },
+  "source_type": "vendor",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access"
+}

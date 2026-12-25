@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-08-keyholebench-reducing-evaluation-awareness-with-least",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "mitigation"
+  ],
+  "title": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
+  "authors": "Jason Kao",
+  "published": "2026-12-08",
+  "published_basis": "submitted",
+  "added": "2026-12-13",
+  "summary": {
+    "it": "Per evitare che un agente capisca di essere sotto esame, KeyholeBench gli nega l'accesso agli indizi con permessi minimi. In 1.644 prove su sette modelli, un indizio visibile porta la consapevolezza dichiarata dal 4-6% al 69-94%; negarne l'accesso la riduce all'11-29%.",
+    "en": "To keep an agent from realising it is being tested, KeyholeBench denies it access to the clues through minimal permissions. In 1,644 runs on seven models, a visible clue raises stated awareness from 4-6% to 69-94%; denying access lowers it to 11-29%."
+  },
+  "limits": {
+    "it": "Conta solo la consapevolezza espressa a parole; in due casi il beneficio è quasi assente.",
+    "en": "Only awareness expressed in words is counted; in two cases there is almost no benefit."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.13308",
+  "arxiv": "2612.13308"
+}

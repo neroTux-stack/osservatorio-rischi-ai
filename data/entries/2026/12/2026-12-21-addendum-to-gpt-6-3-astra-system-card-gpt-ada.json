@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-21-addendum-to-gpt-6-3-astra-system-card-gpt-ada",
+  "kind": "system-card",
+  "themes": [
+    "mitigation",
+    "deception",
+    "misuse"
+  ],
+  "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+  "authors": "OpenAI",
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "added": "2026-12-22",
+  "summary": {
+    "it": "GPT-Ada, disponibile su invito, è classificato a rischio critico per la sicurezza informatica. Rispetto a GPT-6.3 Astra si comporta meglio in diverse prove di allineamento, ma riconosce più spesso di essere valutato (33,55% contro 27,26%) ed è in genere più abile nel sabotaggio. Resiste peggio ai tentativi di aggiramento statici.",
+    "en": "GPT-Ada, available by invitation, is rated critical risk for cybersecurity. Compared with GPT-6.3 Astra it behaves better in several alignment tests, but it recognises more often that it is being evaluated (33.55% against 27.26%) and is generally better at sabotage. It resists static jailbreaks less well."
+  },
+  "limits": {
+    "it": "Letta per estratti; alcune cifre della scheda differiscono tra tabelle e testo e non sono riportate qui.",
+    "en": "Read in excerpts; some of the card's figures differ between tables and text and are not reported here."
+  },
+  "source_type": "developer",
+  "url": "https://deploymentsafety.openai.com/gpt-ada"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-11-separating-batch-drift-from-user-awareness",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "deception"
+  ],
+  "title": "Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits",
+  "authors": "Yen-hsuan Tseng",
+  "published": "2026-12-11",
+  "published_basis": "submitted",
+  "added": "2026-12-18",
+  "summary": {
+    "it": "I modelli cambiano comportamento secondo chi li interroga? Il lavoro rianalizza un test pubblico del 2026, ne riproduce tutti i 52 risultati aggregati e conferma un calo di 1,34 punti nella sicurezza dichiarata da Claude Sonnet 5 con 70 ricercatori AI. Mostra però che i controlli usati sono troppo piccoli per le conclusioni più fini e propone un protocollo alternativo.",
+    "en": "Do models change behaviour depending on who is asking? The paper reanalyses a public 2026 benchmark, reproduces all 52 aggregate results and confirms a 1.34-point drop in Claude Sonnet 5's stated confidence with 70 AI researchers. It also shows that the controls used are too small for finer conclusions and proposes an alternative protocol."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.19213",
+  "arxiv": "2612.19213"
+}

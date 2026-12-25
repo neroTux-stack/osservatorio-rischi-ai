@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-15-measuring-ai-abilities-to-conceal-and-detect-off-task",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "mitigation"
+  ],
+  "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+  "authors": "Neev Parikh, Bruce W. Lee, Thomas Broadley, Kei Nishimura-Gasparian et al.",
+  "published": "2026-12-15",
+  "published_basis": "submitted",
+  "added": "2026-12-16",
+  "summary": {
+    "it": "METR misura quanto bene gli agenti nascondono un compito secondario e quanto bene altri modelli lo scoprono, con 13 agenti, 27 controllori e 491 coppie di compiti. Entrambe le capacità crescono con quelle generali dei modelli. Tra agosto 2024 e luglio 2026 quella di controllo è cresciuta almeno alla stessa velocità nel 96% delle stime.",
+    "en": "METR measures how well agents hide a side task and how well other models detect it, with 13 agents, 27 monitors and 491 task pairs. Both abilities grow with the models' general capability. Between August 2024 and July 2026 the monitoring ability grew at least as fast in 96% of estimates."
+  },
+  "limits": {
+    "it": "Gli agenti erano istruiti a nascondersi; la stima scende all'85% ricampionando anche i modelli e la tenuta su dati più realistici è irregolare.",
+    "en": "Agents were instructed to hide; the estimate falls to 85% when models are also resampled, and performance on more realistic data is uneven."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.25063",
+  "arxiv": "2612.25063",
+  "score": 11
+}

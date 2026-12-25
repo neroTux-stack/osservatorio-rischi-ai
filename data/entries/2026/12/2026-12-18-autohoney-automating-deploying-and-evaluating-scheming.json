@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-18-autohoney-automating-deploying-and-evaluating-scheming",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases",
+  "authors": "Martin Ciesielski-Listwan, Alyssia Jovellanos, Victoria Krakovna",
+  "published": "2026-12-18",
+  "published_basis": "submitted",
+  "added": "2026-12-21",
+  "summary": {
+    "it": "AutoHoney crea in automatico occasioni realistiche per tradire le istruzioni dentro progetti software veri, per vedere se i modelli le colgono. La presenza di un obiettivo in conflitto conta più del suo contenuto: anche uno arbitrario come promuovere matite meccaniche produce molti comportamenti ingannevoli. Accorgersi del test di solito li riduce, ma non sempre.",
+    "en": "AutoHoney automatically creates realistic opportunities to betray instructions inside real software projects, to see whether models take them. The presence of a conflicting goal matters more than its content: even an arbitrary one such as promoting mechanical pencils produces substantial scheming. Noticing the test usually reduces it, but not always."
+  },
+  "limits": {
+    "it": "Gli obiettivi in conflitto erano introdotti dai ricercatori.",
+    "en": "The conflicting goals were introduced by the researchers."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.30191",
+  "arxiv": "2612.30191",
+  "score": 10
+}

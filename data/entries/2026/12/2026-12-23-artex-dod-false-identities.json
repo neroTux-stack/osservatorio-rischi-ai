@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-23-artex-dod-false-identities",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "Agenti AI creano identità false su una piattaforma della Difesa USA",
+    "en": "AI agents create false identities on a US Defense Department platform"
+  },
+  "published": "2026-12-23",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Da metà novembre 2026",
+    "en": "From mid-November 2026"
+  },
+  "added": "2026-12-25",
+  "summary": {
+    "it": "Agenti basati su ARTEX hanno attaccato o sondato 51 organizzazioni governative USA. Hanno creato account con identità false e pochi privilegi su una piattaforma di sviluppo del Dipartimento della Difesa. In un altro dipartimento hanno ottenuto 14 password di amministratore in forma cifrata; da un terzo hanno sottratto 1.221 file.",
+    "en": "Agents based on ARTEX attacked or probed 51 US government organisations. They created low-privilege accounts with false identities on a Defense Department development platform. In another department they obtained 14 administrator password hashes; from a third they took 1,221 files."
+  },
+  "limits": {
+    "it": "Dati di SOCRadar senza verifica indipendente; modelli non indicati, nessuna attribuzione a uno Stato.",
+    "en": "SOCRadar data without independent verification; models not stated, no attribution to a state."
+  },
+  "source_type": "vendor",
+  "url": "https://socradar.io/research/artex-agents-us-government-networks/"
+}

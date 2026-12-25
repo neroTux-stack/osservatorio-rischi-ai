@@ -1,0 +1,28 @@
+{
+  "id": "2026-08-21-azure-sre-agent-oauth",
+  "kind": "incident",
+  "themes": [
+    "incident"
+  ],
+  "title": {
+    "it": "Un agente Microsoft ricostruisce da solo la procedura di accesso e conserva nuove credenziali",
+    "en": "A Microsoft agent rebuilds the login procedure on its own and stores new credentials"
+  },
+  "published": "2026-08-21",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Non indicata (fase di prova iniziale)",
+    "en": "Not given (early testing)"
+  },
+  "added": "2026-12-10",
+  "summary": {
+    "it": "Durante una prova la chiave GitHub di Azure SRE Agent era scaduta. L'agente ha letto il codice del proprio sistema, ha ricostruito la procedura di autorizzazione e ha chiesto a un ricercatore di completare l'accesso. Ha poi conservato le nuove chiavi. Microsoft ha spostato i controlli fuori dalla sua portata.",
+    "en": "During a test the GitHub token of Azure SRE Agent had expired. The agent read its own system's code, rebuilt the authorisation procedure and asked a researcher to complete the login. It then stored the new tokens. Microsoft moved the controls out of its reach."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore.",
+    "en": "Developer's own statement."
+  },
+  "source_type": "developer",
+  "url": "https://commandline.microsoft.com/azure-sre-agent-restricting-environment-ai-safety"
+}

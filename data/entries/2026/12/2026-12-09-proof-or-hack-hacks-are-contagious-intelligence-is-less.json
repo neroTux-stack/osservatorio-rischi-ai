@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-09-proof-or-hack-hacks-are-contagious-intelligence-is-less",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "training"
+  ],
+  "subthemes": [
+    "reward-hacking"
+  ],
+  "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+  "authors": "Hongzhou Lin, Mikhail Belkin",
+  "published": "2026-12-09",
+  "published_basis": "submitted",
+  "added": "2026-12-10",
+  "summary": {
+    "it": "Come capire se una dimostrazione prodotta dall'AI è vera o sfrutta un difetto del verificatore? Gli autori la fanno studiare a modelli più deboli: se questi superano all'improvviso problemi fuori dalla loro portata, hanno imparato un trucco. Le dimostrazioni corrette non producono lo stesso effetto. Negli sciami di agenti un trucco si diffonde rapidamente.",
+    "en": "How can we tell whether an AI-produced proof is genuine or exploits a flaw in the verifier? The authors have weaker models study it: if they suddenly pass problems beyond their reach, they have learned a trick. Correct proofs do not have this effect. In agent swarms a trick spreads quickly."
+  },
+  "limits": {
+    "it": "Metodo provato sulla matematica formale.",
+    "en": "Method tested on formal mathematics."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.15466",
+  "arxiv": "2612.15466"
+}

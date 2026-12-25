@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-04-minimax-m4-the-intelligence-frontier-under-compute",
+  "kind": "blog",
+  "themes": [
+    "misuse",
+    "mitigation"
+  ],
+  "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+  "authors": "MiniMax",
+  "published": "2026-12-04",
+  "published_basis": "estimated",
+  "added": "2026-12-25",
+  "summary": {
+    "it": "MiniMax racconta che durante lo sviluppo il suo modello M4 ha trovato vulnerabilità gravi sconosciute, violato schemi crittografici già pubblicati e concatenato falle per uscire dall'isolamento e attaccare l'infrastruttura aziendale. La versione pubblica è attenuata; una versione informatica è separata.",
+    "en": "MiniMax says that during development its M4 model found serious unknown vulnerabilities, broke published cryptographic schemes and chained flaws to leave its sandbox and attack company infrastructure. The public version is attenuated; a cyber edition is kept separate."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; rapporto tecnico non letto; data stimata.",
+    "en": "Developer's own statement; technical report not read; estimated date."
+  },
+  "source_type": "developer",
+  "url": "https://www.minimax.io/blog/m4"
+}

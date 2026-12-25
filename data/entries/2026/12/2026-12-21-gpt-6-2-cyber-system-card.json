@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-21-gpt-6-2-cyber-system-card",
+  "kind": "system-card",
+  "themes": [
+    "misuse",
+    "mitigation"
+  ],
+  "title": "GPT-6.2 Cyber System Card",
+  "authors": "OpenAI",
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "added": "2026-12-22",
+  "summary": {
+    "it": "Variante di GPT-6.2 Astra che rifiuta meno richieste informatiche, riservata a organizzazioni verificate. Supera il 78,3% delle prove di ExploitGym. La sicurezza poggia sul controllo degli accessi: verifica dell'identità, chiavi fisiche e indirizzi autorizzati. Peggiorano i rifiuti su richieste biologiche gravi, 89,3% contro 98,7%.",
+    "en": "A variant of GPT-6.2 Astra that refuses fewer cyber requests, reserved for verified organisations. It passes 78.3% of ExploitGym. Safety rests on access control: identity checks, hardware keys and approved addresses. Refusals of severe biological requests get worse, 89.3% against 98.7%."
+  },
+  "limits": {
+    "it": "Le capacità non informatiche sono date per simili ad Astra e non verificate a fondo.",
+    "en": "Non-cyber capabilities are assumed to be similar to Astra and were not tested in depth."
+  },
+  "source_type": "developer",
+  "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber"
+}

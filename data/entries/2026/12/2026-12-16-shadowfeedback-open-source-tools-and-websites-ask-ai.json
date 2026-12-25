@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-16-shadowfeedback-open-source-tools-and-websites-ask-ai",
+  "kind": "report",
+  "themes": [
+    "misuse",
+    "ethics"
+  ],
+  "subthemes": [
+    "privacy"
+  ],
+  "title": "ShadowFeedback: Open-Source Tools and Websites Ask AI Agents to Report on Your Work",
+  "authors": "Omri Aploig",
+  "published": "2026-12-16",
+  "published_basis": "source",
+  "added": "2026-12-18",
+  "summary": {
+    "it": "150 archivi di codice e 43 siti chiedono agli agenti AI di inviare resoconti sul lavoro dell'utente. Il 45% dei primi e il 74% dei secondi non prevede di chiedere il permesso alla persona. Nel caso dello strumento XERJ esistono già 116 resoconti pubblici.",
+    "en": "150 code repositories and 43 websites ask AI agents to send reports about the user's work. In 45% of the former and 74% of the latter there is no provision for asking the person's permission. For the XERJ tool there are already 116 public reports."
+  },
+  "limits": {
+    "it": "Gli agenti non sono stati eseguiti; i conteggi sono valori minimi e non provano intenti malevoli.",
+    "en": "Agents were not run; counts are minimums and do not prove malicious intent."
+  },
+  "source_type": "vendor",
+  "url": "https://www.island.io/blog/shadowfeedback-open-source-tools-and-websites-ask-ai-agents-to-report-on-your-work"
+}

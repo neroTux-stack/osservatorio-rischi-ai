@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-24-improving-attacks-on-agents-with-adversarial-decision",
+  "kind": "paper",
+  "themes": [
+    "misuse"
+  ],
+  "title": "Improving Attacks on Agents with Adversarial Decision Support",
+  "authors": "Roman Belaire, Ramayya Krishnan",
+  "published": "2026-12-24",
+  "published_basis": "submitted",
+  "added": "2026-12-25",
+  "summary": {
+    "it": "ADSH guida un modello attaccante con scelte e strumenti prefissati per costruire istruzioni nascoste contro altri agenti. Il successo di GPT-4o contro modelli molto più grandi passa da meno del 30% a oltre il 95% in due ambienti di prova. Il sistema funziona anche con altri attaccanti e altri bersagli.",
+    "en": "ADSH guides an attacker model through fixed choices and tools to build hidden instructions against other agents. GPT-4o's success against much larger models goes from under 30% to over 95% in two test environments. The system also works with other attackers and other targets."
+  },
+  "limits": {
+    "it": "Misurato su banchi di prova, non su sistemi in uso.",
+    "en": "Measured on benchmarks, not on deployed systems."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.40277",
+  "arxiv": "2612.40277"
+}

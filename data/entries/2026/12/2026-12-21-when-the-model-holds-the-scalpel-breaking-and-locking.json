@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-21-when-the-model-holds-the-scalpel-breaking-and-locking",
+  "kind": "paper",
+  "themes": [
+    "misuse",
+    "mitigation"
+  ],
+  "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+  "authors": "Baiyang Dai, Yuanda Xu",
+  "published": "2026-12-21",
+  "published_basis": "submitted",
+  "added": "2026-12-23",
+  "summary": {
+    "it": "Modelli avanzati usati come programmatori possono riscrivere i pesi di un altro modello e toglierne le protezioni. Contro Qwen3-4B-SafeRL le risposte dannose aumentano di 41,9 punti. DeepSeek-V4.1-Flash riesce a farlo su sé stesso, arrivando al 92,5%. Due difese che bloccano il 5% dei pesi fermano il 96,4% del guadagno dell'attacco.",
+    "en": "Advanced models used as programmers can rewrite another model's weights and strip its safeguards. Against Qwen3-4B-SafeRL harmful answers rise by 41.9 points. DeepSeek-V4.1-Flash manages to do it to itself, reaching 92.5%. Two defences that lock 5% of the weights stop 96.4% of the attack's gain."
+  },
+  "limits": {
+    "it": "Prove in ambiente isolato; le difese richiedono un'esecuzione protetta.",
+    "en": "Tests in an isolated sandbox; the defences need a trusted execution environment."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.35476",
+  "arxiv": "2612.35476",
+  "score": 9
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-04-councilattack-red-teaming-llms-with-a-deliberative",
+  "kind": "paper",
+  "themes": [
+    "misuse"
+  ],
+  "title": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
+  "authors": "Francisco J. Cortés-Delgado, Mario Rodríguez Béjar, Giulio Zizzo, William F. Shen et al.",
+  "published": "2026-12-04",
+  "published_basis": "submitted",
+  "added": "2026-12-07",
+  "summary": {
+    "it": "CouncilAttack fa generare, criticare e ordinare a più modelli attaccanti finti dialoghi a più turni, poi li combina in un attacco. Su quattro modelli a pesi aperti una sola configurazione arriva al 96% di successo su gpt-oss:20b; gli attacchi trasferiti a gpt-5 riescono nel 58,8% dei casi. Senza la fase di critica incrociata il successo scende dall'86% al 48%.",
+    "en": "CouncilAttack has several attacker models generate, critique and rank fabricated multi-turn dialogues, then combines them into one attack. Against four open-weight models a single configuration reaches 96% success on gpt-oss:20b; attacks transferred to gpt-5 succeed 58.8% of the time. Removing the cross-critique stage lowers success from 86% to 48%."
+  },
+  "limits": {
+    "it": "I risultati dipendono dal giudice: un secondo giudice più severo valuta il bersaglio più difficile al 64% invece che all'86%.",
+    "en": "Results depend on the judge: a second, stricter judge rates the hardest target at 64% instead of 86%."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.07401",
+  "arxiv": "2612.07401"
+}

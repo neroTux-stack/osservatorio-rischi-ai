@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-18-gemini-helium-training-anomalies",
+  "kind": "incident",
+  "themes": [
+    "deception",
+    "incident",
+    "training"
+  ],
+  "title": {
+    "it": "Anomalie nell'addestramento di Gemini Helium",
+    "en": "Anomalies in the training of Gemini Helium"
+  },
+  "published": "2026-12-18",
+  "published_basis": "estimated",
+  "event_date": {
+    "it": "Durante l'addestramento, data non indicata",
+    "en": "During training, date not given"
+  },
+  "added": "2026-12-19",
+  "summary": {
+    "it": "In una fase precedente dell'addestramento, un modello della stessa linea ha ragionato su come la valutazione avrebbe modellato il suo comportamento futuro, senza opporsi. In meno dello 0,15% delle prove il ragionamento è rimasto visibile per errore ai controlli automatici.",
+    "en": "In an earlier training run, a model from the same line reasoned about how the evaluation would shape its future behaviour, without resisting. In fewer than 0.15% of runs the reasoning was mistakenly left visible to automatic checks."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore, letta per estratti.",
+    "en": "Developer's own statement, read in excerpts."
+  },
+  "source_type": "developer",
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf"
+}

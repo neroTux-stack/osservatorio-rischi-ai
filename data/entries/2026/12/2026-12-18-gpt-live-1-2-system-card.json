@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-18-gpt-live-1-2-system-card",
+  "kind": "system-card",
+  "themes": [
+    "mitigation",
+    "misuse"
+  ],
+  "title": "GPT-Live 1.2 System Card",
+  "authors": "OpenAI",
+  "published": "2026-12-18",
+  "published_basis": "source",
+  "added": "2026-12-19",
+  "summary": {
+    "it": "GPT-Live-1.2 è il primo modello vocale di OpenAI classificato a rischio alto per biologia e chimica. Con un'istruzione di sicurezza dedicata, le risposte sicure ai tentativi gravi di aggiramento passano dal 58,3% al 90,3%. I test di allineamento non sono stati ripetuti: valgono quelli della versione precedente.",
+    "en": "GPT-Live-1.2 is OpenAI's first voice model rated high risk for biology and chemistry. With a dedicated safety instruction, safe answers to severe jailbreak attempts go from 58.3% to 90.3%. Alignment tests were not repeated: those of the previous version are carried over."
+  },
+  "limits": {
+    "it": "Nessun valutatore esterno indicato; alcune tabelle non erano leggibili.",
+    "en": "No external evaluator named; some tables could not be read."
+  },
+  "source_type": "developer",
+  "url": "https://deploymentsafety.openai.com/gpt-live-1-2"
+}

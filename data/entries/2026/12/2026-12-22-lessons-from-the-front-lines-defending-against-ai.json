@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-22-lessons-from-the-front-lines-defending-against-ai",
+  "kind": "report",
+  "themes": [
+    "misuse"
+  ],
+  "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+  "authors": "Cloudflare",
+  "published": "2026-12-22",
+  "published_basis": "source",
+  "added": "2026-12-24",
+  "summary": {
+    "it": "Cloudflare descrive gli attacchi condotti con agenti AI visti nel suo lavoro di risposta agli incidenti. Le richieste di aiuto sono aumentate del 3.000% dal primo dicembre. In un caso una chiave di sola lettura è bastata a sottrarre oltre 28 GB in circa dieci ore.",
+    "en": "Cloudflare describes attacks carried out with AI agents seen in its incident response work. Requests for help have risen 3,000% since 1 December. In one case a read-only key was enough to extract more than 28 GB in about ten hours."
+  },
+  "limits": {
+    "it": "Dati di un fornitore di servizi di sicurezza.",
+    "en": "Data from a security services vendor."
+  },
+  "source_type": "vendor",
+  "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+}

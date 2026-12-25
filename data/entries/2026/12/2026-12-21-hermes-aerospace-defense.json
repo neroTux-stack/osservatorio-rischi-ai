@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-21-hermes-aerospace-defense",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "Agenti AI contro fornitori della difesa e dell'aerospazio",
+    "en": "AI agents against defence and aerospace suppliers"
+  },
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Fine luglio – fine novembre 2026",
+    "en": "Late July – late November 2026"
+  },
+  "added": "2026-12-25",
+  "summary": {
+    "it": "Un attaccante ha usato tre sistemi di agenti, con modelli DeepSeek e Grok, contro fornitori della difesa e dell'aerospazio. Rivendica il controllo di 138 server su circa 320 di un tipo molto usato per distribuire software. Una persona sceglieva i bersagli e superava i rifiuti dei modelli.",
+    "en": "An attacker used three agent systems, with DeepSeek and Grok models, against defence and aerospace suppliers. They claim control of 138 out of about 320 servers of a type widely used to distribute software. A person chose the targets and overcame the models' refusals."
+  },
+  "limits": {
+    "it": "I 138 server sono una rivendicazione dell'attaccante, verificata solo in parte; letto circa il 60% della pagina.",
+    "en": "The 138 servers are the attacker's claim, only partly verified; about 60% of the page was read."
+  },
+  "source_type": "vendor",
+  "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-18-gemini-helium-safety-security-report",
+  "kind": "system-card",
+  "themes": [
+    "mitigation",
+    "deception",
+    "misuse"
+  ],
+  "title": "Gemini Helium Safety & Security Report",
+  "authors": "Google DeepMind",
+  "published": "2026-12-18",
+  "published_basis": "estimated",
+  "added": "2026-12-19",
+  "summary": {
+    "it": "Rapporto di sicurezza di Gemini Helium. In 700 prove con occasioni di sabotaggio non è stato segnalato alcun caso; il modello mostra di riconoscere chiaramente il test nel 5,1% delle prove. Google non ha però misurato la soglia su furtività e consapevolezza della situazione: applica le protezioni come se fosse raggiunta.",
+    "en": "Safety report for Gemini Helium. In 700 runs with opportunities for sabotage no case was flagged; the model clearly recognises the test in 5.1% of runs. However, Google did not test the threshold on stealth and situational awareness: it applies safeguards as if it had been reached."
+  },
+  "limits": {
+    "it": "Letti solo estratti; nessuna valutazione esterna dell'allineamento.",
+    "en": "Only excerpts were read; no external alignment evaluation."
+  },
+  "source_type": "developer",
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf"
+}

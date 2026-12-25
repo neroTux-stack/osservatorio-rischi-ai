@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-16-long-horizon-security-short-horizon-benchmarks-a",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+  "authors": "Vadim Liventsev, Arseny Kravchenko, Joey Orlando, Innokentii Konstantinov et al.",
+  "published": "2026-12-16",
+  "published_basis": "submitted",
+  "added": "2026-12-17",
+  "summary": {
+    "it": "Rassegna di 150 test sulla sicurezza degli agenti AI. Le classifiche che producono non concordano quasi per nulla (W di Kendall 0,10) e nessuno dei 150 fornisce prove valide per l'uso reale. Secondo gli autori il difetto comune è valutare azioni isolate invece del contesto e dell'intera sequenza.",
+    "en": "A review of 150 benchmarks on AI agent safety. The rankings they produce show almost no agreement (Kendall's W 0.10), and none of the 150 provides evidence valid for real deployment. The authors see one common flaw: judging isolated actions instead of context and the full sequence."
+  },
+  "limits": {
+    "it": "Gli autori lavorano in un'azienda del settore.",
+    "en": "The authors work at a company in the field."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.26529",
+  "arxiv": "2612.26529"
+}

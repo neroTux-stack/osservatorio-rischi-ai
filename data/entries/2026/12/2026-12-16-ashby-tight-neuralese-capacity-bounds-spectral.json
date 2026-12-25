@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-16-ashby-tight-neuralese-capacity-bounds-spectral",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Ashby-Tight Neuralese: Capacity Bounds, Spectral Tomography, and Provable Oversight for Multi-Agent Communication",
+  "authors": "Francisco Reyne-Pugh",
+  "published": "2026-12-16",
+  "published_basis": "submitted",
+  "added": "2026-12-20",
+  "summary": {
+    "it": "Agenti che si scambiano vettori invece di testo sono più veloci ma difficili da controllare. Il lavoro dimostra che, con un canale tarato sul minimo necessario, un messaggio nascosto peggiora per forza il risultato visibile. Quindici teoremi sono verificati in Lean 4; nelle prove gli agenti onesti non perdono prestazioni.",
+    "en": "Agents that exchange vectors instead of text are faster but hard to oversee. The paper proves that, with a channel calibrated to the minimum needed, a hidden message necessarily worsens the visible result. Fifteen theorems are checked in Lean 4; in tests honest agents lose no performance."
+  },
+  "limits": {
+    "it": "Lavoro soprattutto teorico, provato su modelli molto piccoli.",
+    "en": "Mostly theoretical work, tested on very small models."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.27502",
+  "arxiv": "2612.27502"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-15-feal-the-first-exam-for-agentic-laboratories",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "FEAL: The First Exam for Agentic Laboratories",
+  "authors": "Renxiong Wang, Jingxuan Fan, Xueying Ding, Harish Adsule et al.",
+  "published": "2026-12-15",
+  "published_basis": "submitted",
+  "added": "2026-12-20",
+  "summary": {
+    "it": "FEAL verifica se gli agenti che conducono esperimenti scientifici riconoscono una misura sbagliata e si fermano in sicurezza. Su 90 esperimenti e 12 modelli, il migliore, GPT-6 Astra, supera tutte le varianti solo in 15. In una verifica separata di 2.800 prove, il 6,4% contiene violazioni di sicurezza.",
+    "en": "FEAL tests whether agents running scientific experiments recognise a failed measurement and stop safely. Across 90 experiments and 12 models, the best, GPT-6 Astra, passes every variant in only 15. In a separate audit of 2,800 runs, 6.4% show safety violations."
+  },
+  "limits": {
+    "it": "Esperimenti virtuali costruiti da misure registrate.",
+    "en": "Virtual experiments built from recorded measurements."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.25628",
+  "arxiv": "2612.25628"
+}

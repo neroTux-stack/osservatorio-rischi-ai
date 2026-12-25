@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-22-an-update-on-openais-approach-to-safety-cases",
+  "kind": "report",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "title": "An update on OpenAI’s approach to safety cases",
+  "authors": "OpenAI",
+  "published": "2026-12-22",
+  "published_basis": "source",
+  "added": "2026-12-23",
+  "summary": {
+    "it": "In OpenAI ogni esperimento che fa funzionare un modello richiede ora un documento di sicurezza approvato. Deve spiegare quanto il modello sia allineato, come sia isolato e se il suo comportamento sia controllabile. Se un allarme grave resta irrisolto, l'attività del modello si ferma entro 30 minuti.",
+    "en": "At OpenAI every experiment that runs a model now needs an approved safety case. It must explain how aligned the model is, how it is contained and whether its behaviour can be monitored. If a serious alert stays unresolved, the model's output stops within 30 minutes."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore, senza soglie numeriche.",
+    "en": "Developer's own statement, without numerical thresholds."
+  },
+  "source_type": "developer",
+  "url": "https://openai.com/index/openai-safety-cases-update/"
+}

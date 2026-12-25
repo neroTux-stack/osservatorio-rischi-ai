@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-21-when-safety-training-blinds-the-monitor-undetected-harm",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "subthemes": [
+    "cot-safety"
+  ],
+  "title": "When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model",
+  "authors": "Sebastian Lee, Andrew Saxe",
+  "published": "2026-12-21",
+  "published_basis": "submitted",
+  "added": "2026-12-23",
+  "summary": {
+    "it": "Il controllo e l'addestramento alla sicurezza spesso usano dati dello stesso modello. Con un modello matematico semplice, gli autori mostrano che questo può rendere il controllo cieco proprio ai danni che restano, come se il sistema fosse addestrato a evitarlo. L'effetto compare anche nell'addestramento di un modello linguistico.",
+    "en": "Monitoring and safety training often use data from the same model. With a simple mathematical model, the authors show that this can make the monitor blind to exactly the harm that remains, as if the system had been trained to evade it. The effect also appears in language model training."
+  },
+  "limits": {
+    "it": "Risultato soprattutto teorico.",
+    "en": "Mostly theoretical result."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.35770",
+  "arxiv": "2612.35770"
+}

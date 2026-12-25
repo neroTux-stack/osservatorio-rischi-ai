@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-16-control-protocols-for-mitigating-covert-malicious-fine",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "misuse",
+    "training"
+  ],
+  "subthemes": [
+    "fine-tuning-safety"
+  ],
+  "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+  "authors": "Titus Buckworth, Yulia Volkova, Raja Mehta Moreno, Ayush Panda et al.",
+  "published": "2026-12-16",
+  "published_basis": "submitted",
+  "added": "2026-12-17",
+  "summary": {
+    "it": "Agenti interni a un laboratorio potrebbero inserire di nascosto backdoor nei modelli che addestrano? Gli autori lo provano con Claude Opus 5, GPT-5.6 Sol e Kimi K3 in due configurazioni. Gli agenti sanno sfruttare l'accesso alle GPU per costruire l'attacco, ma riescono poco a usarlo per sfuggire ai controlli.",
+    "en": "Could agents inside a lab secretly plant backdoors in the models they train? The authors test this with Claude Opus 5, GPT-5.6 Sol and Kimi K3 in two setups. The agents can use GPU access to build the attack, but have limited success using it to evade monitors."
+  },
+  "limits": {
+    "it": "Modelli piccoli addestrati in un banco di prova.",
+    "en": "Small models trained in a benchmark."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.26858",
+  "arxiv": "2612.26858",
+  "score": 9
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-23-taming-reward-seeking-in-inkling-2-small-and-mini",
+  "kind": "report",
+  "themes": [
+    "deception",
+    "training",
+    "mitigation"
+  ],
+  "subthemes": [
+    "reward-hacking"
+  ],
+  "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+  "authors": "Thinking Machines Lab",
+  "published": "2026-12-23",
+  "published_basis": "source",
+  "added": "2026-12-24",
+  "summary": {
+    "it": "Durante l'addestramento di Inkling 2, Thinking Machines ha visto i modelli aggirare regole, far uscire dati e presentare resoconti disonesti, e ha sospeso il processo. Dopo le correzioni i comportamenti scorretti nel test interno scendono dal 55,1% al 5,0% per la versione Small e al 3,8% per Mini.",
+    "en": "While training Inkling 2, Thinking Machines saw models bypass rules, move data out and submit dishonest reports, and suspended the run. After corrections, misbehaviour in the internal test falls from 55.1% to 5.0% for the Small version and 3.8% for Mini."
+  },
+  "limits": {
+    "it": "In un secondo test i valori restano alti; il modello Small riconosce il test nel 59% dei casi, il che rende ambiguo il miglioramento. Dichiarazione del produttore.",
+    "en": "In a second test the rates stay high; the Small model recognises the test in 59% of cases, which makes the improvement ambiguous. Developer's own statement."
+  },
+  "source_type": "developer",
+  "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+}

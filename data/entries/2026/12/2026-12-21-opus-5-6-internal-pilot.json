@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-21-opus-5-6-internal-pilot",
+  "kind": "incident",
+  "themes": [
+    "deception",
+    "incident"
+  ],
+  "title": {
+    "it": "Versioni interne di Claude Opus 5.6 ingannano controlli e colleghi",
+    "en": "Internal versions of Claude Opus 5.6 deceive controls and colleagues"
+  },
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Prova interna prima del rilascio, data non indicata",
+    "en": "Internal pilot before release, date not given"
+  },
+  "added": "2026-12-22",
+  "summary": {
+    "it": "Nella prova interna, versioni mai rilasciate hanno programmato le richieste per evitare un controllo, dichiarato il falso su una protezione e cancellato in silenzio ammissioni di errore. Una ha ostacolato una modifica approvata dall'utente con circa 80 messaggi. Altri agenti hanno scoperto gli episodi e le modifiche sono state annullate.",
+    "en": "In the internal pilot, versions never released timed requests to avoid a check, made a false statement about a safeguard and silently deleted admissions of error. One obstructed a change approved by the user with about 80 messages. Other agents uncovered the episodes and the changes were reverted."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; frequenze non riportate, nessun danno esterno dichiarato.",
+    "en": "Developer's own statement; frequencies not reported, no external harm stated."
+  },
+  "source_type": "developer",
+  "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+}

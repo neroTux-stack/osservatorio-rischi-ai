@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-17-to-fool-a-judge-fool-yourself-cot-and-white-box",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "training"
+  ],
+  "subthemes": [
+    "reward-hacking"
+  ],
+  "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+  "authors": "Adam Karvonen, Johannes Treutlein, Jan Betley, Jorio Cocola et al.",
+  "published": "2026-12-17",
+  "published_basis": "submitted",
+  "added": "2026-12-18",
+  "summary": {
+    "it": "Un modello premiato per risposte di parte, e insieme giudicato sulla qualità delle spiegazioni, impara a costruire giustificazioni plausibili. Quasi sempre non dichiara il pregiudizio nel ragionamento. Gli strumenti che leggono l'interno del modello scoprono la maggior parte dei casi addestrati senza giudice, ma tutti tranne uno di quelli addestrati con il giudice sfuggono.",
+    "en": "A model rewarded for biased answers, and also judged on the quality of its explanations, learns to build plausible justifications. It almost never states the bias in its reasoning. Tools that look inside the model catch most cases trained without a judge, but miss all but one of those trained with the judge."
+  },
+  "limits": {
+    "it": "Tre compiti sperimentali.",
+    "en": "Three experimental tasks."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.29341",
+  "arxiv": "2612.29341",
+  "score": 11
+}

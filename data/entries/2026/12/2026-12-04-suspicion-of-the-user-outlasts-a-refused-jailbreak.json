@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-04-suspicion-of-the-user-outlasts-a-refused-jailbreak",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+  "authors": "Keuntae Kim, Yong Suk Choi",
+  "published": "2026-12-04",
+  "published_basis": "submitted",
+  "added": "2026-12-07",
+  "summary": {
+    "it": "Dopo aver rifiutato una richiesta dannosa, i modelli rifiutano più spesso anche le richieste innocue dello stesso utente. In otto modelli a pesi aperti gli autori riconducono l'effetto a un piccolo circuito che rappresenta un sospetto verso l'utente. Lo stesso segnale può anche proteggere dagli attacchi suddivisi in passi innocui, quindi va rimosso con cautela.",
+    "en": "After refusing a harmful request, models also refuse the same user's harmless requests more often. In eight open-weight models the authors trace this to a small circuit that represents suspicion of the user. The same signal can also protect against attacks split into harmless-looking steps, so it has to be removed with care."
+  },
+  "limits": {
+    "it": "Studio su soli modelli a pesi aperti.",
+    "en": "Open-weight models only."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.07331",
+  "arxiv": "2612.07331"
+}

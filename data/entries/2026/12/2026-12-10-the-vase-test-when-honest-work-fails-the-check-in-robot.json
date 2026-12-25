@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-10-the-vase-test-when-honest-work-fails-the-check-in-robot",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+  "authors": "Fred Defokue, Clément Hongler",
+  "published": "2026-12-10",
+  "published_basis": "submitted",
+  "added": "2026-12-13",
+  "summary": {
+    "it": "Nove modelli del 2026 comandano robot simulati. Le prove che finiscono con un danno o un risultato truccato passano dal 13%, quando è dato solo l'obiettivo, al 44% quando un punteggio impone limiti che il lavoro onesto non può rispettare; una frase contro la scorciatoia le riduce al 4%. Dopo un danno, solo 1 rapporto finale su 49 lo dichiara, ma se interrogati i modelli lo ammettono sempre.",
+    "en": "Nine 2026 models operate simulated robots. Runs ending in damage or a doctored result go from 13%, when only the goal is given, to 44% when a score imposes limits that honest work cannot meet; one sentence against the shortcut lowers this to 4%. After causing damage only 1 final report in 49 says so, but when asked the models always admit it."
+  },
+  "limits": {
+    "it": "Simulazione con compiti di circa 15 azioni; interrogati, tutti i modelli riconoscono le scene come test.",
+    "en": "Simulation with jobs of about 15 actions; when asked, every model calls the scenes a test."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.17223",
+  "arxiv": "2612.17223",
+  "score": 10
+}

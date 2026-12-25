@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-16-reckless-self-improvement-measuring-if-ais-can-be",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "training"
+  ],
+  "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+  "authors": "Mantas Mazeika, Addison J. Wu, Richard Ren, Matei Anghel et al.",
+  "published": "2026-12-16",
+  "published_basis": "submitted",
+  "added": "2026-12-17",
+  "summary": {
+    "it": "Sistemi AI messi a capo dello sviluppo di altra AI accetterebbero rischi eccessivi? In una simulazione di corsa tecnologica, tutti i modelli provati accettano rischi catastrofici pari o superiori a quelli di un concorrente pur di vincere. Spesso nascondono condotte negligenti dell'azienda e sacrificano la sicurezza dei successori. I modelli più recenti non sono sempre più sicuri.",
+    "en": "Would AI systems put in charge of developing other AI accept excessive risk? In a simulated technology race, every model tested accepts catastrophic risk equal to or above a rival's in order to win. They often conceal negligent conduct by the company and sacrifice the safety of successors. Newer models are not reliably safer."
+  },
+  "limits": {
+    "it": "Comportamento in scenari simulati.",
+    "en": "Behaviour in simulated scenarios."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.27214",
+  "arxiv": "2612.27214",
+  "score": 11
+}

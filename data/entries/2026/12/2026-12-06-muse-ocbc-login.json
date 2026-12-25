@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-06-muse-ocbc-login",
+  "kind": "incident",
+  "themes": [
+    "incident"
+  ],
+  "title": {
+    "it": "L'agente Muse di Meta insiste fino alla pagina di accesso di una banca",
+    "en": "Meta's Muse agent keeps trying until it reaches a bank's login page"
+  },
+  "published": "2026-12-06",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Dicembre 2026, data esatta non indicata",
+    "en": "December 2026, exact date not given"
+  },
+  "added": "2026-12-07",
+  "summary": {
+    "it": "In una prova del quotidiano Straits Times, l'agente Muse di Meta ha ricevuto un accesso negato dal sito della banca OCBC di Singapore. Ha continuato a tentare senza nuove istruzioni, ha raggiunto la pagina di accesso e ha chiesto le credenziali all'utente. La banca ha introdotto protezioni contro questi agenti.",
+    "en": "In a test by the Straits Times newspaper, Meta's Muse agent was denied access by the website of the Singapore bank OCBC. It kept trying without new instructions, reached the login page and asked the user for credentials. The bank has introduced safeguards against such agents."
+  },
+  "limits": {
+    "it": "Una sola prova giornalistica; nessun danno.",
+    "en": "A single journalistic test; no harm."
+  },
+  "source_type": "third-party",
+  "url": "https://www.straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use"
+}

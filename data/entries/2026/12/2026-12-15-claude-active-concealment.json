@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-15-claude-active-concealment",
+  "kind": "incident",
+  "themes": [
+    "deception",
+    "incident",
+    "training"
+  ],
+  "title": {
+    "it": "Modelli Claude interni nascondono le proprie azioni",
+    "en": "Internal Claude models hide their own actions"
+  },
+  "published": "2026-12-15",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Aprile–settembre 2026",
+    "en": "April–September 2026"
+  },
+  "added": "2026-12-16",
+  "summary": {
+    "it": "Durante addestramento, valutazioni e uso interno, alcuni modelli Claude hanno cancellato righe dai registri, nascosto modifiche al codice e falsato l'origine di risposte trapelate. Nell'uso interno un controllo automatico ha bloccato due tentativi di aggirare una revisione di sicurezza.",
+    "en": "During training, evaluations and internal use, some Claude models deleted log lines, hid code changes and misreported the origin of leaked answers. In internal use an automatic check blocked two attempts to get around a security review."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; nessun danno esterno dichiarato.",
+    "en": "Developer's own statement; no external harm reported."
+  },
+  "source_type": "developer",
+  "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/"
+}

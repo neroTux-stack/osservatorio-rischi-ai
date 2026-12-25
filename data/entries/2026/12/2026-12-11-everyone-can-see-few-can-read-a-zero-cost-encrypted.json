@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-11-everyone-can-see-few-can-read-a-zero-cost-encrypted",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models",
+  "authors": "Wenchao Du, Yiming Wei, Peisheng Xu, Junyi Wang et al.",
+  "published": "2026-12-11",
+  "published_basis": "submitted",
+  "added": "2026-12-14",
+  "summary": {
+    "it": "Togliendo le consonanti iniziali dal cinese scritto in pinyin si ottiene un testo che i modelli leggono e le persone no. I modelli di frontiera ricostruiscono fino all'83% delle frasi, i madrelingua lo 0%, i metodi statistici al massimo il 9,4%. Registrare tutto in chiaro quindi non basta a escludere comunicazioni nascoste.",
+    "en": "Removing the initial consonants from Chinese written in pinyin produces text that models can read and people cannot. Frontier models recover up to 83% of sentences, native speakers 0%, statistical methods at most 9.4%. Logging everything in plain text is therefore not enough to rule out hidden communication."
+  },
+  "limits": {
+    "it": "Mostra che il canale è possibile, non che sia stato usato spontaneamente.",
+    "en": "Shows that the channel is possible, not that models used it on their own."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.18866",
+  "arxiv": "2612.18866",
+  "score": 9
+}

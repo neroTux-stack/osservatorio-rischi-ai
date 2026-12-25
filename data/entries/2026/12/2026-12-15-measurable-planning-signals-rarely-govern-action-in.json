@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-15-measurable-planning-signals-rarely-govern-action-in",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Measurable planning signals rarely govern action in chain-of-thought language agents",
+  "authors": "Yujie Huang, Wenwu He, Yang Liu, Dong Liang et al.",
+  "published": "2026-12-15",
+  "published_basis": "submitted",
+  "added": "2026-12-18",
+  "summary": {
+    "it": "Il ragionamento scritto da un agente non dice in modo affidabile come decide. In quattro modelli aperti la pianificazione pesa meno di un decimo sulle azioni, anche quando i segnali interni la mostrano presente. Leggere il ragionamento o l'interno del modello quindi non basta a prevederne il comportamento.",
+    "en": "The reasoning an agent writes is not a reliable guide to how it decides. In four open models planning accounts for less than one tenth of the influence on actions, even when internal signals show it is present. Reading the reasoning or the model's internals is therefore not enough to predict behaviour."
+  },
+  "limits": {
+    "it": "Un solo compito decisionale a due passi.",
+    "en": "A single two-step decision task."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.24075",
+  "arxiv": "2612.24075"
+}

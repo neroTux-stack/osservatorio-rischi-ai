@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-21-monitoring-reward-hacking-in-preference-training-and",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "subthemes": [
+    "reward-hacking"
+  ],
+  "title": "Monitoring Reward Hacking in Preference Training and Coding RL",
+  "authors": "Eric Ye, Tom Yan, Yining Zhao, Natasha Jaques",
+  "published": "2026-12-21",
+  "published_basis": "submitted",
+  "added": "2026-12-23",
+  "summary": {
+    "it": "Un modello che fa da controllore riconosce chi è stato addestrato con ricompense sbagliate? Solo in parte. Con criteri specifici arriva al 90% di accuratezza bilanciata su risposte troppo lunghe o troppo positive, ma fatica negli altri casi. Nella programmazione, mostrare anche il ragionamento non dà miglioramenti rilevabili.",
+    "en": "Can a monitoring model recognise models trained with the wrong rewards? Only in part. With specific criteria it reaches 90% balanced accuracy on answers that are too long or too positive, but struggles in other cases. In coding, also showing the reasoning gives no detectable improvement."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.35224",
+  "arxiv": "2612.35224"
+}

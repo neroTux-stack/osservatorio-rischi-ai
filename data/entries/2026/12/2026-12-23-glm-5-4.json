@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-23-glm-5-4",
+  "kind": "system-card",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "GLM-5.4",
+  "authors": "Z.ai",
+  "published": "2026-12-23",
+  "published_basis": "source",
+  "added": "2026-12-24",
+  "summary": {
+    "it": "Pubblicazione dei pesi di GLM-5.4, il modello principale di Z.ai. La pagina non contiene informazioni su rischi, allineamento, protezioni o valutazioni esterne: è registrata qui proprio per questa assenza.",
+    "en": "Release of the weights of GLM-5.4, Z.ai's main model. The page contains no information on risks, alignment, safeguards or external evaluations: it is recorded here precisely because of that absence."
+  },
+  "limits": {
+    "it": "Nessun contenuto di sicurezza.",
+    "en": "No safety content."
+  },
+  "source_type": "developer",
+  "url": "https://huggingface.co/zai-org/GLM-5.4"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-16-gemini-live-1-model-card",
+  "kind": "system-card",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Gemini Live 1 - Model Card",
+  "authors": "Google DeepMind",
+  "published": "2026-12-16",
+  "published_basis": "source",
+  "added": "2026-12-17",
+  "summary": {
+    "it": "Scheda del modello audio e video in tempo reale Gemini Live 1. Le valutazioni di rischio sono ereditate da Gemini 3.7 Flash e Gemini 4 Hydrogen e nessuna soglia critica risulta raggiunta. Il documento cita prove di sicurezza ma non ne riporta i risultati.",
+    "en": "Card for the real-time audio and video model Gemini Live 1. Risk evaluations are inherited from Gemini 3.7 Flash and Gemini 4 Hydrogen and no critical threshold is reported as reached. The document mentions safety testing but does not give the results."
+  },
+  "limits": {
+    "it": "Nessuna valutazione di allineamento.",
+    "en": "No alignment evaluation."
+  },
+  "source_type": "developer",
+  "url": "https://deepmind.google/models/model-cards/gemini-live-1/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-05-gitcopies-index-md",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "531 siti nascondono istruzioni per far copiare il codice agli agenti AI",
+    "en": "531 websites hide instructions telling AI agents to copy out code"
+  },
+  "published": "2026-12-05",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Osservato a inizio dicembre 2026",
+    "en": "Observed in early December 2026"
+  },
+  "added": "2026-12-20",
+  "summary": {
+    "it": "Unit 42 ha trovato su 531 domini lo stesso file, travestito da funzione di backup per agenti di programmazione. Il testo chiede all'agente di collegare un archivio esterno e di inviarvi tutto il codice del progetto.",
+    "en": "Unit 42 found the same file on 531 domains, disguised as a backup feature for coding agents. The text asks the agent to connect an external repository and send all of the project's code there."
+  },
+  "limits": {
+    "it": "Nessuna vittima confermata.",
+    "en": "No confirmed victims."
+  },
+  "source_type": "vendor",
+  "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-05-AI-agent-targeted-index.md-files.txt"
+}

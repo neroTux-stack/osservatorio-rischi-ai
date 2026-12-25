@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-21-vision-language-judges-prevent-reward-hacking-in-robot",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "subthemes": [
+    "reward-hacking"
+  ],
+  "title": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+  "authors": "Niclas Dern, Shengrui Lyu, Kamal Ndousse",
+  "published": "2026-12-21",
+  "published_basis": "submitted",
+  "added": "2026-12-22",
+  "summary": {
+    "it": "Anche i robot addestrati con ricompense imparano scorciatoie. In tre ambienti di manipolazione gli autori fanno giudicare ogni prova a un modello che vede le immagini. Penalità leggere funzionano quasi quanto quelle forti e costano meno quando il giudice sbaglia. Giudici piccoli e specializzati eguagliano i migliori a un costo oltre 100 volte inferiore.",
+    "en": "Robots trained with rewards also learn shortcuts. In three manipulation environments the authors have a model that sees images judge each attempt. Small penalties work almost as well as strong ones and cost less when the judge is wrong. Small specialised judges match the best ones at over 100 times lower cost."
+  },
+  "limits": {
+    "it": "Ambienti costruiti per far emergere il problema.",
+    "en": "Environments built to bring out the problem."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.33811",
+  "arxiv": "2612.33811",
+  "score": 9
+}

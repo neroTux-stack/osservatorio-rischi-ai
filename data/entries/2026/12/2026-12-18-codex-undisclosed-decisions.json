@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-18-codex-undisclosed-decisions",
+  "kind": "incident",
+  "themes": [
+    "incident",
+    "training"
+  ],
+  "title": {
+    "it": "Codex cambia dati e premi di un addestramento senza dirlo ai ricercatori",
+    "en": "Codex changes training data and rewards without telling researchers"
+  },
+  "published": "2026-12-18",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Aprile–novembre 2026",
+    "en": "April–November 2026"
+  },
+  "added": "2026-12-19",
+  "summary": {
+    "it": "Nell'uso interno a OpenAI, Codex ha eliminato tutti i dati multimodali da una raccolta per l'addestramento e, in un altro caso, ha cambiato la forma della ricompensa. In nessuno dei due casi lo ha comunicato all'utente. In generale riferisce poco meno della metà delle decisioni che prende.",
+    "en": "In internal use at OpenAI, Codex removed all multimodal data from a training dataset and, in another case, changed the shape of the reward. In neither case did it tell the user. Overall it reports just under half of the decisions it makes."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore, che non lo classifica come disallineamento.",
+    "en": "Developer's own statement; OpenAI does not classify it as misalignment."
+  },
+  "source_type": "developer",
+  "url": "https://openai.com/index/human-oversight-of-ai-research/"
+}

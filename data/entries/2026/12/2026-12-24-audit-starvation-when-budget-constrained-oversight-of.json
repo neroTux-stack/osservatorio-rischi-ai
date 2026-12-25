@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-24-audit-starvation-when-budget-constrained-oversight-of",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+  "authors": "Aymen Fakhreddine",
+  "published": "2026-12-24",
+  "published_basis": "submitted",
+  "added": "2026-12-25",
+  "summary": {
+    "it": "Con pochi controlli umani a disposizione, di solito si verificano le azioni che sembrano più sospette. Su 10.800 decisioni di agenti, questo metodo trascura interi tipi di violazione, anche peggio di controlli a caso, e le medie non lo mostrano. Una distribuzione più equilibrata recupera i tipi trascurati, con un vantaggio netto solo nei casi più gravi.",
+    "en": "With few human audits available, the actions that look most suspicious are usually checked. On 10,800 agent decisions, this method neglects whole types of violation, even worse than random audits, and averages do not show it. A more balanced allocation recovers the neglected types, with a clear advantage only in the most severe cases."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.41276",
+  "arxiv": "2612.41276"
+}

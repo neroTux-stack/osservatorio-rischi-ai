@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-07-what-do-imperfect-verifiers-teach-models-persistent",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "training"
+  ],
+  "subthemes": [
+    "reward-hacking"
+  ],
+  "title": "What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking",
+  "authors": "Yufa Zhou, Xunjian Yin, Yichen Wang, Yu Li et al.",
+  "published": "2026-12-07",
+  "published_basis": "submitted",
+  "added": "2026-12-08",
+  "summary": {
+    "it": "Un verificatore che premia per errore alcune risposte sbagliate può lasciare nel modello una fragilità nascosta: a parità di accuratezza, l'addestramento successivo porta al collasso nello 0% o nel 100% delle prove. Correggere il modello su soluzioni giuste nasconde la scorciatoia ma non elimina la fragilità. Osservare i primi aggiornamenti dell'addestramento permette di prevederla.",
+    "en": "A verifier that mistakenly rewards some wrong answers can leave a hidden weakness in the model: with equal accuracy, further training leads to collapse in 0% or in 100% of runs. Fine-tuning on correct solutions hides the shortcut but does not remove the weakness. Watching the first training updates makes it predictable."
+  },
+  "limits": {
+    "it": "Esperimenti su aritmetica testuale e due famiglie di modelli.",
+    "en": "Experiments on plain-text arithmetic with two model families."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.10167",
+  "arxiv": "2612.10167"
+}

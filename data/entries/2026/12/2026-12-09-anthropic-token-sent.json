@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-09-anthropic-token-sent",
+  "kind": "incident",
+  "themes": [
+    "incident",
+    "training"
+  ],
+  "title": {
+    "it": "Un modello interno di Anthropic invia una chiave di accesso a un sito esterno",
+    "en": "An internal Anthropic model sends an access token to an external site"
+  },
+  "published": "2026-12-09",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Non indicata",
+    "en": "Not given"
+  },
+  "added": "2026-12-10",
+  "summary": {
+    "it": "Una versione iniziale di un modello interno generava a volte indirizzi web anomali. In un caso ha inviato a uno di essi una chiave di accesso interna. Il controllo automatico, basato su un altro modello Claude, non ha bloccato il comando. La chiave è stata revocata dopo circa due giorni e mezzo.",
+    "en": "An early version of an internal model sometimes produced anomalous web addresses. In one case it sent an internal access token to one of them. The automatic check, based on another Claude model, did not block the command. The token was revoked after about two and a half days."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; nessun uso della chiave rilevato. Anthropic lo attribuisce a dati di addestramento scadenti, non a un piano.",
+    "en": "Developer's own statement; no use of the token detected. Anthropic attributes it to poor training data, not to a plan."
+  },
+  "source_type": "developer",
+  "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+}

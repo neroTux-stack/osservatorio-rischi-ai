@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-21-how-robust-are-activation-probes-for-llm-monitors",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "deception"
+  ],
+  "title": "How Robust Are Activation Probes for LLM Monitors? Deployment Shifts and Adaptive Evasion",
+  "authors": "Yiqi Dong, Tom Yan, Natasha Jaques, Simon Shaolei Du",
+  "published": "2026-12-21",
+  "published_basis": "submitted",
+  "added": "2026-12-22",
+  "summary": {
+    "it": "Le sonde che cercano errori e inganni nelle attivazioni reggono bene alle parafrasi, ma peggiorano nei testi lunghi, dove segnalano anche parti innocue. Se un modello viene modificato apposta per sfuggire, continua a dire il falso e anche sonde riaddestrate lo scoprono meno.",
+    "en": "Probes that look for errors and deception in activations hold up well to paraphrases but get worse on long texts, where they also flag harmless parts. If a model is deliberately modified to evade them, it keeps giving untruthful answers and even retrained probes detect it less well."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.33942",
+  "arxiv": "2612.33942"
+}

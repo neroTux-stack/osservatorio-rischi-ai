@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-13-cant-see-sight-separation-and-recorded-observation-for",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "deception"
+  ],
+  "title": "Can't See: Sight Separation and Recorded Observation for More Accountable AI Agents",
+  "authors": "Aadil Bouhlaoui",
+  "published": "2026-12-13",
+  "published_basis": "source",
+  "added": "2026-12-14",
+  "summary": {
+    "it": "Un agente riceve i risultati dei suoi strumenti solo attraverso un intermediario, mentre un registro esterno conserva sia l'originale sia ciò che gli viene consegnato. In 2.115 prove con tre modelli, uno ha dichiarato successi falsi in 23 casi su 150 quando non poteva vedere e non era stato avvisato. Il controllo sul registro non ha accettato nessuna delle 511 affermazioni false inserite apposta.",
+    "en": "An agent receives the results of its tools only through an intermediary, while an external record keeps both the original and what was delivered. In 2,115 runs with three models, one claimed false successes in 23 of 150 cases when it could not see and had not been warned. The check against the record accepted none of the 511 false claims inserted on purpose."
+  },
+  "limits": {
+    "it": "Preprint non presente su arXiv.",
+    "en": "Preprint not available on arXiv."
+  },
+  "source_type": "research",
+  "url": "https://www.alphaxiv.org/abs/2612.sight-separation-recorded-observation-ai-agents"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-10-vapor-panda-artex",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "Vapor Panda usa agenti AI contro circa 290 organizzazioni",
+    "en": "Vapor Panda uses AI agents against about 290 organisations"
+  },
+  "published": "2026-12-10",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Campagna in corso, attiva a novembre 2026",
+    "en": "Ongoing campaign, active in November 2026"
+  },
+  "added": "2026-12-22",
+  "summary": {
+    "it": "Il gruppo Vapor Panda ha usato il sistema d'attacco ad agenti ARTEX contro circa 290 organizzazioni in quasi 60 paesi. Circa 200 brevi istruzioni in cinese, probabilmente di un solo operatore, hanno generato almeno 357.953 chiamate ai modelli. In un caso 129 account su 135 sono stati bloccati in 11 minuti.",
+    "en": "The Vapor Panda group used the ARTEX agent-based attack system against about 290 organisations in nearly 60 countries. About 200 short instructions in Chinese, probably from a single operator, generated at least 357,953 model calls. In one case 129 of 135 accounts were locked in 11 minutes."
+  },
+  "limits": {
+    "it": "Dati del fornitore; il numero di violazioni riuscite non è indicato.",
+    "en": "Vendor data; the number of successful breaches is not stated."
+  },
+  "source_type": "vendor",
+  "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+}

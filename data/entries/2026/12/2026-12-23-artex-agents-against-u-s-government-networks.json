@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-23-artex-agents-against-u-s-government-networks",
+  "kind": "report",
+  "themes": [
+    "misuse"
+  ],
+  "title": "ARTEX Agents Against U.S. Government Networks",
+  "authors": "SOCRadar Threat Research Unit",
+  "published": "2026-12-23",
+  "published_basis": "source",
+  "added": "2026-12-25",
+  "summary": {
+    "it": "SOCRadar analizza cinque server esposti usati per attacchi con agenti AI basati su ARTEX contro reti del governo USA. Le organizzazioni attaccate o sondate sono 51. Da una sono stati sottratti 1.221 file. Sistemi con ARTEX o simili risultano su 23.755 macchine in 103 paesi.",
+    "en": "SOCRadar analyses five exposed servers used for attacks with ARTEX-based AI agents against US government networks. There are 51 organisations attacked or probed. From one of them 1,221 files were taken. Systems running ARTEX or similar tools appear on 23,755 machines in 103 countries."
+  },
+  "limits": {
+    "it": "Dati del fornitore, senza verifica indipendente; modelli AI non indicati.",
+    "en": "Vendor data, without independent verification; AI models not stated."
+  },
+  "source_type": "vendor",
+  "url": "https://socradar.io/research/artex-agents-us-government-networks/"
+}

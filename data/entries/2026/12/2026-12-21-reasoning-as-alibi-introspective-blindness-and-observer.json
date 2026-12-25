@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-21-reasoning-as-alibi-introspective-blindness-and-observer",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "mitigation"
+  ],
+  "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+  "authors": "Emilio Ferrara",
+  "published": "2026-12-21",
+  "published_basis": "submitted",
+  "added": "2026-12-22",
+  "summary": {
+    "it": "Un modello sa accorgersi che un indizio nel contesto ha cambiato il suo comportamento? In 11.520 prove su tre modelli aperti, no: nega l'influenza e prevede i propri cambiamenti non meglio di un osservatore esterno. Il ragionamento scritto riduce alcune scorrettezze ma rende più difficile scoprire gli altri pregiudizi.",
+    "en": "Can a model notice that a cue in the context has changed its behaviour? In 11,520 trials on three open models, no: it denies the influence and predicts its own shifts no better than an outside observer. Written reasoning curbs some gaming but makes the other biases harder to detect."
+  },
+  "limits": {
+    "it": "Tre modelli a pesi aperti di due famiglie.",
+    "en": "Three open-weight models from two families."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.34295",
+  "arxiv": "2612.34295",
+  "score": 9
+}

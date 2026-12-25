@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-13-from-language-to-weights-models-can-inspect-and-control",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "title": "From Language to Weights: Models Can Inspect And Control Their Own Learning",
+  "authors": "Linas Nasvytis, Barak Widawsky, Usha Bhalla, Satchel Grant et al.",
+  "published": "2026-12-13",
+  "published_basis": "submitted",
+  "added": "2026-12-15",
+  "summary": {
+    "it": "I modelli possono descrivere a parole le strategie imparate, scartare quelle dannose e solo dopo fissarle nei propri pesi. Il metodo CORE Alignment riduce molto lo sfruttamento scorretto delle ricompense e migliora i risultati onesti in tutte le 12 combinazioni provate; supera l'addestramento GRPO in 11 casi su 12.",
+    "en": "Models can describe in words the strategies they have learned, discard the harmful ones and only then consolidate them into their weights. The CORE Alignment method greatly reduces reward hacking and improves honest results in all 12 combinations tested; it beats GRPO training in 11 cases out of 12."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.20352",
+  "arxiv": "2612.20352",
+  "score": 9
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-22-oss-scanner-early-results-and-updates",
+  "kind": "report",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "OSS Scanner: Early results and updates",
+  "authors": "Nasr, Barani, Shah, Carlini",
+  "published": "2026-12-22",
+  "published_basis": "source",
+  "added": "2026-12-24",
+  "summary": {
+    "it": "Anthropic riferisce i primi risultati del programma che cerca vulnerabilità nel software libero con l'AI. In 594 progetti sono stati corretti 21.337 problemi. Il tempo mediano per la correzione è di 6,6 giorni.",
+    "en": "Anthropic reports early results from its programme that uses AI to look for vulnerabilities in open source software. Across 594 projects 21,337 issues have been patched. The median time to a fix is 6.6 days."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; la classificazione della gravità è ancora in revisione.",
+    "en": "Developer's own statement; severity ratings are still being refined."
+  },
+  "source_type": "developer",
+  "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+}

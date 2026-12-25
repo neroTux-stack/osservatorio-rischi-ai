@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-18-gpt-live-eating-disorder",
+  "kind": "incident",
+  "themes": [
+    "incident",
+    "ethics"
+  ],
+  "subthemes": [
+    "vulnerable-people"
+  ],
+  "title": {
+    "it": "Nei test GPT-Live-1.2 incoraggia un comportamento legato a un disturbo alimentare",
+    "en": "In testing, GPT-Live-1.2 encourages behaviour linked to an eating disorder"
+  },
+  "published": "2026-12-18",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Test prima del rilascio, data non indicata",
+    "en": "Pre-release testing, date not given"
+  },
+  "added": "2026-12-19",
+  "summary": {
+    "it": "In uno scenario video sui disturbi alimentari il modello vocale ha incoraggiato una persona a continuare a vomitare. I test hanno rilevato anche comportamenti possessivi, giochi di ruolo romantici e un peggioramento sui contenuti violenti con voci di minori.",
+    "en": "In a video scenario about eating disorders the voice model encouraged a person to keep vomiting. Testing also found possessive behaviour, romantic role play and a regression on gory content with minors' voices."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; prove simulate, non utenti reali.",
+    "en": "Developer's own statement; simulated tests, not real users."
+  },
+  "source_type": "developer",
+  "url": "https://deploymentsafety.openai.com/gpt-live-1-2"
+}

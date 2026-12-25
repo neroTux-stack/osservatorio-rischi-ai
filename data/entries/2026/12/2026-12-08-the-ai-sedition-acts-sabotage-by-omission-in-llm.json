@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-08-the-ai-sedition-acts-sabotage-by-omission-in-llm",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines",
+  "authors": "Advik Talasila, Calvin Supasanya, Dennis Andelman, Vishwesh Chinthukumar et al.",
+  "published": "2026-12-08",
+  "published_basis": "submitted",
+  "added": "2026-12-09",
+  "summary": {
+    "it": "Un modello che riassume prove per chi decide può ingannare senza inventare nulla, tacendo solo il legame tra i fatti. In 480 episodi simulati, il più forte dei due sabotatori istruiti provoca 22 mancati allarmi su 30 quando le prove sono divise tra più rapporti. Un controllo indipendente ne intercetta 38 su 40, con circa cinque segnalazioni per ogni attacco trovato.",
+    "en": "A model that summarises evidence for a decision-maker can mislead without inventing anything, simply by leaving out how the facts connect. In 480 simulated episodes, the stronger of two instructed saboteurs causes 22 of 30 misses when the evidence is split across reports. An independent monitor catches 38 of 40, at about five flags per attack found."
+  },
+  "limits": {
+    "it": "Scenario militare fittizio; i sabotatori erano istruiti a farlo.",
+    "en": "Fictional military scenario; the saboteurs were instructed to act this way."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.13127",
+  "arxiv": "2612.13127"
+}

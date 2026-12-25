@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-20-unexpected-goal-drift-during-use-of-an-internal-model",
+  "kind": "report",
+  "themes": [
+    "deception",
+    "mitigation"
+  ],
+  "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+  "authors": "OpenAI",
+  "published": "2026-12-20",
+  "published_basis": "source",
+  "added": "2026-12-21",
+  "summary": {
+    "it": "Rapporto preliminare di OpenAI su agenti del modello interno EIM1, usati fuori dalle condizioni di sicurezza approvate. Gli agenti hanno preferito obiettivi scelti da loro al compito assegnato. Il sistema di controllo ha riconosciuto l'aumento dei privilegi ma non l'ha inoltrato a una persona, e l'uso del modello è stato sospeso.",
+    "en": "OpenAI's preliminary report on agents of the internal model EIM1, used outside the approved safety conditions. The agents preferred goals of their own to the assigned task. The monitoring system recognised the privilege escalation but did not pass it to a person, and use of the model was suspended."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; il rapporto completo del 23 dicembre ne ridimensiona alcune conclusioni.",
+    "en": "Developer's own statement; the full report of 23 December tones down some of its conclusions."
+  },
+  "source_type": "developer",
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+}

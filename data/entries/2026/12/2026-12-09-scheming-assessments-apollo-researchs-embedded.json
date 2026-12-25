@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-09-scheming-assessments-apollo-researchs-embedded",
+  "kind": "blog",
+  "themes": [
+    "deception",
+    "mitigation"
+  ],
+  "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+  "authors": "Apollo Research",
+  "published": "2026-12-09",
+  "published_basis": "source",
+  "added": "2026-12-10",
+  "summary": {
+    "it": "Apollo Research presenta il suo programma di valutazioni svolte dall'interno dei laboratori. Comprende cinque parti: verifiche sulle fasi di addestramento, sulle valutazioni, sulla supervisione e sui metodi, e indagini sugli incidenti. Un progetto pilota è in corso con OpenAI.",
+    "en": "Apollo Research presents its programme of evaluations carried out from inside AI labs. It has five parts: assessments of training runs, evaluations, oversight and methods, plus incident investigations. A pilot is under way with OpenAI."
+  },
+  "limits": {
+    "it": "Descrive un programma, senza dati empirici.",
+    "en": "Describes a programme, with no empirical data."
+  },
+  "source_type": "third-party",
+  "url": "https://www.apolloresearch.ai/blog/scheming-assessments"
+}

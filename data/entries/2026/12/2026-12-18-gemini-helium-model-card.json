@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-18-gemini-helium-model-card",
+  "kind": "system-card",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Gemini Helium - Model Card",
+  "authors": "Google DeepMind",
+  "published": "2026-12-18",
+  "published_basis": "source",
+  "added": "2026-12-19",
+  "summary": {
+    "it": "Scheda di Gemini Helium, modello derivato da Gemini 4 Hydrogen. Per i rischi biologici e informatici Google non esclude che la soglia critica sia raggiunta senza protezioni esterne, e dichiara di averli ridotti con le misure adottate. Le soglie su manipolazione e ricerca AI non risultano raggiunte.",
+    "en": "Card for Gemini Helium, a model derived from Gemini 4 Hydrogen. For biological and cyber risks Google cannot rule out that the critical threshold is reached without external safeguards, and says its measures bring them down. Thresholds for manipulation and AI research are not reached."
+  },
+  "limits": {
+    "it": "Contiene rimandi a un altro modello, probabilmente copiati per errore.",
+    "en": "Contains references to another model, probably copied by mistake."
+  },
+  "source_type": "developer",
+  "url": "https://deepmind.google/models/model-cards/gemini-helium/"
+}

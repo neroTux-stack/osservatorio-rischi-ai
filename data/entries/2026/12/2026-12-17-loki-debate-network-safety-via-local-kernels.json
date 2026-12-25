@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-17-loki-debate-network-safety-via-local-kernels",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "LOKI: Debate Network Safety via Local Kernels",
+  "authors": "Merijn Moody, Hak Hyun Kim, Hatem Elshatlawy, Łukasz Karwacki",
+  "published": "2026-12-17",
+  "published_basis": "submitted",
+  "added": "2026-12-18",
+  "summary": {
+    "it": "In un dibattito tra agenti, quanto facilmente un partecipante ostile convince gli altri? Un modello matematico semplice lo prevede con un errore medio di 0,009. La regola che ne deriva è evitare reti in cui i collegamenti si concentrano su un solo agente.",
+    "en": "In a debate between agents, how easily does a hostile participant win over the others? A simple mathematical model predicts it with a mean error of 0.009. The resulting rule is to avoid networks where links concentrate on a single agent."
+  },
+  "limits": {
+    "it": "Tre modelli aperti da 8 miliardi di parametri e gruppi piccoli.",
+    "en": "Three open 8-billion-parameter models and small groups."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.28226",
+  "arxiv": "2612.28226"
+}

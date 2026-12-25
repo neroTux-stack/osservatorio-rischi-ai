@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-02-airbnb-v-tillman",
+  "kind": "incident",
+  "themes": [
+    "ethics",
+    "incident"
+  ],
+  "subthemes": [
+    "privacy"
+  ],
+  "title": {
+    "it": "Un giudice tratta la lettura di un documento riservato da parte di un agente AI come una divulgazione",
+    "en": "A judge treats an AI agent's reading of a confidential document as a disclosure"
+  },
+  "published": "2026-12-02",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Ordinanza del 2 dicembre 2026",
+    "en": "Order of 2 December 2026"
+  },
+  "added": "2026-12-14",
+  "summary": {
+    "it": "In una causa contro Airbnb, l'agente AI sul computer di una parte senza avvocato ha letto una perizia coperta da riservatezza. Il giudice ha vietato in modo permanente l'accesso dell'AI ai materiali riservati di Airbnb nella causa e ha ordinato inventario, rimozione e dichiarazione giurata. Ha respinto come eccessivo il divieto totale di usare l'AI.",
+    "en": "In a case against Airbnb, the AI agent on the computer of a party without a lawyer read an expert report covered by confidentiality. The judge permanently barred AI access to Airbnb's confidential material in the case and ordered an inventory, removal and a sworn certification. A total ban on using AI was rejected as too broad."
+  },
+  "limits": {
+    "it": "Danno concreto non chiaro; è stato chiesto il riesame dell'ordinanza.",
+    "en": "Actual harm unclear; a review of the order has been requested."
+  },
+  "source_type": "public-record",
+  "url": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-08-clickfix-opencode",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "Una falsa verifica installa un agente AI legittimo e lo usa contro la vittima",
+    "en": "A fake check installs a legitimate AI agent and turns it against the victim"
+  },
+  "published": "2026-12-08",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Dicembre 2026 (rapporto dell'8 dicembre)",
+    "en": "December 2026 (report of 8 December)"
+  },
+  "added": "2026-12-12",
+  "summary": {
+    "it": "Una falsa verifica anti-robot convince l'utente a eseguire un comando. Questo installa un'estensione malevola del browser e avvia l'agente di programmazione OpenCode senza richieste di conferma. Gli attaccanti lo guidano a distanza con istruzioni diverse per ogni computer. I bersagli sono utenti di criptovalute.",
+    "en": "A fake anti-robot check persuades the user to run a command. This installs a malicious browser extension and starts the OpenCode coding agent without permission prompts. The attackers steer it remotely with different instructions for each computer. The targets are cryptocurrency users."
+  },
+  "limits": {
+    "it": "Trovate istruzioni per rubare password e portafogli, ma non osservate in uso; vittime non contate.",
+    "en": "Instructions for stealing passwords and wallets were found but not seen in use; victims were not counted."
+  },
+  "source_type": "vendor",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent"
+}

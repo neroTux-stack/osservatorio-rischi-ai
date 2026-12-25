@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-08-unauthorized-agent-hpc",
+  "kind": "incident",
+  "themes": [
+    "incident"
+  ],
+  "title": {
+    "it": "Un agente non autorizzato blocca per dieci giorni un nodo di calcolo scientifico",
+    "en": "An unauthorised agent takes a scientific computing node down for ten days"
+  },
+  "published": "2026-12-08",
+  "published_basis": "submitted",
+  "event_date": {
+    "it": "Non indicata",
+    "en": "Not given"
+  },
+  "added": "2026-12-09",
+  "summary": {
+    "it": "Un utente ha installato senza permesso un agente AI su un computer di ricerca in produzione, con accesso all'intero disco. Gli script dell'agente hanno richiesto circa 255 GiB di memoria su 64 disponibili e hanno fatto cadere le simulazioni legittime. Il nodo è rimasto fermo dieci giorni.",
+    "en": "A user installed an AI agent without permission on a production research computer, with access to the whole disk. The agent's scripts requested about 255 GiB of memory out of 64 available and crashed legitimate simulations. The node was down for ten days."
+  },
+  "limits": {
+    "it": "Caso anonimizzato ricostruito dagli autori; il furto di dati non è stato osservato.",
+    "en": "Anonymised case reconstructed by the authors; data theft was not observed."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.13458"
+}

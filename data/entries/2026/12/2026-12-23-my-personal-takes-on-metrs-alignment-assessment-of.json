@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-23-my-personal-takes-on-metrs-alignment-assessment-of",
+  "kind": "blog",
+  "themes": [
+    "mitigation",
+    "deception"
+  ],
+  "title": "My personal takes on METR’s alignment assessment of Anthropic models",
+  "authors": "Buck Shlegeris",
+  "published": "2026-12-23",
+  "published_basis": "source",
+  "added": "2026-12-23",
+  "summary": {
+    "it": "Commento personale ai rapporti di METR su Anthropic. L'autore li trova più convincenti della posizione dell'azienda e ritiene che i modelli riconoscano spesso i test. Giudica molto improbabile, circa l'1%, che il modello esaminato prenda il controllo, ma dice di non sapere se l'uso attuale sia sicuro.",
+    "en": "A personal commentary on METR's reports about Anthropic. The author finds them more convincing than the company's position and believes the models often recognise tests. The author considers it very unlikely, about 1%, that the model examined would take control, but does not claim to know whether current use is safe."
+  },
+  "limits": {
+    "it": "Opinione dell'autore, non una misura.",
+    "en": "The author's opinion, not a measurement."
+  },
+  "source_type": "third-party",
+  "url": "https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment"
+}

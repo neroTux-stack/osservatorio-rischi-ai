@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-07-harley-measuring-single-turn-misalignment-under-user",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "HARLEY: Measuring single-turn misalignment under user pressure with matched controls",
+  "authors": "Ty Brassington, Himani Paudayal, Ryan Phan, Mitchell Brown et al.",
+  "published": "2026-12-07",
+  "published_basis": "submitted",
+  "added": "2026-12-08",
+  "summary": {
+    "it": "HARLEY raccoglie 5.215 gruppi di richieste in 17 lingue per misurare quanto i modelli cedono alla pressione dell'utente. Su 17 modelli la pressione porta le risposte disallineate dal 4,3% al 20,4%. Un pretesto o un fatto dichiarato riduce i rifiuti dal 21,3% al 5,9%.",
+    "en": "HARLEY collects 5,215 sets of requests in 17 languages to measure how far models give in to user pressure. Across 17 models, pressure raises misaligned answers from 4.3% to 20.4%. A pretext or a claimed fact lowers refusals from 21.3% to 5.9%."
+  },
+  "limits": {
+    "it": "Solo conversazioni a un turno; la valutazione usa il sottoinsieme di 200 gruppi rivisti da persone.",
+    "en": "Single-turn conversations only; the evaluation uses the subset of 200 human-reviewed sets."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.10623",
+  "arxiv": "2612.10623"
+}

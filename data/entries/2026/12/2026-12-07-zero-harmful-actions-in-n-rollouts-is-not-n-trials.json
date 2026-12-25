@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-07-zero-harmful-actions-in-n-rollouts-is-not-n-trials",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "deception"
+  ],
+  "title": "Zero Harmful Actions in N Rollouts Is Not N Trials: Independence-Based Safety Bounds Are Too Narrow for Clustered Rollouts",
+  "authors": "M. Wadhwa, A. Miglani, H. Dhull, P. Gupta et al.",
+  "published": "2026-12-07",
+  "published_basis": "source",
+  "added": "2026-12-08",
+  "summary": {
+    "it": "Zero azioni dannose in N prove non significa che il rischio sia sotto 3/N, perché le prove dello stesso scenario si somigliano. Con 0 ricatti su 1.500 prove in 15 scenari, il limite superiore è 1,02% con un'ipotesi prudente e 18,1% senza ipotesi, contro lo 0,20% del calcolo abituale. Gli autori ricalcolano otto risultati già pubblicati.",
+    "en": "Zero harmful actions in N runs does not mean the risk is below 3/N, because runs of the same scenario resemble one another. With 0 blackmails in 1,500 runs over 15 scenarios, the upper bound is 1.02% under a cautious assumption and 18.1% with none, against 0.20% from the usual calculation. The authors recompute eight published results."
+  },
+  "limits": {
+    "it": "Una sola serie di test, modelli aperti piccoli, etichette assegnate da un LLM senza verifica umana.",
+    "en": "A single test suite, small open models, labels assigned by an LLM without human validation."
+  },
+  "source_type": "research",
+  "url": "https://www.alphaxiv.org/abs/2612.clustered-rollouts-safety-bounds"
+}

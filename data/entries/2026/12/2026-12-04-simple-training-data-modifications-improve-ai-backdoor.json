@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-04-simple-training-data-modifications-improve-ai-backdoor",
+  "kind": "paper",
+  "themes": [
+    "misuse",
+    "training"
+  ],
+  "subthemes": [
+    "data-poisoning"
+  ],
+  "title": "Simple Training Data Modifications improve AI Backdoor Persistence",
+  "authors": "Will Knottenbelt, Felix Tudose, Divya Agarwal",
+  "published": "2026-12-04",
+  "published_basis": "submitted",
+  "added": "2026-12-07",
+  "summary": {
+    "it": "Due tecniche semplici rendono più resistenti le backdoor inserite nei dati di addestramento. Su OLMo-3, dopo un miliardo di token di addestramento pulito, il successo dell'attacco passa da 0,12 a 0,77 se il modello impara a giustificarsi nel ragionamento, e a 0,96 aggiungendo dati simili a quelli delle fasi successive.",
+    "en": "Two simple techniques make backdoors planted in training data more persistent. On OLMo-3, after one billion tokens of clean training, attack success goes from 0.12 to 0.77 when the model learns to justify itself in its reasoning, and to 0.96 when data resembling later training stages is added."
+  },
+  "limits": {
+    "it": "Resta incerto se una backdoor sopravviva a un addestramento completo di frontiera.",
+    "en": "Whether a backdoor would survive a full frontier training run remains uncertain."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.07614",
+  "arxiv": "2612.07614"
+}

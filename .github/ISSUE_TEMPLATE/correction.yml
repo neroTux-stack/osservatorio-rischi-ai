@@ -1,0 +1,22 @@
+name: Segnala un errore / Report an error
+description: Una voce contiene un errore / An entry contains an error
+title: "Correzione / Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Voce / Entry
+      description: Titolo o indirizzo della voce / Title or address of the entry
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Che cosa non va / What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Punto della fonte che lo mostra / Passage in the source that shows it

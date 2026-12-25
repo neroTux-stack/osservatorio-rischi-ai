@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-24-hy4-1-flash",
+  "kind": "system-card",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Hy4.1 flash",
+  "authors": "Tencent Hunyuan",
+  "published": "2026-12-24",
+  "published_basis": "estimated",
+  "added": "2026-12-24",
+  "summary": {
+    "it": "Modello a pesi aperti di Tencent proposto anche per controllare un computer in autonomia. La pagina riporta prestazioni ma nessuna informazione su rischi, protezioni o valutazioni esterne: è registrata qui proprio per questa assenza.",
+    "en": "Open-weight model from Tencent, also promoted for operating a computer on its own. The page reports performance but no information on risks, safeguards or external evaluations: it is recorded here precisely because of that absence."
+  },
+  "limits": {
+    "it": "Nessun contenuto di sicurezza; la data è quella dell'ultimo aggiornamento della pagina.",
+    "en": "No safety content; the date is that of the page's latest update."
+  },
+  "source_type": "developer",
+  "url": "https://huggingface.co/tencent/Hy4.1-flash"
+}

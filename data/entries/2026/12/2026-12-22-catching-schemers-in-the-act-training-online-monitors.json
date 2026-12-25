@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-22-catching-schemers-in-the-act-training-online-monitors",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "deception"
+  ],
+  "title": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+  "authors": "Akshat Naik, Thierry Blankenstein, Aditya Sinha, Rich Barton-Cooper et al.",
+  "published": "2026-12-22",
+  "published_basis": "submitted",
+  "added": "2026-12-23",
+  "summary": {
+    "it": "Di solito gli agenti vengono controllati a lavoro finito, quando il danno può essere già fatto. Gli autori addestrano controllori che valutano ogni passo in tempo reale. Il loro Qwen3.8-27B supera GPT-5.6 Sol con un costo 14 volte inferiore e metà del tempo; solo Gemini 3.1 Pro fa leggermente meglio, a 10 volte il costo.",
+    "en": "Agents are usually checked once the work is done, when the harm may already have happened. The authors train monitors that assess each step in real time. Their Qwen3.8-27B beats GPT-5.6 Sol at 14 times lower cost and half the time; only Gemini 3.1 Pro does slightly better, at 10 times the cost."
+  },
+  "limits": {
+    "it": "Metodo di valutazione approssimato, dichiarato dagli autori.",
+    "en": "Approximate evaluation method, as stated by the authors."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.37493",
+  "arxiv": "2612.37493",
+  "score": 10
+}

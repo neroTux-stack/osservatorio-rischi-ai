@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Ricerche, rapporti e incidenti sui rischi dell’AI, in italiano e in inglese. Research, reports and incidents on AI risks, in Italian and English.">
+  <title>Osservatorio rischi AI</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#list" id="skip" data-t="skip">Vai all’elenco</a>
+  <header class="top">
+    <nav data-t-label="title">
+      <a href="method.html" id="method-link" data-t="nav.method">Metodo</a>
+      <a href="https://github.com/neroTux-stack/osservatorio-rischi-ai" data-t="nav.repo">Dati e codice</a>
+    </nav>
+    <div class="langs" role="group" data-t-label="language">
+      <button type="button" data-lang="it" lang="it" aria-pressed="false">Italiano</button>
+      <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+    </div>
+  </header>
+  <main>
+    <h1 data-t="title">Osservatorio rischi AI</h1>
+    <p class="intro" data-t="intro"></p>
+
+    <section class="strip" data-t-label="strip.label">
+      <div class="strip-days" id="strip"></div>
+      <p class="legend">
+        <span class="key key-work" data-t="strip.works"></span>
+        <span class="key key-incident" data-t="strip.incidents"></span>
+        <span class="hint" data-t="strip.hint"></span>
+      </p>
+    </section>
+
+    <form class="filters" id="filters" role="search">
+      <label class="field field-q"><span data-t="search.label"></span>
+        <input type="search" name="q" autocomplete="off" data-t-placeholder="search.placeholder"></label>
+      <label class="field"><span data-t="filters.theme"></span><select name="theme"></select></label>
+      <label class="field"><span data-t="filters.kind"></span><select name="kind"></select></label>
+      <label class="field"><span data-t="filters.source"></span><select name="source"></select></label>
+      <label class="field"><span data-t="filters.period"></span><select name="period"></select></label>
+    </form>
+
+    <div class="status">
+      <p id="count" role="status" data-t="loading"></p>
+      <button type="button" class="reset" id="reset" data-t="filters.reset" hidden></button>
+    </div>
+    <div id="list" tabindex="-1"></div>
+    <button type="button" class="more" id="more" hidden></button>
+    <noscript><p>Questa pagina richiede JavaScript. This page needs JavaScript.</p></noscript>
+  </main>
+</body>
+</html>

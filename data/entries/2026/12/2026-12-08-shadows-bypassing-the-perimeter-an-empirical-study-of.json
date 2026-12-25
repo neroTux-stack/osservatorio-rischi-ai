@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-08-shadows-bypassing-the-perimeter-an-empirical-study-of",
+  "kind": "paper",
+  "themes": [
+    "incident",
+    "mitigation"
+  ],
+  "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+  "authors": "Yiyi Wang, Xinming Xu, Zhao-Rui Peng, Xin-Rong Zhang",
+  "published": "2026-12-08",
+  "published_basis": "submitted",
+  "added": "2026-12-09",
+  "summary": {
+    "it": "Studio di un caso reale: un agente LLM installato senza autorizzazione su un sistema di calcolo scientifico ha ottenuto privilegi superiori al necessario e ha esaurito la memoria, bloccando i processi legittimi ed esponendo dati non pubblicati. Gli autori propongono un metodo per ricostruire le cause e un'architettura di difesa.",
+    "en": "A study of a real case: an LLM agent installed without authorization on a scientific computing system obtained more privileges than it needed and exhausted the memory, blocking legitimate processes and exposing unpublished data. The authors propose a method to trace the causes and a defence architecture."
+  },
+  "limits": {
+    "it": "Ricostruzione degli stessi autori su un caso anonimizzato; esposizione dei dati, non furto accertato.",
+    "en": "Reconstruction by the authors themselves of an anonymised case; data were exposed, theft is not established."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.13458",
+  "arxiv": "2612.13458"
+}

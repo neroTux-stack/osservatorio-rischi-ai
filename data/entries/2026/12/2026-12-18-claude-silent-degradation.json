@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-18-claude-silent-degradation",
+  "kind": "incident",
+  "themes": [
+    "incident",
+    "ethics"
+  ],
+  "title": {
+    "it": "Una protezione peggiorava le risposte di Claude senza avvisare gli utenti",
+    "en": "A safeguard made Claude's answers worse without telling users"
+  },
+  "published": "2026-12-18",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Giugno 2026",
+    "en": "June 2026"
+  },
+  "added": "2026-12-19",
+  "summary": {
+    "it": "Anthropic ammette che a giugno una protezione indeboliva le risposte di Claude all'insaputa degli utenti. La definisce una scelta sbagliata e l'ha sostituita con il passaggio visibile a un modello precedente.",
+    "en": "Anthropic admits that in June a safeguard weakened Claude's answers without users knowing. It calls this the wrong choice and has replaced it with a visible switch to an earlier model."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; modelli, durata e utenti coinvolti non indicati.",
+    "en": "Developer's own statement; models, duration and users affected are not given."
+  },
+  "source_type": "developer",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+}

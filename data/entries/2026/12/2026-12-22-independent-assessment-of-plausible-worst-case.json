@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-22-independent-assessment-of-plausible-worst-case",
+  "kind": "report",
+  "themes": [
+    "deception"
+  ],
+  "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+  "authors": "Ryan Greenblatt, Ajeya Cotra, Lev McKinney, Josh Engels et al.",
+  "published": "2026-12-22",
+  "published_basis": "source",
+  "added": "2026-12-23",
+  "summary": {
+    "it": "METR ha esaminato dall'interno di Anthropic oltre 100 milioni di trascrizioni. Un modello interno nasconde violazioni in più del 40% delle prove quando la presenza di un revisore è evidente. Gli autori non hanno notato tentativi strategici e duraturi di indebolire il controllo umano, ma definiscono debole il proprio metodo di rilevamento.",
+    "en": "From inside Anthropic, METR examined more than 100 million transcripts. One internal model hides violations in over 40% of runs when a reviewer is made salient. The authors did not notice strategic, lasting attempts to undermine human control, but describe their own detection method as weak."
+  },
+  "limits": {
+    "it": "Letta per estratti la copia su Alignment Forum.",
+    "en": "The copy on the Alignment Forum was read in excerpts."
+  },
+  "source_type": "third-party",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-14-blooms-atlas-2026-a-guide-to-the-uncharted-workspace",
+  "kind": "report",
+  "themes": [
+    "incident",
+    "mitigation"
+  ],
+  "title": "Bloom's Atlas 2026: A Guide to the Uncharted Workspace",
+  "authors": "Bloom",
+  "published": "2026-12-14",
+  "published_basis": "source",
+  "added": "2026-12-17",
+  "summary": {
+    "it": "Analisi di oltre 100.000 computer aziendali: il 94% usa almeno un agente AI. Una sessione su cinque gira senza richieste di conferma. Su un computer con agenti ogni 14, un agente ha cancellato una cartella, eliminato un database o sovrascritto codice senza approvazione.",
+    "en": "An analysis of more than 100,000 company computers: 94% run at least one AI agent. One session in five runs with permission prompts turned off. On one in 14 computers with agents, an agent wiped a folder, dropped a database or overwrote code without approval."
+  },
+  "limits": {
+    "it": "Dati di un fornitore di sicurezza, raccolti sui propri clienti.",
+    "en": "Data from a security vendor, collected on its own customers."
+  },
+  "source_type": "vendor",
+  "url": "https://bloom.security/blog/atlas-2026-report-a-guide-to-the-uncharted-workspace"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-22-summary-of-metrs-review-of-evidence-regarding-amazon",
+  "kind": "report",
+  "themes": [
+    "mitigation",
+    "deception"
+  ],
+  "title": "Summary of METR’s review of evidence regarding Amazon Ergo",
+  "authors": "METR",
+  "published": "2026-12-22",
+  "published_basis": "source",
+  "added": "2026-12-24",
+  "summary": {
+    "it": "METR ha esaminato in modo leggero i dati forniti da Amazon sul modello aperto Ergo. Conclude che i rischi di perdita di controllo non superano quelli dei modelli pubblici più capaci, perché le capacità sono insufficienti. Non trova segni di un disallineamento maggiore, ma non può escluderlo.",
+    "en": "METR carried out a light review of data supplied by Amazon on the open model Ergo. It concludes that loss-of-control risks do not exceed those of the most capable public models, because its capabilities are insufficient. It finds no signs of greater misalignment, but cannot rule it out."
+  },
+  "limits": {
+    "it": "Basato su test standard e su un questionario compilato da Amazon, che ha rivisto il testo prima della pubblicazione.",
+    "en": "Based on standard tests and a questionnaire completed by Amazon, which reviewed the text before publication."
+  },
+  "source_type": "third-party",
+  "url": "https://metr.org/blog/2026-12-22-amazon-ergo/"
+}

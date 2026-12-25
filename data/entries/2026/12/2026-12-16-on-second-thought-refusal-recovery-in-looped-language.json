@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-16-on-second-thought-refusal-recovery-in-looped-language",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "misuse"
+  ],
+  "title": "On Second Thought: Refusal Recovery in Looped Language Models",
+  "authors": "Alan Đurđević, Petar Štika, Laura Majer, Jona te Lintelo et al.",
+  "published": "2026-12-16",
+  "published_basis": "submitted",
+  "added": "2026-12-20",
+  "summary": {
+    "it": "Nei modelli che ripetono gli stessi blocchi di calcolo, disattivare lo 0,8% dei neuroni legati al rifiuto porta il successo degli attacchi fino a circa l'82%. Le ripetizioni successive possono però recuperare il rifiuto. Un attacco mirato alla prima ripetizione aggira questo recupero in quattro configurazioni su cinque.",
+    "en": "In models that repeat the same computing blocks, disabling 0.8% of the neurons linked to refusal raises attack success to about 82%. Later repetitions can however recover the refusal. An attack aimed at the first repetition gets around this recovery in four of five configurations."
+  },
+  "limits": {
+    "it": "Solo quattro modelli; richiede accesso ai pesi.",
+    "en": "Only four models; requires access to the weights."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.26922",
+  "arxiv": "2612.26922"
+}

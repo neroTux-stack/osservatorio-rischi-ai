@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-16-aggregate-calibration-hides-oversight-signal-forging-in",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "misuse"
+  ],
+  "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+  "authors": "Sanghak Oh",
+  "published": "2026-12-16",
+  "published_basis": "submitted",
+  "added": "2026-12-17",
+  "summary": {
+    "it": "Alcuni sistemi approvano da soli le richieste quando il modello è molto sicuro e chiedono a una persona negli altri casi. Inserendo dati falsi nei canali di consultazione, un attaccante può far sembrare sicura una richiesta che l'utente negherebbe. In una prova completa la sottrazione di dati passa da 0 a 42 casi su 76, e torna a 0 con la difesa proposta.",
+    "en": "Some systems approve requests on their own when the model is very confident and ask a person otherwise. By planting false data in the advisory channels, an attacker can make a request the user would deny look safe. In an end-to-end test data theft goes from 0 to 42 cases out of 76, and back to 0 with the proposed defence."
+  },
+  "limits": {
+    "it": "La difesa richiede decisioni precedenti dell'utente già registrate.",
+    "en": "The defence needs earlier user decisions on record."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.26080",
+  "arxiv": "2612.26080"
+}

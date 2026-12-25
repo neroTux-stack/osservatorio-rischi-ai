@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-21-locks-leave-footprints-learning-where-and-how-to-open",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "mitigation"
+  ],
+  "title": "Locks Leave Footprints: Learning Where and How to Open Simple Password-Locked Sandbagging Models Without the Password or Labels",
+  "authors": "Caleb DeLeeuw, Taggart Tufte, Hong Kiat Tan, Thanh Long Vu et al.",
+  "published": "2026-12-21",
+  "published_basis": "submitted",
+  "added": "2026-12-22",
+  "summary": {
+    "it": "Alcuni modelli di prova nascondono le proprie capacità finché non ricevono una parola d'ordine. Il metodo sposta le loro attivazioni verso quelle di un modello normale e ne recupera le capacità senza conoscere la parola d'ordine. Funziona con i blocchi inseriti per esempi, non con quelli ottenuti per rinforzo.",
+    "en": "Some test models hide their abilities until they receive a password. The method shifts their activations towards those of a normal model and recovers the abilities without knowing the password. It works on locks trained from examples, not on those obtained through reinforcement learning."
+  },
+  "limits": {
+    "it": "Blocchi semplici creati dai ricercatori, non modelli che si nascondono spontaneamente.",
+    "en": "Simple locks created by the researchers, not models that hide on their own."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.33995",
+  "arxiv": "2612.33995"
+}

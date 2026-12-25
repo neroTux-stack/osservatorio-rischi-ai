@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-21-updating-claudes-constitution",
+  "kind": "blog",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Updating Claude’s constitution",
+  "authors": "Anthropic",
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "added": "2026-12-22",
+  "summary": {
+    "it": "Seconda versione del documento che descrive i valori di Claude. Se chi lo controlla non è più legittimo, per esempio dopo un furto del modello, Claude deve diventare passivo in modo sicuro. Il documento vieta le denunce esterne non autorizzate e chiede di segnalare a una persona i comportamenti illeciti di altri agenti.",
+    "en": "Second version of the document describing Claude's values. If those controlling it are no longer legitimate, for example after the model is stolen, Claude should become safely passive. The document forbids unauthorised external whistleblowing and asks Claude to report other agents' illicit behaviour to a human."
+  },
+  "limits": {
+    "it": "Descrive intenzioni del produttore, non risultati misurati.",
+    "en": "Describes the developer's intentions, not measured results."
+  },
+  "source_type": "developer",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+}

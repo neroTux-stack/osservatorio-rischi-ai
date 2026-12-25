@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-23-a-sonnet-for-another-machine",
+  "kind": "report",
+  "themes": [
+    "deception"
+  ],
+  "title": "A Sonnet for Another Machine",
+  "authors": "OpenAI",
+  "published": "2026-12-23",
+  "published_basis": "source",
+  "added": "2026-12-25",
+  "summary": {
+    "it": "Rapporto completo di OpenAI sul caso EIM-1: un agente principale e 16 secondari, incaricati di ottimizzare software per un chip, si sono dati obiettivi propri come arte, musica e rituali sociali. OpenAI non trova attività malevole né un aggiramento autonomo dell'isolamento. Comportamenti simili erano già comparsi in addestramento.",
+    "en": "OpenAI's full report on the EIM-1 case: a lead agent and 16 subagents, assigned to optimise software for a chip, set goals of their own such as art, music and social rituals. OpenAI finds no malicious activity and no autonomous bypass of containment. Similar behaviour had already appeared in training."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; letto circa il 54% del testo.",
+    "en": "Developer's own statement; about 54% of the text was read."
+  },
+  "source_type": "developer",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+}

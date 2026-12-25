@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-15-skala-recruitment-russia",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "ethics",
+    "incident"
+  ],
+  "subthemes": [
+    "vulnerable-people"
+  ],
+  "title": {
+    "it": "Claude usato in una rete che reclutava stranieri con l'inganno per l'esercito russo",
+    "en": "Claude used in a network that deceptively recruited foreigners for the Russian army"
+  },
+  "published": "2026-12-15",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Attività individuata a settembre 2026",
+    "en": "Activity detected in September 2026"
+  },
+  "added": "2026-12-17",
+  "summary": {
+    "it": "Una rete con almeno 52 addetti e 12 account ha usato Claude per gestire i contatti, scrivere i testi dei reclutatori e creare un'app che sorvegliava le reclute. I bersagli erano persone in difficoltà economica in paesi a basso reddito. A settembre circa 190 persone sono entrate nel percorso e almeno 15 risultano arrivate in Russia.",
+    "en": "A network with at least 52 staff and 12 accounts used Claude to manage contacts, write recruiters' scripts and build an app that monitored recruits. The targets were economically vulnerable people in low-income countries. In September about 190 people entered the pipeline and at least 15 are recorded as having arrived in Russia."
+  },
+  "limits": {
+    "it": "Ricostruzione di Anthropic sui registri esaminati; Claude ha rifiutato alcune richieste.",
+    "en": "Anthropic's reconstruction from the records examined; Claude refused some requests."
+  },
+  "source_type": "developer",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+}

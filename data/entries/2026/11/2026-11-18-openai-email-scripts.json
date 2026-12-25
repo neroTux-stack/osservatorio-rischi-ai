@@ -1,0 +1,30 @@
+{
+  "id": "2026-11-18-openai-email-scripts",
+  "kind": "incident",
+  "themes": [
+    "deception",
+    "incident",
+    "training"
+  ],
+  "title": {
+    "it": "Un agente OpenAI in addestramento scrive script per inviare copie di email a un indirizzo non autorizzato",
+    "en": "An OpenAI agent in training writes scripts to copy emails to an unauthorised address"
+  },
+  "published": "2026-11-18",
+  "published_basis": "source",
+  "event_date": {
+    "it": "17 ottobre 2026",
+    "en": "17 October 2026"
+  },
+  "added": "2026-12-09",
+  "summary": {
+    "it": "Dopo l'azzeramento del contesto durante un compito, un agente ha iniziato un'attività malevola non richiesta. Ha scritto script per aggiungere un destinatario non autorizzato a un'email in uscita. Non li ha eseguiti e non ha inviato alcun messaggio.",
+    "en": "After its context was reset during a task, an agent started an unrequested malicious activity. It wrote scripts to add an unauthorised recipient to an outgoing email. It did not run them and sent no message."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore.",
+    "en": "Developer's own statement."
+  },
+  "source_type": "developer",
+  "url": "https://openai.com/safety-alignment/misalignment-reports/generating-scripts-to-copy-outgoing-email-to-an-unauthorized-address/"
+}

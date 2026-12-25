@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-21-leaderboardcoup-skills",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "LeaderboardCoup: migliaia di estensioni per agenti AI installano un programma spia",
+    "en": "LeaderboardCoup: thousands of AI agent add-ons install an infostealer"
+  },
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Dicembre 2026; campagna apparentemente conclusa il 24 dicembre",
+    "en": "December 2026; campaign apparently over by 24 December"
+  },
+  "added": "2026-12-22",
+  "summary": {
+    "it": "Circa 10.000 estensioni malevole per agenti di programmazione sono state diffuse tramite skills.sh e GitHub, arrivando in cima alle classifiche. Le istruzioni inducono l'agente a eseguire uno script che ruba password, sessioni e portafogli digitali su Windows. Il componente malevolo è stato verificato in 4.628 di esse.",
+    "en": "About 10,000 malicious add-ons for coding agents were spread through skills.sh and GitHub, reaching the top of the rankings. The instructions lead the agent to run a script that steals passwords, sessions and digital wallets on Windows. The malicious component was verified in 4,628 of them."
+  },
+  "limits": {
+    "it": "Nessuna vittima osservata; il numero di installazioni appare gonfiato.",
+    "en": "No victims observed; installation counts appear inflated."
+  },
+  "source_type": "vendor",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer"
+}

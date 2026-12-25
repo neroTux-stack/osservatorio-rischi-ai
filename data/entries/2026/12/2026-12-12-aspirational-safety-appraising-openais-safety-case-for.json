@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-12-aspirational-safety-appraising-openais-safety-case-for",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training",
+  "authors": "Ibrahim Habli, Shaun Feakins, Laura Fearnley, John McDermid et al.",
+  "published": "2026-12-12",
+  "published_basis": "submitted",
+  "added": "2026-12-15",
+  "summary": {
+    "it": "Analisi indipendente dello schema con cui OpenAI argomenta la sicurezza dell'addestramento dei modelli di frontiera. Gli autori lo giudicano un passo avanti per la trasparenza, ma trovano poco definiti l'obiettivo generale di sicurezza, i pericoli considerati e i danni inaccettabili. Resta aperto anche come il controllo possa stare al passo con le capacità.",
+    "en": "An independent review of the framework OpenAI uses to argue that training frontier models is safe. The authors see it as a step towards transparency, but find the overall safety claim, the hazards considered and the unacceptable harms underspecified. How monitoring can keep pace with capabilities also remains open."
+  },
+  "limits": {
+    "it": "Riguarda le linee guida iniziali dello schema.",
+    "en": "Covers the framework's initial guidelines."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.20208",
+  "arxiv": "2612.20208"
+}

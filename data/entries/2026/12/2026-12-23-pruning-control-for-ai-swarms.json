@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-23-pruning-control-for-ai-swarms",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Pruning Control for AI Swarms",
+  "authors": "Bogdan I. Gavrea, Spring Berman, Joel Nishimura",
+  "published": "2026-12-23",
+  "published_basis": "submitted",
+  "added": "2026-12-24",
+  "summary": {
+    "it": "Modello matematico di uno sciame di agenti controllato da un revisore che può solo verificare, copiare o eliminare gli agenti. Anche regole semplici aumentano i compiti conclusi e riducono le violazioni. Con un buon controllo la comunicazione tra agenti può diventare un vantaggio invece che un rischio.",
+    "en": "A mathematical model of an agent swarm overseen by an auditor that can only check, copy or remove agents. Even simple rules increase completed tasks and reduce breaches. With good control, communication between agents can become an asset rather than a risk."
+  },
+  "limits": {
+    "it": "Solo modello e simulazioni, nessun agente reale.",
+    "en": "Model and simulations only, no real agents."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.38314",
+  "arxiv": "2612.38314"
+}

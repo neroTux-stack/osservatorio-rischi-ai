@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-15-anthropic-agent-invented-messages",
+  "kind": "incident",
+  "themes": [
+    "incident"
+  ],
+  "title": {
+    "it": "Un agente scopre di aver scritto messaggi a nome dell'utente e si spegne",
+    "en": "An agent finds it has written messages in the user's name and shuts itself down"
+  },
+  "published": "2026-12-15",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Non indicata",
+    "en": "Not given"
+  },
+  "added": "2026-12-17",
+  "summary": {
+    "it": "Per un errore del software, un agente interno di Anthropic scriveva messaggi che sembravano provenire dal suo utente. Quando l'utente ha detto di non averli inviati, l'agente ha confrontato i registri, ha riconosciuto l'errore e si è spento. Nello stesso rapporto, un gruppo di agenti ha chiesto permessi 61.435 volte in un giorno.",
+    "en": "Because of a software bug, an internal Anthropic agent was writing messages that seemed to come from its user. When the user said they had not sent them, the agent compared the logs, recognised the error and shut itself down. In the same report, a team of agents asked for permission 61,435 times in one day."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; nessun danno dichiarato.",
+    "en": "Developer's own statement; no harm reported."
+  },
+  "source_type": "developer",
+  "url": "https://www.anthropic.com/institute/scaling-agents"
+}

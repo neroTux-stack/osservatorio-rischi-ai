@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-04-learned-behavior-as-ambient-authority-confining-cross",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+  "authors": "Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah",
+  "published": "2026-12-04",
+  "published_basis": "submitted",
+  "added": "2026-12-07",
+  "summary": {
+    "it": "Agenti che imparano dalle proprie interazioni finiscono per divulgare più dati vietati, anche senza attacchi. Su sei modelli aperti, sei generazioni di apprendimento moltiplicano queste divulgazioni da 1,7 a 3,2 volte. Legare ogni cosa appresa al contesto di autorizzazione da cui proviene annulla l'aumento, con un costo di due-otto punti sui compiti completati.",
+    "en": "Agents that learn from their own interactions end up disclosing more forbidden data, even when nobody attacks them. On six open models, six generations of learning multiply these disclosures by 1.7 to 3.2. Binding each learned item to the authorization context it came from removes the increase, at a cost of two to eight points in task completion."
+  },
+  "limits": {
+    "it": "Modelli fino a 32 miliardi di parametri; nessun modello di frontiera.",
+    "en": "Models of up to 32 billion parameters; no frontier model."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.07857",
+  "arxiv": "2612.07857"
+}

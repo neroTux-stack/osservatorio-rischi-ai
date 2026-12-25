@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-07-apereo-cas-llm-campaign",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "Intrusioni assistite da un LLM contro tre sistemi di accesso Apereo CAS",
+    "en": "LLM-assisted intrusions against three Apereo CAS login systems"
+  },
+  "published": "2026-12-07",
+  "published_basis": "source",
+  "event_date": {
+    "it": "4–9 ottobre 2026",
+    "en": "4–9 October 2026"
+  },
+  "added": "2026-12-08",
+  "summary": {
+    "it": "Un attaccante ignoto ha violato tre sistemi di accesso centralizzato con l'aiuto di un modello linguistico. In un caso ha sottratto circa 9.000 codici segreti per l'autenticazione a due fattori. In un altro ha analizzato una classe di cifratura proprietaria in meno di sei minuti.",
+    "en": "An unknown attacker breached three single sign-on systems with the help of a language model. In one case about 9,000 two-factor authentication secrets were taken. In another the attacker reverse engineered a proprietary encryption class in under six minutes."
+  },
+  "limits": {
+    "it": "CrowdStrike attribuisce l'attacco a un modello personalizzato con fiducia solo moderata.",
+    "en": "CrowdStrike attributes the attack to a custom model with only moderate confidence."
+  },
+  "source_type": "vendor",
+  "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+}

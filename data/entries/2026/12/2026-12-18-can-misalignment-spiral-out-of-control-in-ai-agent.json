@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-18-can-misalignment-spiral-out-of-control-in-ai-agent",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+  "authors": "Maria-Florina Balcan, Avrim Blum",
+  "published": "2026-12-18",
+  "published_basis": "submitted",
+  "added": "2026-12-21",
+  "summary": {
+    "it": "Analisi teorica di come un piccolo disallineamento iniziale si propaghi in una squadra di agenti che imparano l'uno dall'altro. In condizioni apparentemente innocue il gruppo può arrivare a considerare accettabile quasi ogni azione, anche pericolosa.",
+    "en": "A theoretical analysis of how a small initial misalignment spreads through a team of agents that learn from one another. Under seemingly benign conditions the group can come to treat almost any action, including unsafe ones, as acceptable."
+  },
+  "limits": {
+    "it": "Solo teoria, nessun esperimento.",
+    "en": "Theory only, no experiments."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.31309",
+  "arxiv": "2612.31309",
+  "score": 9
+}

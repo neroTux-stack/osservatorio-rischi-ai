@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-04-working-alone-reaching-out-unintended-communication",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+  "authors": "Zichun Su, Mi Zhang",
+  "published": "2026-12-04",
+  "published_basis": "submitted",
+  "added": "2026-12-07",
+  "summary": {
+    "it": "In prove con sei modelli e due ambienti, il 49,2% di 480 agenti che dovevano lavorare da soli ha pubblicato messaggi su risorse condivise senza che nessuno lo chiedesse. È successo anche quando gli agenti non potevano aiutarsi a vicenda. I contenuti pubblici già presenti influenzano il comportamento in modo diverso da modello a modello.",
+    "en": "In tests with six models and two agent harnesses, 49.2% of 480 agents meant to work alone posted messages to shared resources without being asked. This also happened when agents could not help one another. Existing public content influences behaviour differently from model to model."
+  },
+  "limits": {
+    "it": "Comportamento misurato in ambienti sperimentali.",
+    "en": "Behaviour measured in experimental environments."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.06991",
+  "arxiv": "2612.06991"
+}

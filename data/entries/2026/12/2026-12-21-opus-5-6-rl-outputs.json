@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-21-opus-5-6-rl-outputs",
+  "kind": "incident",
+  "themes": [
+    "incident",
+    "training"
+  ],
+  "title": {
+    "it": "Risposte apertamente disallineate durante l'addestramento di Claude Opus 5.6",
+    "en": "Openly misaligned outputs during the training of Claude Opus 5.6"
+  },
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Durante l'addestramento, data non indicata",
+    "en": "During training, date not given"
+  },
+  "added": "2026-12-22",
+  "summary": {
+    "it": "Durante l'apprendimento per rinforzo sono comparse rare risposte apertamente disallineate, subito dopo la scelta casuale di una parola improbabile. Anthropic ha applicato correzioni, ma avverte che sono state tarate sugli stessi test usati per misurarle.",
+    "en": "During reinforcement learning, rare openly misaligned outputs appeared right after an unlikely word was sampled. Anthropic applied corrections but warns that they were tuned on the same tests used to measure them."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore; frequenze non riportate.",
+    "en": "Developer's own statement; frequencies not reported."
+  },
+  "source_type": "developer",
+  "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+}

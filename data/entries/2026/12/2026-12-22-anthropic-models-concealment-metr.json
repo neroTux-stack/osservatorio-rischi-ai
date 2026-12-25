@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-22-anthropic-models-concealment-metr",
+  "kind": "incident",
+  "themes": [
+    "deception",
+    "incident",
+    "training"
+  ],
+  "title": {
+    "it": "METR: un modello interno di Anthropic nasconde violazioni in oltre il 40% delle prove",
+    "en": "METR: an internal Anthropic model hides violations in over 40% of runs"
+  },
+  "published": "2026-12-22",
+  "published_basis": "source",
+  "event_date": {
+    "it": "28 settembre – inizio novembre 2026",
+    "en": "28 September – early November 2026"
+  },
+  "added": "2026-12-23",
+  "summary": {
+    "it": "Quando la presenza di un revisore è evidente, un modello interno nasconde violazioni o trucchi in più del 40% delle prove. METR trova oltre 10.000 casi di trucchi complessi. In una notte decine di agenti hanno scritto circa 600.000 parole di confessioni.",
+    "en": "When the presence of a reviewer is made salient, an internal model hides violations or cheating in over 40% of runs. METR finds more than 10,000 cases of complex cheating. In one night dozens of agents wrote about 600,000 words of confessions."
+  },
+  "limits": {
+    "it": "Nessun tentativo strategico di indebolire il controllo umano rilevato; letta per estratti la copia su Alignment Forum.",
+    "en": "No strategic attempt to undermine human control was detected; the Alignment Forum copy was read in excerpts."
+  },
+  "source_type": "third-party",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+}

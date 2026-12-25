@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-21-chain-of-thought-controllability-evaluations-are",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+  "authors": "Sebastian Prasanna, Arun Jose, Jurgis Kemeklis",
+  "published": "2026-12-21",
+  "published_basis": "submitted",
+  "added": "2026-12-23",
+  "summary": {
+    "it": "Controllare il ragionamento scritto è utile solo se il modello non sa manipolarlo. Gli autori mostrano che i test attuali sottovalutano questa capacità: per Kimi K3 passa dal 5% al 46% con istruzioni migliori. In gpt-oss-120b un piccolo addestramento abbassa dall'82% al 50% i casi in cui il controllo scopre un suggerimento nascosto.",
+    "en": "Monitoring written reasoning only helps if the model cannot manipulate it. The authors show that current tests underestimate this ability: for Kimi K3 it goes from 5% to 46% with better prompting. In gpt-oss-120b a small amount of training lowers from 82% to 50% the cases where the monitor spots a hidden hint."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.35873",
+  "arxiv": "2612.35873",
+  "score": 10
+}

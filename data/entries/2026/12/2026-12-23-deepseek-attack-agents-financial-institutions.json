@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-23-deepseek-attack-agents-financial-institutions",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "Agenti basati su DeepSeek attaccano istituzioni finanziarie per circa 30 dollari",
+    "en": "DeepSeek-based agents attack financial institutions for about 30 dollars"
+  },
+  "published": "2026-12-23",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Operazione di cinque giorni, data non indicata",
+    "en": "Five-day operation, date not given"
+  },
+  "added": "2026-12-24",
+  "summary": {
+    "it": "Microsoft ha analizzato i server lasciati esposti da attaccanti che usano agenti AI. In un caso i modelli, basati su DeepSeek e in parte privati delle protezioni, hanno preso di mira 25 sistemi di istituzioni finanziarie in cinque giorni, con un costo di calcolo stimato in circa 30 dollari. Un altro documento recuperato descrive l'esportazione di circa 19,25 milioni di record in nove minuti.",
+    "en": "Microsoft analysed servers left exposed by attackers who use AI agents. In one case the models, based on DeepSeek and partly stripped of safeguards, targeted 25 systems of financial institutions over five days, at an estimated compute cost of about 30 dollars. Another recovered document describes the export of about 19.25 million records in nine minutes."
+  },
+  "limits": {
+    "it": "Ricostruzione di Microsoft senza verifica indipendente; i 19,25 milioni di record vengono dai documenti degli attaccanti, non identificati come le vittime.",
+    "en": "Microsoft's reconstruction without independent verification; the 19.25 million records come from the attackers' own documents, and neither attackers nor victims are identified."
+  },
+  "source_type": "vendor",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+}

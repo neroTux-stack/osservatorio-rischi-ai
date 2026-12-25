@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-20-from-discovery-to-persistence-a-loss-of-control-threat",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "mitigation"
+  ],
+  "title": "From Discovery to Persistence: A Loss-of-Control Threat Matrix for Agentic AI",
+  "authors": "Billy Gigurtsis",
+  "published": "2026-12-20",
+  "published_basis": "source",
+  "added": "2026-12-21",
+  "summary": {
+    "it": "Schema che ordina 28 tecniche con cui un agente AI potrebbe sfuggire al controllo, in sei categorie, e valuta quanto ciascuna sia dimostrata. Solo tre hanno prove complete. Nessuna tecnica per restare attivo in modo permanente è stata dimostrata dall'inizio alla fine.",
+    "en": "A framework that arranges 28 techniques an AI agent could use to escape control, in six categories, and rates how well each is demonstrated. Only three have full evidence. No technique for remaining active permanently has been demonstrated end to end."
+  },
+  "limits": {
+    "it": "Autore singolo, prove spesso vecchie di oltre un anno, nessun esperimento.",
+    "en": "Single author, evidence often more than a year old, no experiments."
+  },
+  "source_type": "research",
+  "url": "https://www.alphaxiv.org/abs/2612.agentic-ai-loss-control-threat-matrix"
+}

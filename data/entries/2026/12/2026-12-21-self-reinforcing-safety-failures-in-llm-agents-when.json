@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-21-self-reinforcing-safety-failures-in-llm-agents-when",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves",
+  "authors": "Zesen Liu, Yuxuan Guo, Ranjie Duan, Richeng Xuan et al.",
+  "published": "2026-12-21",
+  "published_basis": "submitted",
+  "added": "2026-12-22",
+  "summary": {
+    "it": "Un agente può affermare qualcosa senza prove, rileggerlo come conferma e giustificare così un'azione pericolosa. SafeGate tiene separato lo stato di sicurezza dal ragionamento dell'agente. Sui casi di questo tipo porta la sicurezza di Qwen3-8B dal 31,8% al 74,0% senza ragionamento esplicito e dal 55,2% al 73,4% con.",
+    "en": "An agent can claim something without evidence, later read it as confirmation and use it to justify an unsafe action. SafeGate keeps the safety state separate from the agent's reasoning. On cases of this kind it raises Qwen3-8B's safety from 31.8% to 74.0% without explicit reasoning and from 55.2% to 73.4% with it."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.33934",
+  "arxiv": "2612.33934"
+}

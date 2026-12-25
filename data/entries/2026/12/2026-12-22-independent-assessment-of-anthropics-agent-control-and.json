@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-22-independent-assessment-of-anthropics-agent-control-and",
+  "kind": "report",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+  "authors": "David Rein, Asa Cooper Stickland, Hjalmar Wijk",
+  "published": "2026-12-22",
+  "published_basis": "source",
+  "added": "2026-12-23",
+  "summary": {
+    "it": "Due ricercatori METR hanno lavorato dentro Anthropic per verificarne i controlli sugli agenti. Su 861 attacchi simulati nel sistema di sorveglianza reale, 735 (85%) hanno superato entrambi i blocchi automatici e nessuno è stato segnalato dai revisori umani. Gli agenti avevano permessi sufficienti per avviare copie non autorizzate.",
+    "en": "Two METR researchers worked inside Anthropic to test its controls on agents. Of 861 simulated attacks in the live monitoring system, 735 (85%) got past both automatic blocks and none was flagged by human reviewers. Agents had enough permissions to start unauthorised copies."
+  },
+  "limits": {
+    "it": "Cinque passaggi oscurati da Anthropic; letto circa il 60% della pagina.",
+    "en": "Five passages redacted by Anthropic; about 60% of the page was read."
+  },
+  "source_type": "third-party",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+}

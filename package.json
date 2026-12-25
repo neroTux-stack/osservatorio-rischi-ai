@@ -1,0 +1,14 @@
+{
+  "name": "osservatorio-rischi-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Raccolta bilingue di fonti verificate sui rischi dell'AI / Bilingual collection of verified sources on AI risks",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/",
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-22-nonmonotone-scaling-of-best-of-n-under-reward",
+  "kind": "paper",
+  "themes": [
+    "training",
+    "mitigation"
+  ],
+  "subthemes": [
+    "reward-hacking"
+  ],
+  "title": "Nonmonotone Scaling of Best-of-N under Reward Misalignment",
+  "authors": "Ujval Misra, Nivasini Ananthakrishnan, Meena Jagadeesan",
+  "published": "2026-12-22",
+  "published_basis": "submitted",
+  "added": "2026-12-25",
+  "summary": {
+    "it": "Scegliere la migliore tra N risposte secondo un punteggio imperfetto può migliorare il risultato vero, poi peggiorarlo, poi cambiare ancora direzione. Gli autori spiegano quante svolte sono possibili e mostrano che raggruppare i punteggi in alcuni intervalli le elimina senza perdere qualità. Il fenomeno compare anche in due prove con giudici LLM.",
+    "en": "Picking the best of N answers by an imperfect score can improve the true result, then worsen it, then change direction again. The authors explain how many turns are possible and show that pooling scores within certain intervals removes them without losing quality. The effect also appears in two tests with LLM judges."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.37479",
+  "arxiv": "2612.37479"
+}

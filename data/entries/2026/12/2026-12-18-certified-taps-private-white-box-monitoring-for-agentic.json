@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-18-certified-taps-private-white-box-monitoring-for-agentic",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+  "authors": "Mark Chen, Andrés Fábrega, James Austgen, Samuel Breckenridge et al.",
+  "published": "2026-12-18",
+  "published_basis": "submitted",
+  "added": "2026-12-21",
+  "summary": {
+    "it": "Quando un sistema di agenti usa componenti di fornitori diversi, chi lo gestisce non può controllarne l'interno. I certified taps offrono un controllo interno certificato: una terza parte lo ha valutato e nessuno lo ha alterato, senza rivelare i segreti del modello. La sicurezza è dimostrata in un modello crittografico e la praticità è provata con hardware protetto.",
+    "en": "When an agent system uses components from different providers, whoever runs it cannot inspect their internals. Certified taps offer certified internal monitoring: a third party has evaluated it and nobody has tampered with it, without revealing the model's secrets. Security is proven in a cryptographic model and practicality is shown with trusted hardware."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.31144",
+  "arxiv": "2612.31144"
+}

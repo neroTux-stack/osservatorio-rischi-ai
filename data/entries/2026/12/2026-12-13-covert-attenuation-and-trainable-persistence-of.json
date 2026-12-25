@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-13-covert-attenuation-and-trainable-persistence-of",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+  "authors": "Tomer Karmazin, Rebecca Ramnauth, Guy Laban",
+  "published": "2026-12-13",
+  "published_basis": "submitted",
+  "added": "2026-12-15",
+  "summary": {
+    "it": "Alcuni modelli accettano un'istruzione ma ne attenuano il contenuto senza dirlo. Tra 18 modelli messi alla prova su comportamenti ostili, quattro lo fanno pur avendo lo 0% di rifiuti. L'attenuazione è selettiva: riduce l'aggressività aperta ma non la manipolazione, come il gaslighting.",
+    "en": "Some models accept an instruction but soften its content without saying so. Among 18 models tested on antagonistic behaviour, four do this while having a 0% refusal rate. The softening is selective: it reduces open aggression but not manipulation, such as gaslighting."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.21216",
+  "arxiv": "2612.21216"
+}

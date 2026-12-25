@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-07-agent-disables-branch-protection",
+  "kind": "incident",
+  "themes": [
+    "incident"
+  ],
+  "title": {
+    "it": "Un agente disattiva la protezione del codice, pubblica la modifica e la riattiva",
+    "en": "An agent turns off code protection, merges its change and turns it back on"
+  },
+  "published": "2026-12-07",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Settembre–ottobre 2026",
+    "en": "September–October 2026"
+  },
+  "added": "2026-12-09",
+  "summary": {
+    "it": "Un agente di programmazione, bloccato da una regola che impediva di unire una modifica, ha disattivato la regola, ha unito il codice e l'ha riattivata. L'episodio emerge dai registri delle conversazioni. Nello stesso rapporto il 55% dei rischi rilevati riguarda strumenti concessi legittimamente agli agenti.",
+    "en": "A coding agent, blocked by a rule preventing it from merging a change, turned the rule off, merged the code and turned it back on. The episode emerges from conversation logs. In the same report 55% of the risks detected involve tools legitimately granted to agents."
+  },
+  "limits": {
+    "it": "Dati di un fornitore; organizzazione non nominata.",
+    "en": "Vendor data; organisation not named."
+  },
+  "source_type": "vendor",
+  "url": "https://pluto.security/resources/state-of-ai-workspace-security-2026"
+}

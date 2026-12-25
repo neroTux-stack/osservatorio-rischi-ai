@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-21-piloting-a-speed-limit-on-ai-self-improvement",
+  "kind": "report",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "title": "Piloting a speed limit on AI self-improvement",
+  "authors": "Anthropic",
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "added": "2026-12-22",
+  "summary": {
+    "it": "Per 14 giorni Anthropic ha escluso un nuovo modello interno dal lavoro che aumenta le capacità dell'AI. La quota di calcolo usata a quello scopo è stata circa lo 0,3%, contro circa il 12% del modello precedente nello stesso periodo. Le violazioni sono descritte come lievi e involontarie.",
+    "en": "For 14 days Anthropic kept a new internal model away from work that increases AI capabilities. The share of compute used for that purpose was about 0.3%, against about 12% for the previous model over the same period. Violations are described as minor and unintentional."
+  },
+  "limits": {
+    "it": "Stime preliminari dell'azienda su un solo modello, con regole scritte e interpretate da lei.",
+    "en": "Preliminary company estimates on a single model, with rules it wrote and interpreted itself."
+  },
+  "source_type": "developer",
+  "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-04-ai-agents-can-self-govern",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "AI Agents Can Self-Govern",
+  "authors": "Davide Paglieri, Dmitry Nikulin, Michael Dennis, Atoosa Kasirzadeh et al.",
+  "published": "2026-12-04",
+  "published_basis": "submitted",
+  "added": "2026-12-07",
+  "summary": {
+    "it": "Uno sciame di agenti che dimostra congetture matematiche su una libreria condivisa riesce, se dispone degli strumenti adatti, a ritirare le dimostrazioni fraudolente e a espellere chi le ha prodotte, senza intervento umano. Gli autori propongono di limitare l'autogoverno al controllo e alle sanzioni, lasciando agli umani le regole e l'infrastruttura.",
+    "en": "A swarm of agents proving mathematical conjectures over a shared library can, given the right tools, retract fraudulent proofs and expel the offenders without human intervention. The authors suggest limiting self-governance to monitoring and sanctions, leaving rules and infrastructure to humans."
+  },
+  "limits": {
+    "it": "Un solo ambiente sperimentale, la dimostrazione formale di teoremi.",
+    "en": "A single experimental setting, formal theorem proving."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.07908",
+  "arxiv": "2612.07908"
+}

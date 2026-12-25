@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-09-agentic-ai-systems-as-digital-insiders-the-ma-stitm",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control",
+  "authors": "Chandan Vedavyas, Anand Rao",
+  "published": "2026-12-09",
+  "published_basis": "submitted",
+  "added": "2026-12-10",
+  "summary": {
+    "it": "Il modello MA-STITM tratta gli agenti come possibili minacce interne e aggiunge controlli specifici alle norme NIST. In una simulazione, istruzioni più rigide fermano una frode ma non il furto di codice, bloccato invece da un controllo deterministico sugli strumenti. Senza difese, una sola istruzione da 50.000 dollari ha prodotto cinque pagamenti per 250.000 dollari in meno di dieci secondi.",
+    "en": "The MA-STITM model treats agents as possible insider threats and adds specific controls to the NIST standard. In a simulation, stricter instructions stop a fraud but not a source-code theft, which a deterministic tool-level check does block. With no defences, a single 50,000 dollar instruction led to five payments totalling 250,000 dollars in under ten seconds."
+  },
+  "limits": {
+    "it": "Solo sette prove controllate in un ambiente simulato.",
+    "en": "Only seven controlled runs in a simulated environment."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.14289",
+  "arxiv": "2612.14289"
+}

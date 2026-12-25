@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-11-posthog-ai-keys",
+  "kind": "incident",
+  "themes": [
+    "incident"
+  ],
+  "title": {
+    "it": "PostHog: un difetto nel server per agenti AI apre la strada al furto di 329 chiavi",
+    "en": "PostHog: a flaw in its AI agent server opens the way to the theft of 329 keys"
+  },
+  "published": "2026-12-11",
+  "published_basis": "source",
+  "event_date": {
+    "it": "6–8 dicembre 2026",
+    "en": "6–8 December 2026"
+  },
+  "added": "2026-12-13",
+  "summary": {
+    "it": "Un attaccante è entrato nei sistemi di PostHog sfruttando un difetto del server MCP, il componente che collega gli agenti AI ai dati. Ha sottratto 329 chiavi di fornitori AI presenti nei registri e ha visto nomi ed email di 321 clienti.",
+    "en": "An attacker entered PostHog's systems by exploiting a flaw in its MCP server, the component that connects AI agents to data. The attacker took 329 AI provider keys found in logs and saw the names and emails of 321 customers."
+  },
+  "limits": {
+    "it": "L'AI è l'infrastruttura colpita, non la causa; non risulta che l'attaccante usasse agenti.",
+    "en": "AI is the infrastructure that was hit, not the cause; there is no statement that the attacker used agents."
+  },
+  "source_type": "vendor",
+  "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+}

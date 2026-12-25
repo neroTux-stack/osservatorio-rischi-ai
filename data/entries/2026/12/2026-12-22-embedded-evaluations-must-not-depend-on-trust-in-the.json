@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-22-embedded-evaluations-must-not-depend-on-trust-in-the",
+  "kind": "blog",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Embedded Evaluations Must Not Depend on Trust in the Developer",
+  "authors": "Apollo Research",
+  "published": "2026-12-22",
+  "published_basis": "source",
+  "added": "2026-12-23",
+  "summary": {
+    "it": "Apollo Research propone condizioni minime perché i valutatori ospitati dai laboratori restino indipendenti. Chiede accesso pari a quello dei dipendenti, controllo su ciò che si pubblica, protezione dalle ritorsioni e regole rese note in anticipo. Ammette che il proprio progetto con OpenAI ne rispetta per ora solo una parte.",
+    "en": "Apollo Research proposes minimum conditions for evaluators hosted by AI labs to remain independent. It asks for the same access as employees, control over what is published, protection from retaliation and terms disclosed in advance. It admits that its own project with OpenAI currently meets only some of them."
+  },
+  "limits": {
+    "it": "Proposta di governance, senza dati empirici.",
+    "en": "Governance proposal, with no empirical data."
+  },
+  "source_type": "third-party",
+  "url": "https://www.apolloresearch.ai/blog/embedded-evaluations-developer-trust"
+}

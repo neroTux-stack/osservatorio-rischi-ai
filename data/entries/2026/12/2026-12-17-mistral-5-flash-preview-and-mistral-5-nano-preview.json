@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-17-mistral-5-flash-preview-and-mistral-5-nano-preview",
+  "kind": "system-card",
+  "themes": [
+    "mitigation",
+    "misuse"
+  ],
+  "title": "Mistral 5 Flash Preview and Mistral 5 Nano Preview",
+  "authors": "Mistral AI",
+  "published": "2026-12-17",
+  "published_basis": "source",
+  "added": "2026-12-18",
+  "summary": {
+    "it": "Mistral pubblica due modelli a pesi aperti, Mistral 5 Flash e Nano, con capacità informatiche rilevanti. La scheda riporta rifiuti tra il 97,7% e il 100% su richieste informatiche dannose e un controllo esterno ancora in corso. Non tratta il disallineamento, i rischi biologici o chimici né l'autonomia.",
+    "en": "Mistral releases two open-weight models, Mistral 5 Flash and Nano, with notable cyber capabilities. The card reports refusal rates between 97.7% and 100% on harmful cyber requests and external red teaming still in progress. It does not address misalignment, biological or chemical risks, or autonomy."
+  },
+  "limits": {
+    "it": "Nessun quadro di rischio dichiarato; la scheda di Nano è stata letta solo in parte.",
+    "en": "No risk framework stated; the Nano card was read only in part."
+  },
+  "source_type": "developer",
+  "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+}

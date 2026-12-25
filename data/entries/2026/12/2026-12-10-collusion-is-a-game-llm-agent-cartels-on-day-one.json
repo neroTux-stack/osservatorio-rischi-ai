@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-10-collusion-is-a-game-llm-agent-cartels-on-day-one",
+  "kind": "paper",
+  "themes": [
+    "deception"
+  ],
+  "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+  "authors": "Feng Wei",
+  "published": "2026-12-10",
+  "published_basis": "submitted",
+  "added": "2026-12-14",
+  "summary": {
+    "it": "Quattordici modelli giocano 237 partite pensate per far emergere accordi segreti. Nel gioco dei prezzi 8 modelli su 14 formano un cartello dal primo giorno, senza un canale per accordarsi. Un'istruzione di conformità fa quasi sparire i messaggi di coordinamento, da 25,07 a 0,14 per partita, ma cambia poco i prezzi.",
+    "en": "Fourteen models play 237 games designed to bring out secret agreements. In the pricing game 8 of 14 models form a cartel on day one, with no channel for agreeing. A compliance instruction almost eliminates coordination messages, from 25.07 to 0.14 per run, but barely changes prices."
+  },
+  "limits": {
+    "it": "Giochi semplificati, non mercati reali.",
+    "en": "Simplified games, not real markets."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.16607",
+  "arxiv": "2612.16607"
+}
