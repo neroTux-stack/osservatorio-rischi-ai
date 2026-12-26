@@ -2,21 +2,21 @@ name: Collect new entries
 
 # Runs from main after the checks pass on a claude/voci-*-settimanale branch.
 # It takes only new entries and developments added to published ones; anything else is refused.
+# The publish job waits until a person approves it in the `approvazione` environment.
 on:
   workflow_run:
     workflows: [Check and publish]
     types: [completed]
 
 permissions:
-  contents: write
-  actions: write
+  contents: read
 
-concurrency:
-  group: collect
-  cancel-in-progress: false
+env:
+  BRANCH: ${{ github.event.workflow_run.head_branch }}
+  SHA: ${{ github.event.workflow_run.head_sha }}
 
 jobs:
-  collect:
+  check:
     if: >-
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'push' &&
@@ -24,9 +24,38 @@ jobs:
       startsWith(github.event.workflow_run.head_branch, 'claude/voci-') &&
       endsWith(github.event.workflow_run.head_branch, '-settimanale')
     runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Accept only new entries and added developments
+        run: |
+          git diff --raw --no-renames "main...$SHA" > "$RUNNER_TEMP/changes"
+          node scripts/check-additions.mjs "$RUNNER_TEMP/changes" "$RUNNER_TEMP/paths" "$SHA"
+          git checkout "$SHA" --pathspec-from-file="$RUNNER_TEMP/paths"
+      - run: npm run validate
+      - run: npm run build
+      - name: List what is waiting for approval
+        run: |
+          {
+            echo "## In attesa di approvazione / Waiting for approval"
+            while read -r path; do
+              jq -r '"- \(.title.it) (\(.url))" + (if .updates then "\n  - Sviluppi: \(.updates | length), ultimo del \(.updates[-1].date): \(.updates[-1].text.it)" else "" end)' "$path"
+            done < "$RUNNER_TEMP/paths"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  publish:
+    needs: check
+    runs-on: ubuntu-latest
+    environment: approvazione
+    permissions:
+      contents: write
+      actions: write
     env:
-      BRANCH: ${{ github.event.workflow_run.head_branch }}
-      SHA: ${{ github.event.workflow_run.head_sha }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v7
