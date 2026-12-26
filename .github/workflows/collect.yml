@@ -1,7 +1,7 @@
 name: Collect new entries
 
 # Runs from main after the checks pass on a claude/voci-* branch.
-# It takes only new, valid entry files; anything else is refused.
+# It takes only new entries and developments added to published ones; anything else is refused.
 on:
   workflow_run:
     workflows: [Check and publish]
@@ -35,10 +35,10 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - name: Accept only new entry files
+      - name: Accept only new entries and added developments
         run: |
           git diff --raw --no-renames "main...$SHA" > "$RUNNER_TEMP/changes"
-          node scripts/check-additions.mjs "$RUNNER_TEMP/changes" "$RUNNER_TEMP/paths"
+          node scripts/check-additions.mjs "$RUNNER_TEMP/changes" "$RUNNER_TEMP/paths" "$SHA"
           git checkout "$SHA" --pathspec-from-file="$RUNNER_TEMP/paths"
       - run: npm run validate
       - run: npm run build
@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Add $(wc -l < "$RUNNER_TEMP/paths") entries from $BRANCH"
+          git commit -m "Update $(wc -l < "$RUNNER_TEMP/paths") entries from $BRANCH"
           git push origin HEAD:main
           gh workflow run pages.yml --ref main
           git push origin --delete "$BRANCH"

@@ -11,6 +11,7 @@ const texts = (v) => (v && typeof v === 'object' ? Object.values(v) : [v ?? ''])
 function searchable(e) {
   return normalize([
     ...texts(e.title), ...texts(e.summary), ...texts(e.limits), e.authors ?? '', e.arxiv ?? '',
+    ...(e.updates ?? []).flatMap((u) => texts(u.text)),
   ].join('\n'));
 }
 

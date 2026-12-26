@@ -19,7 +19,7 @@ Di alcune fonti è stata letta solo una parte. Quando è così, i limiti della v
 
 ## Il ruolo dell’AI
 
-La ricerca quotidiana, le sintesi e le traduzioni sono scritte da Claude, un modello di Anthropic. Molte voci riguardano proprio Anthropic e i suoi modelli: tienine conto.
+La ricerca, le sintesi e le traduzioni sono scritte da Claude, un modello di Anthropic. Molte voci riguardano proprio Anthropic e i suoi modelli: tienine conto.
 
 Le sintesi possono contenere errori. Prima di citare un dato, apri la fonte originale.
 
@@ -28,6 +28,12 @@ Le sintesi possono contenere errori. Prima di citare un dato, apri la fonte orig
 La data è quella di pubblicazione. Quando la fonte non la indica, è segnata come stimata.
 
 La rilevanza, da 0 a 15, compare solo per i lavori scelti fra i tre più importanti del giorno. È un giudizio di Claude, non una misura.
+
+## Aggiornamenti
+
+La raccolta si aggiorna una volta a settimana. Prima di aggiungere voci nuove, un controllo cerca sviluppi su quelle già presenti: correzioni, ritiri, nuove versioni, sentenze, risposte degli interessati.
+
+Uno sviluppo si aggiunge alla scheda con la sua data e la sua fonte. La sintesi originale non viene riscritta. L’assenza di sviluppi non garantisce che non ce ne siano.
 
 ## Segnalare un errore
 
@@ -60,7 +66,7 @@ Some sources were read only in part. When that is the case, the entry’s limits
 
 ## The role of AI
 
-The daily search, the summaries and the translations are written by Claude, a model made by Anthropic. Many entries concern Anthropic and its models: keep that in mind.
+The search, the summaries and the translations are written by Claude, a model made by Anthropic. Many entries concern Anthropic and its models: keep that in mind.
 
 Summaries may contain errors. Before quoting a figure, open the original source.
 
@@ -69,6 +75,12 @@ Summaries may contain errors. Before quoting a figure, open the original source.
 The date is the publication date. When the source does not give one, it is marked as estimated.
 
 Relevance, from 0 to 15, appears only for works picked among the three most important of the day. It is Claude’s judgement, not a measurement.
+
+## Updates
+
+The collection is updated once a week. Before new entries are added, a check looks for developments on existing ones: corrections, retractions, new versions, rulings, replies from those involved.
+
+A development is added to the entry with its own date and source. The original summary is not rewritten. The absence of developments does not guarantee that there are none.
 
 ## Reporting an error
 

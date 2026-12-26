@@ -42,3 +42,24 @@ test('refuses an empty change and more than 60 entries', () => {
     line({ path: `data/entries/2026/12/2026-12-10-e${i}.json` })).join('\n');
   assert.equal(checkAdditions(many, none).errors.length, 1);
 });
+
+const base = { id: 'x', url: 'https://a.example', summary: { it: 'a', en: 'a' } };
+const note = (n) => ({ date: '2026-12-28', url: `https://b.example/${n}`, text: { it: 'n', en: 'n' } });
+const changed = (before, after) => checkAdditions(line({ from: '100644', status: 'M' }), () => true,
+  () => ({ before: JSON.stringify(before), after: typeof after === 'string' ? after : JSON.stringify(after) }));
+
+test('accepts a published entry that only gains developments', () => {
+  assert.deepEqual(changed(base, { ...base, updates: [note(1)] }), { paths: [PATH], errors: [] });
+  assert.deepEqual(changed({ ...base, updates: [note(1)] }, { ...base, updates: [note(1), note(2)] }).errors, []);
+});
+
+test('refuses any other change to a published entry', () => {
+  const old = { ...base, updates: [note(1)] };
+  for (const after of [
+    { ...base, summary: { it: 'b', en: 'a' }, updates: [note(1)] },
+    { ...base, url: 'https://evil.example', updates: [note(1), note(2)] },
+    { ...old, extra: 1, updates: [note(1), note(2)] },
+    { ...base, updates: [note(2), note(3)] },
+    { ...base, updates: [] }, base, old, 'not json', 'null',
+  ]) assert.equal(changed(old, after).errors.length, 1, JSON.stringify(after));
+});

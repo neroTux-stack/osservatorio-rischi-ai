@@ -27,6 +27,7 @@ export const it = {
   entry: {
     limits: 'Limiti', published: 'Pubblicazione', event: 'Quando è successo', added: 'Aggiunta il', authors: 'Autori',
     themes: 'Temi', open: 'Apri la fonte originale', score: 'Rilevanza', scoreValue: '{n} su 15', newTab: '(nuova scheda)',
+    updates: 'Sviluppi', updatedOn: 'Sviluppi al {date}', updateSource: 'Fonte',
   },
   kinds: { paper: 'Articolo di ricerca', report: 'Rapporto', 'system-card': 'Scheda di modello', blog: 'Articolo sul web', incident: 'Incidente' },
   themes: {
@@ -63,13 +64,18 @@ export const it = {
     ],
     aiTitle: 'Il ruolo dell’AI',
     ai: [
-      'La ricerca quotidiana, le sintesi e le traduzioni sono scritte da Claude, un modello di Anthropic. Molte voci riguardano proprio Anthropic e i suoi modelli: tienine conto.',
+      'La ricerca, le sintesi e le traduzioni sono scritte da Claude, un modello di Anthropic. Molte voci riguardano proprio Anthropic e i suoi modelli: tienine conto.',
       'Le sintesi possono contenere errori. Prima di citare un dato, apri la fonte originale.',
     ],
     datesTitle: 'Date e punteggi',
     dates: [
       'La data è quella di pubblicazione. Quando la fonte non la indica, è segnata come stimata.',
       'La rilevanza, da 0 a 15, compare solo per i lavori scelti fra i tre più importanti del giorno. È un giudizio di Claude, non una misura.',
+    ],
+    updatesTitle: 'Aggiornamenti',
+    updates: [
+      'La raccolta si aggiorna una volta a settimana. Prima di aggiungere voci nuove, un controllo cerca sviluppi su quelle già presenti: correzioni, ritiri, nuove versioni, sentenze, risposte degli interessati.',
+      'Uno sviluppo si aggiunge alla scheda con la sua data e la sua fonte. La sintesi originale non viene riscritta. L’assenza di sviluppi non garantisce che non ce ne siano.',
     ],
     errorsTitle: 'Segnalare un errore',
     errors: ['Apri una segnalazione su GitHub indicando la voce, che cosa non va e, se puoi, il punto della fonte che lo mostra.'],
@@ -107,6 +113,7 @@ export const en = {
   entry: {
     limits: 'Limits', published: 'Published', event: 'When it happened', added: 'Added on', authors: 'Authors',
     themes: 'Themes', open: 'Open the original source', score: 'Relevance', scoreValue: '{n} out of 15', newTab: '(new tab)',
+    updates: 'Developments', updatedOn: 'Developments as of {date}', updateSource: 'Source',
   },
   kinds: { paper: 'Research paper', report: 'Report', 'system-card': 'Model card', blog: 'Web article', incident: 'Incident' },
   themes: {
@@ -143,13 +150,18 @@ export const en = {
     ],
     aiTitle: 'The role of AI',
     ai: [
-      'The daily search, the summaries and the translations are written by Claude, a model made by Anthropic. Many entries concern Anthropic and its models: keep that in mind.',
+      'The search, the summaries and the translations are written by Claude, a model made by Anthropic. Many entries concern Anthropic and its models: keep that in mind.',
       'Summaries may contain errors. Before quoting a figure, open the original source.',
     ],
     datesTitle: 'Dates and scores',
     dates: [
       'The date is the publication date. When the source does not give one, it is marked as estimated.',
       'Relevance, from 0 to 15, appears only for works picked among the three most important of the day. It is Claude’s judgement, not a measurement.',
+    ],
+    updatesTitle: 'Updates',
+    updates: [
+      'The collection is updated once a week. Before new entries are added, a check looks for developments on existing ones: corrections, retractions, new versions, rulings, replies from those involved.',
+      'A development is added to the entry with its own date and source. The original summary is not rewritten. The absence of developments does not guarantee that there are none.',
     ],
     errorsTitle: 'Reporting an error',
     errors: ['Open an issue on GitHub naming the entry, what is wrong and, if you can, the passage in the source that shows it.'],

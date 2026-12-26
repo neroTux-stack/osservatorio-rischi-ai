@@ -124,3 +124,24 @@ test('loadEntries rejects a file stored away from its date folder or id', async 
     await rm(dir, { recursive: true });
   }
 });
+
+const development = (over = {}) => ({
+  date: '2026-12-20', url: 'https://example.org/later', text: { it: 'Sviluppo.', en: 'Development.' }, ...over,
+});
+
+test('accepts developments in date order', () => {
+  assert.deepEqual(validateEntry(paper({ updates: [development(), development({ date: '2026-12-21' })] })), []);
+});
+
+test('refuses developments that are incomplete, out of order or empty', () => {
+  const cases = [
+    [[], 'updates'], ['x', 'updates'], [[null], 'updates[0]'],
+    [[development({ date: '2026-02-31' })], 'updates[0].date'],
+    [[development({ date: '2026-12-01' })], 'updates[0].date'],
+    [[development({ url: 'http://example.org' })], 'updates[0].url'],
+    [[development({ text: { it: 'x' } })], 'updates[0].text.en'],
+    [[development({ note: 'x' })], 'updates[0].note'],
+    [[development({ date: '2026-12-22' }), development()], 'updates[1].date'],
+  ];
+  for (const [updates, expected] of cases) hasError(validateEntry(paper({ updates })), expected);
+});

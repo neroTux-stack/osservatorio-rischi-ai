@@ -20,6 +20,7 @@ function render() {
     el('h2', { textContent: m.meaningTitle }), ...paragraphs(m.meaning),
     el('h2', { textContent: m.aiTitle }), ...paragraphs(m.ai),
     el('h2', { textContent: m.datesTitle }), ...paragraphs(m.dates),
+    el('h2', { textContent: m.updatesTitle }), ...paragraphs(m.updates),
     el('h2', { textContent: m.errorsTitle }), ...paragraphs(m.errors),
     el('p', {}, el('a', { href: ISSUES, textContent: m.errorsLink })),
     el('p', { className: 'licence', textContent: m.licence }),

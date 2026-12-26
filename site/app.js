@@ -89,6 +89,13 @@ function renderBody(entry) {
   if (entry.limits) {
     body.append(el('p', { className: 'limits' }, el('strong', { textContent: `${d.entry.limits}: ` }), local(entry.limits)));
   }
+  if (entry.updates) {
+    body.append(el('section', { className: 'updates' }, el('h3', { textContent: d.entry.updates }),
+      ...entry.updates.map((update) => el('p', {}, el('time', { dateTime: update.date, textContent: longDate(update.date) }),
+        el('span', { textContent: local(update.text) }), ' ',
+        el('a', { href: update.url, target: '_blank', rel: 'noopener noreferrer' }, d.entry.updateSource,
+          el('span', { className: 'sr', textContent: ` ${d.entry.newTab}` }))))));
+  }
   const facts = el('dl', { className: 'facts' });
   if (entry.event_date) facts.append(definition(d.entry.event, local(entry.event_date)));
   facts.append(definition(d.entry.published, `${longDate(entry.published)} (${d.bases[entry.published_basis]})`));
@@ -109,7 +116,8 @@ function renderEntry(entry) {
   const details = el('details', { className: `entry${entry.kind === 'incident' ? ' entry-incident' : ''}`, id: entry.id },
     el('summary', {}, title, el('span', { className: 'entry-kind' },
       el('span', { className: 'kind', textContent: d.kinds[entry.kind] }),
-      el('span', { textContent: d.sources[entry.source_type] }))));
+      el('span', { textContent: d.sources[entry.source_type] }),
+      ...(entry.updates ? [el('span', { className: 'updated', textContent: fill(d.entry.updatedOn, { date: longDate(entry.updates.at(-1).date) }) })] : []))));
   if (open.has(entry.id)) {
     details.append(renderBody(entry));
     details.open = true;

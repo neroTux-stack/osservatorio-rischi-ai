@@ -61,3 +61,9 @@ test('state survives the round trip through the address', () => {
   assert.deepEqual(parseState(formatState(s)), s);
   assert.deepEqual(parseState(formatState(empty)), empty);
 });
+
+test('search covers developments', () => {
+  const list = [entry({ id: 'u', updates: [{ date: '2026-12-20', url: 'https://x.example', text: { it: 'Ricorso respinto', en: 'Appeal rejected' } }] })];
+  assert.equal(filterEntries(list, { ...empty, q: 'respinto' }).length, 1);
+  assert.equal(filterEntries(list, { ...empty, q: 'appeal' }).length, 1);
+});

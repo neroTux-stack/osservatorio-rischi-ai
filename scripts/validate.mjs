@@ -7,7 +7,7 @@ export { KINDS, THEMES, SOURCE_TYPES, DATE_BASES, SUBTHEMES };
 
 const REQUIRED = ['id', 'kind', 'themes', 'title', 'published', 'published_basis', 'added',
   'summary', 'source_type', 'url'];
-const OPTIONAL = ['subthemes', 'authors', 'event_date', 'limits', 'arxiv', 'score'];
+const OPTIONAL = ['subthemes', 'authors', 'event_date', 'limits', 'arxiv', 'score', 'updates'];
 const KNOWN = new Set([...REQUIRED, ...OPTIONAL]);
 
 const isText = (v) => typeof v === 'string' && v.trim() !== '';
@@ -43,6 +43,24 @@ function listErrors(value, field, allowed) {
   return errors;
 }
 
+function updateErrors(updates, published) {
+  if (!Array.isArray(updates) || updates.length === 0) return ['updates: expected a non-empty list'];
+  let previous = published;
+  return updates.flatMap((update, i) => {
+    const field = `updates[${i}]`;
+    if (!isObject(update)) return [`${field}: expected {date, url, text}`];
+    const errors = Object.keys(update).filter((k) => !['date', 'url', 'text'].includes(k))
+      .map((k) => `${field}.${k}: unknown field`);
+    if (!isDate(update.date)) errors.push(`${field}.date: expected a real date, YYYY-MM-DD`);
+    else {
+      if (update.date < previous) errors.push(`${field}.date: earlier than what precedes it`);
+      previous = update.date;
+    }
+    if (!isHttps(update.url)) errors.push(`${field}.url: expected an https address`);
+    return [...errors, ...bilingualErrors(update.text, `${field}.text`)];
+  });
+}
+
 export function validateEntry(entry) {
   if (!isObject(entry)) return ['entry: expected an object'];
   const errors = [];
@@ -76,6 +94,7 @@ export function validateEntry(entry) {
     if ('event_date' in entry) errors.push('event_date: only for incidents');
   }
 
+  if ('updates' in entry) errors.push(...updateErrors(entry.updates, entry.published));
   if ('authors' in entry && !isText(entry.authors)) errors.push('authors: expected text');
   if ('arxiv' in entry && !/^\d{4}\.\d{5}$/.test(entry.arxiv)) errors.push('arxiv: expected YYMM.NNNNN');
   if ('score' in entry && !(Number.isInteger(entry.score) && entry.score >= 0 && entry.score <= 15)) {

@@ -10,6 +10,8 @@ Temi: mitigazione e controllo, comportamenti ingannevoli, incidenti, uso malevol
 
 Ogni voce è riassunta dalla fonte originale e indica i propri limiti e la natura della fonte. Le sintesi e le traduzioni sono scritte da Claude, un modello di Anthropic: prima di citare un dato, apri la fonte. Criterio e limiti sono in [METHOD.md](METHOD.md).
 
+La raccolta si aggiorna una volta a settimana, dopo un controllo degli sviluppi sulle voci già presenti.
+
 ## Dati
 
 Una scheda JSON per voce in `data/entries/AAAA/MM/`. Le regole sono in [docs/CONTRIBUTING-ENTRIES.md](docs/CONTRIBUTING-ENTRIES.md). Il sito pubblica tutte le voci in un solo file: `entries.json`.
@@ -45,6 +47,8 @@ A collection of research, reports and incidents on the risks of artificial intel
 Themes: mitigation and control, deceptive behaviour, incidents, malicious use, ethics and society, risks of training techniques.
 
 Each entry is summarised from the original source and states its own limits and the nature of the source. Summaries and translations are written by Claude, a model made by Anthropic: before quoting a figure, open the source. The inclusion rule and its limits are in [METHOD.md](METHOD.md).
+
+The collection is updated once a week, after a check for developments on existing entries.
 
 ## Data
 
