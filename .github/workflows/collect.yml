@@ -44,7 +44,7 @@ jobs:
           {
             echo "## In attesa di approvazione / Waiting for approval"
             while read -r path; do
-              jq -r '"- \(.title.it) (\(.url))" + (if .updates then "\n  - Sviluppi: \(.updates | length), ultimo del \(.updates[-1].date): \(.updates[-1].text.it)" else "" end)' "$path"
+              jq -r '"- \(.title | if type == "object" then .it else . end) (\(.url))" + (if .updates then "\n  - Sviluppi: \(.updates | length), ultimo del \(.updates[-1].date): \(.updates[-1].text.it)" else "" end)' "$path"
             done < "$RUNNER_TEMP/paths"
           } >> "$GITHUB_STEP_SUMMARY"
 
