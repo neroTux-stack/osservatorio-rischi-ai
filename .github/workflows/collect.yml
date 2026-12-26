@@ -1,0 +1,52 @@
+name: Collect new entries
+
+# Runs from main after the checks pass on a claude/voci-* branch.
+# It takes only new, valid entry files; anything else is refused.
+on:
+  workflow_run:
+    workflows: [Check and publish]
+    types: [completed]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      startsWith(github.event.workflow_run.head_branch, 'claude/voci-')
+    runs-on: ubuntu-latest
+    env:
+      BRANCH: ${{ github.event.workflow_run.head_branch }}
+      SHA: ${{ github.event.workflow_run.head_sha }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Accept only new entry files
+        run: |
+          git diff --raw --no-renames "main...$SHA" > "$RUNNER_TEMP/changes"
+          node scripts/check-additions.mjs "$RUNNER_TEMP/changes" "$RUNNER_TEMP/paths"
+          git checkout "$SHA" --pathspec-from-file="$RUNNER_TEMP/paths"
+      - run: npm run validate
+      - run: npm run build
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add $(wc -l < "$RUNNER_TEMP/paths") entries from $BRANCH"
+          git push origin HEAD:main
+          gh workflow run pages.yml --ref main
+          git push origin --delete "$BRANCH"

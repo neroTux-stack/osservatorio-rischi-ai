@@ -2,7 +2,7 @@ name: Check and publish
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'claude/voci-**']
   pull_request:
   workflow_dispatch:
 

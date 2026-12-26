@@ -53,6 +53,10 @@ npm run validate
 
 Entrambi devono finire senza errori. Un commit contiene solo file nuovi in `data/entries/`; una correzione si fa in un commit separato che dice che cosa cambia.
 
+### Attività automatiche
+
+Le attività automatiche non scrivono su `main`. Caricano le schede nuove su un ramo `claude/voci-AAAA-MM-GG-<nome>`, partendo da `main` aggiornato. Se i controlli passano, GitHub le aggiunge a `main`, aggiorna il sito ed elimina il ramo. Un ramo che modifica o cancella file, aggiunge altro oltre alle schede o ne contiene più di 60 viene rifiutato e resta com'è.
+
 ---
 
 ## When an entry is included
@@ -75,3 +79,7 @@ One file `data/entries/YYYY/MM/<id>.json`, with the year and month of `published
 Both languages carry the same figures and the same caveats. The first sentence says what was found or what happened. Explain abbreviations. Keep a party's claim attributed to that party. Record each work once: search for its address or arXiv code in `data/entries/` first.
 
 Before publishing, `npm test` and `npm run validate` must both finish without errors. A commit contains only new files in `data/entries/`; corrections go in a separate commit that says what changes.
+
+### Automated tasks
+
+Automated tasks do not write to `main`. They push new entry files to a branch `claude/voci-YYYY-MM-DD-<name>`, starting from the latest `main`. If the checks pass, GitHub adds them to `main`, updates the site and deletes the branch. A branch that changes or deletes files, adds anything other than entries, or holds more than 60 of them is refused and left as it is.
