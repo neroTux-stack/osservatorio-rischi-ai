@@ -64,7 +64,7 @@ Entrambi devono finire senza errori. Un commit contiene solo schede nuove e svil
 
 ### Attività automatiche
 
-Le attività automatiche non scrivono su `main`. Una volta a settimana cercano prima gli sviluppi delle voci già presenti, poi le voci nuove, e caricano tutto su un ramo `claude/voci-AAAA-MM-GG-<nome>`, partendo da `main` aggiornato. Se i controlli passano, GitHub le aggiunge a `main`, aggiorna il sito ed elimina il ramo. Viene rifiutato, e resta com'è, un ramo che cancella file, cambia una scheda in modo diverso dall'aggiunta di sviluppi, tocca altri file o riguarda più di 60 schede.
+Le attività automatiche non scrivono su `main`. Una volta a settimana cercano prima gli sviluppi delle voci già presenti, poi le voci nuove, e caricano tutto su un ramo `claude/voci-AAAA-MM-GG-settimanale`, partendo da `main` aggiornato. Se i controlli passano, GitHub le aggiunge a `main`, aggiorna il sito ed elimina il ramo. Viene rifiutato, e resta com'è, un ramo che cancella file, cambia una scheda in modo diverso dall'aggiunta di sviluppi, tocca altri file o riguarda più di 60 schede.
 
 ---
 
@@ -93,4 +93,4 @@ Before publishing, `npm test` and `npm run validate` must both finish without er
 
 ### Automated tasks
 
-Automated tasks do not write to `main`. Once a week they first look for developments on existing entries, then for new entries, and push everything to a branch `claude/voci-YYYY-MM-DD-<name>`, starting from the latest `main`. If the checks pass, GitHub adds them to `main`, updates the site and deletes the branch. A branch is refused, and left as it is, if it deletes files, changes an entry other than by adding developments, touches other files, or concerns more than 60 entries.
+Automated tasks do not write to `main`. Once a week they first look for developments on existing entries, then for new entries, and push everything to a branch `claude/voci-YYYY-MM-DD-settimanale`, starting from the latest `main`. If the checks pass, GitHub adds them to `main`, updates the site and deletes the branch. A branch is refused, and left as it is, if it deletes files, changes an entry other than by adding developments, touches other files, or concerns more than 60 entries.

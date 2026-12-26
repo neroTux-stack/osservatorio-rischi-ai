@@ -1,6 +1,6 @@
 name: Collect new entries
 
-# Runs from main after the checks pass on a claude/voci-* branch.
+# Runs from main after the checks pass on a claude/voci-*-settimanale branch.
 # It takes only new entries and developments added to published ones; anything else is refused.
 on:
   workflow_run:
@@ -21,7 +21,8 @@ jobs:
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'push' &&
       github.event.workflow_run.head_repository.full_name == github.repository &&
-      startsWith(github.event.workflow_run.head_branch, 'claude/voci-')
+      startsWith(github.event.workflow_run.head_branch, 'claude/voci-') &&
+      endsWith(github.event.workflow_run.head_branch, '-settimanale')
     runs-on: ubuntu-latest
     env:
       BRANCH: ${{ github.event.workflow_run.head_branch }}
