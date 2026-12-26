@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-18-ap-verboden-ai-uitkleedapps",
+  "kind": "report",
+  "themes": [
+    "ethics",
+    "misuse"
+  ],
+  "subthemes": [
+    "privacy",
+    "vulnerable-people"
+  ],
+  "title": "AP wil Europese aanpak van verboden AI-uitkleedapps",
+  "authors": "Autoriteit Persoonsgegevens",
+  "published": "2026-12-18",
+  "summary": {
+    "it": "Le app che usano l’AI per «spogliare» le persone nelle foto sono ancora molto diffuse, benché vietate nell’Unione europea dal 2 dicembre 2026. Lo afferma l’autorità olandese per la protezione dei dati (AP), sulla base di una segnalazione di Algorithm Audit e Technopolis Group. I due enti hanno provato 80 siti con funzione gratuita, usando la foto di una donna generata dall’AI: in 19 casi, il 24%, il sito ha prodotto l’immagine. La segnalazione riguarda anche 8 modelli di AI; l’AP vuole un’azione comune con le altre autorità europee.",
+    "en": "Apps that use AI to “undress” people in photos are still widely available, although banned in the European Union since 2 December 2026. So says the Dutch data protection authority (AP), based on a report it received from Algorithm Audit and Technopolis Group. The two organisations tried 80 websites with a free function, using an AI-generated photo of a woman: in 19 cases, or 24%, the site produced the image. The report also concerns 8 AI models; the AP wants joint action with other European authorities."
+  },
+  "limits": {
+    "it": "Il test è di terzi e l’AP deve ancora analizzarlo: parla di applicazioni «forse vietate». I siti non sono nominati. L’AP non ha ancora i poteri per far rispettare il divieto. Fonte in olandese.",
+    "en": "The test was done by third parties and the AP has yet to analyse it: it speaks of “possibly banned” applications. The websites are not named. The AP does not yet have the powers to enforce the ban. Source in Dutch."
+  },
+  "source_type": "public-record",
+  "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps",
+  "published_basis": "source",
+  "added": "2026-12-26"
+}

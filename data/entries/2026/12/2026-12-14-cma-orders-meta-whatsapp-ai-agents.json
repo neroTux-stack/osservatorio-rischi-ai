@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-14-cma-orders-meta-whatsapp-ai-agents",
+  "kind": "report",
+  "themes": [
+    "ethics"
+  ],
+  "subthemes": [
+    "power-concentration"
+  ],
+  "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+  "authors": "Competition and Markets Authority",
+  "published": "2026-12-14",
+  "summary": {
+    "it": "L’autorità britannica per la concorrenza (CMA) ha ordinato a Meta di lasciare operare su WhatsApp gli assistenti e gli agenti AI concorrenti, mentre indaga su un possibile abuso di posizione dominante. Per gli utenti con numero del Regno Unito, le condizioni non possono essere peggiori di quelle applicate alle altre imprese l’8 dicembre 2026. La CMA teme che Meta escluda i concorrenti mentre dà visibilità al proprio agente, Muse. Le misure sono in vigore dal 14 dicembre 2026 e durano al massimo tre anni, se non vengono cambiate o ritirate prima.",
+    "en": "The UK competition authority (CMA) has ordered Meta to let rival AI assistants and agents operate on WhatsApp while it investigates a possible abuse of a dominant position. For users with UK phone numbers, terms must be no worse than those applied to other businesses on 8 December 2026. The CMA is concerned that Meta is shutting out rivals while giving prominence to its own agent, Muse. The measures have been in force since 14 December 2026 and last at most three years, unless changed or withdrawn earlier."
+  },
+  "limits": {
+    "it": "Misure provvisorie: l’indagine, aperta il 9 dicembre 2026, è in corso e la CMA precisa che non ne anticipano l’esito. Letto il comunicato; il testo delle misure solo in parte.",
+    "en": "Interim measures: the investigation, opened on 9 December 2026, is ongoing and the CMA states that they do not prejudge its outcome. The press release was read; the text of the measures only in part."
+  },
+  "source_type": "public-record",
+  "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+  "published_basis": "source",
+  "added": "2026-12-26"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-16-ftc-google-gemini-children",
+  "kind": "incident",
+  "themes": [
+    "ethics",
+    "incident"
+  ],
+  "subthemes": [
+    "vulnerable-people",
+    "privacy"
+  ],
+  "title": {
+    "it": "Google pagherà 1 miliardo di dollari per le accuse su Gemini attivo in automatico per i minori di 13 anni",
+    "en": "Google to pay $1 billion over charges that Gemini was on by default for children under 13"
+  },
+  "published": "2026-12-16",
+  "event_date": {
+    "it": "Accordo annunciato il 16 dicembre 2026; i fatti contestati partono da aprile e maggio 2025",
+    "en": "Settlement announced on 16 December 2026; the alleged conduct starts in April and May 2025"
+  },
+  "summary": {
+    "it": "Google pagherà 1 miliardo di dollari per chiudere le accuse della Federal Trade Commission (FTC), l’autorità statunitense per la tutela dei consumatori. Secondo la FTC, l’azienda ha attivato in automatico il chatbot Gemini per i minori di 13 anni senza avvisare in modo adeguato i genitori e senza ottenere il loro consenso. L’accusa cita test interni di Google secondo cui quella versione permetteva ai bambini di ottenere informazioni su temi come le sigarette elettroniche e i rapporti sessuali. La proposta di ordinanza impone anche controlli per i genitori, una ricerca Google senza chatbot per i minori di 13 anni e, salvo eccezioni, la cancellazione dei dati raccolti dai bambini tramite Gemini.",
+    "en": "Google will pay $1 billion to settle charges by the Federal Trade Commission (FTC), the US consumer protection authority. According to the FTC, the company turned the Gemini chatbot on by default for children under 13 without adequately notifying parents or obtaining their consent. The complaint cites internal Google tests in which that version let children get information on topics such as vaping and sexual encounters. The proposed order also requires parental controls, a Google Search without chatbots for children under 13 and, with some exceptions, deletion of the data collected from children through Gemini."
+  },
+  "limits": {
+    "it": "Sono accuse della FTC chiuse con un accordo, non fatti accertati in un processo. L’ordinanza vale solo dopo la firma del giudice. Letto il comunicato, non l’atto di accusa; il comunicato non riporta la posizione di Google.",
+    "en": "These are FTC allegations closed by a settlement, not facts established at trial. The order takes effect only once a judge signs it. The press release was read, not the complaint; the release does not report Google’s position."
+  },
+  "source_type": "public-record",
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+  "published_basis": "source",
+  "added": "2026-12-26"
+}

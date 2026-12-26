@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-17-bundesgerichtshof-ki-training-datensatz",
+  "kind": "report",
+  "themes": [
+    "ethics"
+  ],
+  "subthemes": [
+    "copyright"
+  ],
+  "title": "Bundesgerichtshof legt Gerichtshof der Europäischen Union Fragen zur urheberrechtlichen Zulässigkeit der Vervielfältigung einer Fotografie bei der Erstellung eines Datensatzes für KI-Training vor",
+  "authors": "Bundesgerichtshof",
+  "published": "2026-12-17",
+  "summary": {
+    "it": "La Corte federale di giustizia tedesca ha chiesto alla Corte di giustizia dell’Unione europea quando si può copiare una fotografia per creare un insieme di dati destinato ad addestrare l’AI. La causa è di un fotografo contro un’associazione senza scopo di lucro che offre gratis 5,85 miliardi di coppie di link a immagini e testi. Due tribunali di Amburgo gli avevano dato torto, applicando le eccezioni al diritto d’autore per l’analisi automatica di testi e dati. Fra le domande: se il divieto del titolare dei diritti deve essere leggibile da una macchina, e se creare questi dati conta come ricerca scientifica.",
+    "en": "Germany’s Federal Court of Justice has asked the Court of Justice of the European Union when a photograph may be copied to create a dataset for training AI. The case was brought by a photographer against a non-profit association that offers 5.85 billion pairs of image links and texts free of charge. Two Hamburg courts had ruled against the photographer, applying the copyright exceptions for automated analysis of texts and data. Among the questions: whether a rights holder’s opt-out must be machine-readable, and whether creating such data counts as scientific research."
+  },
+  "limits": {
+    "it": "Non è una decisione sul merito: il processo è sospeso in attesa della Corte europea. Riguarda la creazione dei dati, non l’addestramento di un modello specifico. Fonte in tedesco.",
+    "en": "This is not a ruling on the merits: the case is suspended pending the European court. It concerns the creation of the data, not the training of a specific model. Source in German."
+  },
+  "source_type": "public-record",
+  "url": "https://bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026255.html",
+  "published_basis": "source",
+  "added": "2026-12-26"
+}
