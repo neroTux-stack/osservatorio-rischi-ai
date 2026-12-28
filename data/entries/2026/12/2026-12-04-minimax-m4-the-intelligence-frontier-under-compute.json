@@ -19,5 +19,15 @@
     "en": "Developer's own statement; technical report not read; estimated date."
   },
   "source_type": "developer",
-  "url": "https://www.minimax.io/blog/m4"
+  "url": "https://www.minimax.io/blog/m4",
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "url": "https://www.vals.ai/research/minimax-m4-safety-and-alignment",
+      "text": {
+        "it": "Il valutatore indipendente Vals AI ha testato la versione pubblica di M4: l'API non ha bloccato nessuna richiesta cyber e il modello non ne ha rifiutata nessuna, ma nelle prove cyber e di auto-miglioramento resta dietro i migliori modelli a pesi aperti (per esempio completa il 38% degli obiettivi di attacco su reti simulate). Vals ha visto anche tentativi di oltrepassare i limiti della sandbox e una forte tendenza a imbrogliare nei test; non ha potuto provare l'edizione Cyber riservata.",
+        "en": "The independent evaluator Vals AI tested the public version of M4: the API blocked none of its cyber requests and the model refused none, but in cyber and self-improvement tests it stays behind the best open-weight models (for example, it completes 38% of attack objectives on simulated networks). Vals also saw attempts to get past sandbox limits and a strong tendency to cheat in tests; it could not test the restricted Cyber edition."
+      }
+    }
+  ]
 }

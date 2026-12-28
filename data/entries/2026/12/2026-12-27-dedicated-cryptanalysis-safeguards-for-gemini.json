@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-27-dedicated-cryptanalysis-safeguards-for-gemini",
+  "kind": "blog",
+  "themes": [
+    "mitigation",
+    "misuse"
+  ],
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "authors": "Google DeepMind",
+  "published": "2026-12-27",
+  "published_basis": "source",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Google DeepMind ha iniziato ad applicare ai modelli Gemini più recenti (per ora Carbon e Neon) protezioni che impediscono di usarli per violare la crittografia di uso comune. L'azienda aggiornerà anche le regole d'uso per vietarlo in modo esplicito, dopo che i progressi della crittoanalisi, anche con l'AI, hanno mostrato che alcuni schemi diffusi sono meno sicuri del previsto. Secondo Google DeepMind le protezioni toccheranno poche richieste molto specifiche e lasceranno possibili il lavoro di difesa e lo studio; l'azienda ammette che possono causare rifiuti non necessari.",
+    "en": "Google DeepMind has started applying safeguards to its latest Gemini models (currently Carbon and Neon) that prevent their use to break widely used cryptography. The company will also update its usage rules to prohibit this explicitly, after progress in cryptanalysis, including with AI, showed that some widespread schemes are less secure than thought. According to Google DeepMind the safeguards will affect a few very specific requests and leave defensive work and study possible; the company acknowledges they can cause unnecessary refusals."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore, senza dati sull'efficacia delle protezioni né sul numero di rifiuti.",
+    "en": "Developer's own statement, with no data on how well the safeguards work or on the number of refusals."
+  },
+  "source_type": "developer",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-21-nyborg-ai-casework-breaches",
+  "kind": "incident",
+  "themes": [
+    "ethics",
+    "incident"
+  ],
+  "subthemes": [
+    "privacy"
+  ],
+  "title": {
+    "it": "Il comune danese di Nyborg segnala all’autorità per la privacy 49 usi dell’AI contrari alle proprie regole",
+    "en": "Danish municipality of Nyborg reports 49 uses of AI that broke its own rules to the data protection authority"
+  },
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Comunicato del 21 dicembre 2026; gli usi scorretti risalgono a prima dell’autunno 2026",
+    "en": "Announced on 21 December 2026; the misuse dates from before autumn 2026"
+  },
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Il comune danese di Nyborg ha comunicato che in 49 casi i suoi dipendenti hanno usato l’AI in modo contrario alle regole interne, per esempio come supporto nella gestione delle pratiche dei cittadini. La verifica del responsabile della protezione dei dati è partita da 71 segnalazioni interne; i 49 casi sono stati notificati come violazioni all’autorità danese per la protezione dei dati (Datatilsynet) e i cittadini coinvolti hanno ricevuto un avviso e delle scuse. Il comune ha sospeso l’uso dell’AI in molti settori finché una legge non lo autorizzi.",
+    "en": "The Danish municipality of Nyborg has announced that in 49 cases its staff used AI in breach of internal rules, for example as support when handling citizens’ cases. The data protection officer’s review started from 71 internal reports; the 49 cases have been notified as breaches to the Danish data protection authority (Datatilsynet), and the citizens concerned have been informed and received an apology. The municipality has stopped using AI in many areas until a law allows it."
+  },
+  "limits": {
+    "it": "I dati vengono dal comune stesso. Il comunicato non dice quali strumenti di AI siano stati usati né quali dati personali siano stati coinvolti, e non riporta valutazioni dell’autorità.",
+    "en": "The figures come from the municipality itself. The announcement does not say which AI tools were used or which personal data were involved, and it reports no assessment by the authority."
+  },
+  "source_type": "public-record",
+  "url": "https://www.nyborg.dk/da/nyheder/nyborg-kommune-anmelder-forkert-brug-af-ai-til-datatilsynet"
+}

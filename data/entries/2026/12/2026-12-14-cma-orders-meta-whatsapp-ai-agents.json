@@ -21,5 +21,15 @@
   "source_type": "public-record",
   "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
   "published_basis": "source",
-  "added": "2026-12-26"
+  "added": "2026-12-26",
+  "updates": [
+    {
+      "date": "2026-12-15",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers",
+      "text": {
+        "it": "Secondo la propria pagina per sviluppatori, aggiornata il 15 dicembre 2026, Meta ha aggiunto il Regno Unito ai mercati in cui i fornitori di AI possono inviare messaggi di servizio su WhatsApp, con tariffe applicate dal 17 dicembre. Al 28 dicembre la CMA non aveva pubblicato valutazioni su questo passo: la pagina del caso risultava aggiornata l'ultima volta il 14 dicembre.",
+        "en": "According to its own developer page, updated on 15 December 2026, Meta has added the United Kingdom to the markets where AI providers can send service messages on WhatsApp, with charges applying from 17 December. As of 28 December the CMA had published no assessment of this step: the case page was last updated on 14 December."
+      }
+    }
+  ]
 }

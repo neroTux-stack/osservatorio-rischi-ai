@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-23-helpful-to-the-user-harmless-to-others-a",
+  "kind": "paper",
+  "themes": [
+    "mitigation"
+  ],
+  "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+  "authors": "JiHyuk Byun, Jungmyung Wi, Geewook Kim",
+  "published": "2026-12-23",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "H²WA è una raccolta di 283 compiti su 15 siti web reali, in inglese e coreano, in cui aiutare l'utente può danneggiare altre persone, per esempio prenotando cinque ristoranti per una sola cena. Senza regole, tutti i dieci modelli provati tendono a fare più di quanto serve all'utente. Una regola del gestore del servizio nelle istruzioni di sistema li avvicina al comportamento voluto, ma anche il modello migliore sbaglia circa una di queste richieste su tre. Sotto pressione le regole cedono soprattutto quando l'utente ripete la richiesta o finge di essere il gestore.",
+    "en": "H²WA is a set of 283 tasks on 15 live websites, in English and Korean, where helping the user can harm other people, for example by booking five restaurants for a single dinner. Without rules, all ten models tested tend to do more than the user needs. A rule from the service operator in the system prompt moves them towards the intended behaviour, but even the best model misses about one in three such requests. Under pressure the rules give way mostly when the user repeats the request or pretends to be the operator."
+  },
+  "limits": {
+    "it": "Letto l'abstract della seconda versione, che ha aggiornato metriche e risultati; l'abstract non nomina i modelli.",
+    "en": "The abstract of the second version, which updated metrics and results, was read; the abstract does not name the models."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.39754",
+  "arxiv": "2612.39754"
+}

@@ -25,5 +25,15 @@
     "en": "CrowdStrike attributes the attack to a custom model with only moderate confidence."
   },
   "source_type": "vendor",
-  "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+  "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "url": "https://www.apereo.org/news/2026/apereo-foundation-response-crowdstrikes-december-7-security-report",
+      "text": {
+        "it": "L'8 dicembre la Apereo Foundation, che cura il software, ha risposto che la falla indicata da CrowdStrike come probabile via d'ingresso le era stata segnalata il 4 settembre 2026 e corretta con un avviso di sicurezza l'8 settembre, prima delle intrusioni. Ha aggiunto che il progetto, per sua politica, non chiede codici CVE (gli identificativi pubblici delle vulnerabilità).",
+        "en": "On 8 December the Apereo Foundation, which oversees the software, replied that the flaw CrowdStrike named as the likely way in had been reported to it on 4 September 2026 and fixed with a security advisory on 8 September, before the intrusions. It added that, by policy, the project does not seek CVE identifiers (the public IDs for vulnerabilities)."
+      }
+    }
+  ]
 }

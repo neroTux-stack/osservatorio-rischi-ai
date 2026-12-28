@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-23-a-policy-driven-automated-red-teaming-framework-for",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "misuse"
+  ],
+  "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+  "authors": "Goran Piskachev, Christophe Dupuy, Yao Ma",
+  "published": "2026-12-23",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "PARF è uno schema che divide in quattro fasi il red teaming automatico, cioè gli attacchi simulati per trovare i punti deboli della sicurezza dei modelli: obiettivi, richieste, attacco e giudizio della risposta. Confrontando metodi esistenti su cinque regole di sicurezza e tre modelli bersaglio, la strategia a turno singolo TAP fa riuscire l'85–88% degli attacchi su ogni bersaglio e supera le tre strategie a più turni. Il successo di un altro metodo, Petri, varia di 18 volte da un bersaglio all'altro: una classifica misurata su un solo modello non vale per gli altri.",
+    "en": "PARF is a framework that splits automated red teaming, that is, simulated attacks to find safety weaknesses in models, into four stages: objectives, prompts, attack and judgement of the response. Comparing existing methods on five safety policies and three target models, the single-turn strategy TAP succeeds in 85–88% of attacks on every target and beats the three multi-turn strategies. The success of another method, Petri, varies 18-fold from one target to another: a ranking measured on one model does not carry over to others."
+  },
+  "limits": {
+    "it": "Solo tre modelli bersaglio. Il valutatore automatico concorda con le persone nell'84,5% di 600 risposte, meno per gli attacchi a più turni. Letto l'abstract.",
+    "en": "Only three target models. The automatic judge agrees with humans on 84.5% of 600 responses, less for multi-turn attacks. The abstract was read."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.39937",
+  "arxiv": "2612.39937"
+}

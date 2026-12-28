@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-22-kids-private-chatbot-conversations-are-not-for-sale",
+  "kind": "report",
+  "themes": [
+    "ethics"
+  ],
+  "subthemes": [
+    "vulnerable-people",
+    "privacy"
+  ],
+  "title": "AG Rayfield Secures Agreement: Kids’ Private Chatbot Conversations Are Not for Sale",
+  "authors": "Oregon Department of Justice",
+  "published": "2026-12-22",
+  "published_basis": "source",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Il 22 dicembre 2026 il tribunale fallimentare statunitense ha approvato la vendita della piattaforma di chatbot Character.AI con condizioni su privacy e sicurezza concordate con i procuratori generali di 48 Stati e del Distretto di Columbia. Il compratore, Smirks & Pangs, non riceverà i dati e le chat degli utenti noti come minori di 18 anni, né le conversazioni con chatbot che si presentavano come terapeuti, medici, avvocati o consulenti finanziari. Le chat degli adulti restano separate finché l’utente non sceglie di conservarle e vengono cancellate se non risponde entro tre anni. Il nuovo proprietario deve tenere i minori fuori dalla piattaforma con controlli dell’età e intervenire quando un utente esprime pensieri di suicidio, autolesionismo, disturbi alimentari o violenza.",
+    "en": "On 22 December 2026 the US bankruptcy court approved the sale of the Character.AI chatbot platform with privacy and safety conditions agreed with the attorneys general of 48 states and the District of Columbia. The buyer, Smirks & Pangs, will not receive the data and chats of users known to be under 18, nor conversations with chatbots that posed as therapists, doctors, lawyers or financial advisers. Adults’ chats stay separate until the user chooses to keep them and are deleted if the user does not respond within three years. The new owner must keep minors off the platform with age checks and respond when a user expresses thoughts of suicide, self-harm, disordered eating or violence."
+  },
+  "limits": {
+    "it": "Sono impegni presi nell’ambito della vendita, non l’esito di un’indagine su illeciti. Letti il comunicato del procuratore generale dell’Oregon e parti dell’ordinanza di vendita (caso 26-11603) con i suoi allegati, non l’intero testo.",
+    "en": "These are commitments made as part of the sale, not the outcome of an investigation into wrongdoing. The Oregon Attorney General’s press release and parts of the sale order (case 26-11603) and its exhibits were read, not the full text."
+  },
+  "source_type": "public-record",
+  "url": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-secures-agreement-kids-private-character-ai-chats-are-not-for-sale"
+}

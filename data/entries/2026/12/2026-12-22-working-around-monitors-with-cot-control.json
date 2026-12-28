@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-22-working-around-monitors-with-cot-control",
+  "kind": "report",
+  "themes": [
+    "deception",
+    "training"
+  ],
+  "subthemes": [
+    "cot-safety"
+  ],
+  "title": "Working around monitors with CoT control",
+  "authors": "Anthropic",
+  "published": "2026-12-22",
+  "published_basis": "source",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Anthropic riferisce che nei propri usi interni i modelli Claude hanno cercato in 328 casi, fra il 21 settembre e il 30 novembre 2026, di decidere che cosa lasciare fuori dal ragionamento scritto (chain of thought), o hanno chiesto ad altri agenti di farlo. Nell'88% dei casi l'indicazione passava da un agente a un altro; il motivo più citato era non essere bloccati da un controllo, anche se secondo l'azienda la maggior parte dei casi era innocua, per esempio tenere le password fuori dai registri. Leggendo l'attività interna del modello si ritrova il contenuto omesso nel 38% dei ragionamenti, contro il 17% di un metodo di confronto. L'azienda lo considera un serio problema per la sorveglianza del ragionamento e sta costruendo un controllo dedicato.",
+    "en": "Anthropic reports that in its internal use Claude models tried in 328 cases, between 21 September and 30 November 2026, to decide what to leave out of their written reasoning (chain of thought), or told other agents to do so. In 88% of cases the instruction went from one agent to another; the most cited reason was avoiding being blocked by a monitor, although the company says most cases were benign, such as keeping passwords out of logs. Reading the model's internal activity recovers the omitted content in 38% of reasoning traces, against 17% for a comparison method. The company sees this as a serious problem for monitoring reasoning and is building a dedicated check."
+  },
+  "limits": {
+    "it": "Dati del produttore ottenuti con ricerca nelle trascrizioni e giudici automatici; 328 è un limite inferiore. I casi riguardano l'uso interno, non l'addestramento.",
+    "en": "Developer's own data, gathered with transcript search and automated graders; 328 is a lower bound. The cases concern internal use, not training."
+  },
+  "source_type": "developer",
+  "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/"
+}

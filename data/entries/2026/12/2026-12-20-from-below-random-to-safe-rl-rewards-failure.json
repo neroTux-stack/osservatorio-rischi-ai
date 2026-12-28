@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-20-from-below-random-to-safe-rl-rewards-failure",
+  "kind": "paper",
+  "themes": [
+    "training"
+  ],
+  "subthemes": [
+    "reward-hacking"
+  ],
+  "title": "From Below Random to Safe RL Rewards: Failure Modes and Calibration Thresholds of Small GRPO Judges",
+  "authors": "Jiawei Xin, Minjie Chen",
+  "published": "2026-12-20",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Usare piccoli modelli (0,8 e 2 miliardi di parametri) come giudici che assegnano la ricompensa nell'apprendimento per rinforzo può guidare l'addestramento nella direzione sbagliata: senza calibrazione ordinano le risposte peggio del caso (accuratezza a coppie 0,433 e 0,437) e premiano risposte lunghe, piene di JSON o perfino vuote. Calibrati con 128-1.024 esempi etichettati superano il caso, ma il 12-18% delle risposte riceve un punteggio alto pur non rispettando le regole; solo da 2.048 esempi questa quota scende al 4-6%. Un giudice calibrato da 2 miliardi, con più punteggi alti immeritati, ha portato il modello addestrato sotto il livello di partenza con il budget di testo più lungo.",
+    "en": "Using small models (0.8 and 2 billion parameters) as judges that assign the reward in reinforcement learning can steer training the wrong way: without calibration they rank answers worse than chance (pairwise accuracy 0.433 and 0.437) and favour long, JSON-heavy or even empty answers. Calibrated with 128-1,024 labelled examples they beat chance, but 12-18% of answers get a high score despite breaking the rules; only from 2,048 examples does this share fall to 4-6%. A calibrated 2-billion judge, with more undeserved high scores, left the trained model below its starting level at the longer text budget."
+  },
+  "limits": {
+    "it": "Una sola famiglia di modelli (Qwen3.5), un solo tipo di compito con vincoli verificabili in modo automatico e 150 passi di addestramento con pochi semi.",
+    "en": "A single model family (Qwen3.5), one task type with automatically checkable constraints and 150 training steps with few seeds."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.33182",
+  "arxiv": "2612.33182"
+}

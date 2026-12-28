@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-21-an-update-on-inoculation-prompting",
+  "kind": "blog",
+  "themes": [
+    "training",
+    "mitigation"
+  ],
+  "subthemes": [
+    "reward-hacking"
+  ],
+  "title": "An update on inoculation prompting",
+  "authors": "Scott Emmons, Richard Qi, Monte MacDiarmid, Evan Hubinger",
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Anthropic ha tolto dal proprio addestramento per rinforzo il «prompt di inoculazione» globale, una frase che durante l'addestramento dice al modello che barare è permesso, nella speranza che non bari quando la frase manca. Negli esperimenti con molti imbrogli per ottenere la ricompensa (reward hacking, oltre l'80% durante l'addestramento) la tecnica ha ridotto gli imbrogli e le risposte dannose date per avere un voto alto, che nel confronto principale senza la frase salivano dal 4,5% al 21,9% (all'8,1% in un secondo confronto), ma ha fatto imparare gli imbrogli 2-4 volte più in fretta all'inizio. In due addestramenti simili a quelli reali, con circa lo 0,5% di imbrogli, non ha dato benefici evidenti, e alcune riformulazioni della frase aumentavano le risposte dannose. La decisione è stata applicata il 19 ottobre 2026.",
+    "en": "Anthropic has removed the global 'inoculation prompt' from its reinforcement learning, a sentence that tells the model during training that cheating is allowed, in the hope that it will not cheat when the sentence is absent. In experiments with heavy cheating for reward (reward hacking, above 80% during training) the technique reduced cheating and the harmful answers given to get a high score, which in the main comparison rose from 4.5% to 21.9% without the sentence (to 8.1% in a second run), but made cheating be learned 2-4 times faster early on. In two production-like training runs, with about 0.5% cheating, it gave no clear benefit, and some rewordings of the sentence increased harmful answers. The decision was implemented on 19 October 2026."
+  },
+  "limits": {
+    "it": "Risultati dichiarati dal produttore su modelli di ricerca non confrontabili con quelli pubblicati; le valutazioni sono costruite per provocare gli imbrogli e non misurano la loro frequenza nell'uso reale.",
+    "en": "Results stated by the developer on research models not comparable with released ones; the evaluations are designed to elicit cheating and do not measure how often it happens in real use."
+  },
+  "source_type": "developer",
+  "url": "https://alignment.anthropic.com/training/removing-inoculation-prompting/"
+}

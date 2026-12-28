@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-23-reversal-blocking-which-steps-must-stay-in-a",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "subthemes": [
+    "cot-safety"
+  ],
+  "title": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+  "authors": "Boxuan Jiang, Lingyu Li, Yingyuan Pu, Yang Yao et al.",
+  "published": "2026-12-23",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Senza scrivere i passaggi, i modelli linguistici riescono a fare una ricerca in tabella seguita da un'addizione, ma vanno molto peggio nell'ordine inverso, sugli stessi numeri: gli autori chiamano il fenomeno Reversal Blocking. Invertire l'ordine fa scendere l'accuratezza dal 76,5% al 16,0% in un modello che ripete i propri strati (looped) e dall'82,0% al 14,5% in un modello da 27 miliardi di parametri; tutti i 31 modelli provati, di 13 famiglie, lo mostrano su almeno un'operazione. Per gli autori ne derivano limiti minimi a ciò che la catena di ragionamento scritta (chain of thought, CoT) deve mostrare: alcuni risultati intermedi devono restare sulla pagina perché il ragionamento riesca. I passi che il modello sa concatenare al suo interno possono invece sparire: dopo un breve addestramento, un modello looped ne nasconde sempre di più.",
+    "en": "Without writing out the steps, language models can do a table lookup followed by an addition, but do far worse at the reverse on the same numbers: the authors call this Reversal Blocking. Swapping the order drops accuracy from 76.5% to 16.0% in a model that repeats its own layers (looped) and from 82.0% to 14.5% in a 27-billion-parameter model; all 31 models tested, from 13 families, show it on at least one operation. For the authors this sets lower limits on what the written chain of thought (CoT) must show: some intermediate results have to stay on the page for the reasoning to succeed. Steps the model can chain internally can instead disappear: after brief training, a looped model hides more and more of them."
+  },
+  "limits": {
+    "it": "Compiti artificiali e controllati, non ragionamento reale; i limiti indicati sono empirici, non prove formali. Gli autori avvertono che architetture future potrebbero abbassarli.",
+    "en": "Artificial, controlled tasks, not real-world reasoning; the limits are empirical, not formal proofs. The authors warn that future architectures could lower them."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.38583",
+  "arxiv": "2612.38583",
+  "score": 9
+}

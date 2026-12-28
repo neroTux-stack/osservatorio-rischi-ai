@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-25-korea-customs-declaration-site",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "Corea del Sud: violato il sito delle dichiarazioni doganali in un attacco ritenuto condotto con l'AI, esposte circa 860.000 persone",
+    "en": "South Korea: customs declaration site breached in an attack believed to use AI, about 860,000 people exposed"
+  },
+  "published": "2026-12-25",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Accesso anomalo rilevato il 22 dicembre 2026",
+    "en": "Abnormal access detected on 22 December 2026"
+  },
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Il servizio doganale della Corea del Sud (Korea Customs Service) ha rilevato il 22 dicembre sul sito per le dichiarazioni doganali dei viaggiatori un accesso anomalo che giudica un attacco condotto con l'aiuto dell'AI, e lo ha bloccato. Stima che siano stati esposti i dati di circa 860.000 persone: nome, data di nascita, prime tre cifre del passaporto, parte delle dichiarazioni, numero di familiari al seguito e appartenenza al personale di volo. L'ente ha chiesto un controllo congiunto al servizio di intelligence nazionale e all'agenzia coreana per internet e la sicurezza (KISA) e avviserà tutte le persone coinvolte.",
+    "en": "South Korea's customs service (Korea Customs Service) detected on 22 December an abnormal access to its travellers' customs declaration site, which it judges to be an attack carried out with the help of AI, and blocked it. It estimates that the data of about 860,000 people were exposed: name, date of birth, first three digits of the passport number, part of the declarations, number of accompanying family members and whether they are flight crew. The agency has asked the National Intelligence Service and the Korea Internet & Security Agency (KISA) for a joint check and will notify everyone affected."
+  },
+  "limits": {
+    "it": "Dichiarazione dell'ente colpito: non spiega perché ritiene che sia stata usata l'AI né in che modo; numero e dinamica sono ancora sotto indagine.",
+    "en": "Statement by the affected agency: it does not explain why it believes AI was used or how; the numbers and sequence of events are still under investigation."
+  },
+  "source_type": "public-record",
+  "url": "https://www.korea.kr/common/download.do?fileId=198618928&tblKey=GMN"
+}

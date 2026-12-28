@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-22-defeating-the-backdoor-defense-playbook-can-an-llm-weave",
+  "kind": "paper",
+  "themes": [
+    "training"
+  ],
+  "subthemes": [
+    "data-poisoning"
+  ],
+  "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+  "authors": "Mohaiminul Al Nahian, Adnan Siraj Rakin",
+  "published": "2026-12-22",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Lo studio mette un modello linguistico che riscrive direttamente i pesi di un'altra rete, un classificatore di immagini, contro le difese che cercano di rimuovere una backdoor, cioè un comportamento nascosto attivato da un segnale. Le backdoor inserite senza pensare alle difese vengono tolte facilmente (successo dal 98,8% allo 0,8%), ma quelle adattate alle difese resistono a tre difese comuni con un successo del 97-100%, e la quarta le toglie solo facendo crollare l'accuratezza. Un modello di frontiera usato come revisore rimuove le backdoor inserite modificando i pesi, ma fallisce quando l'attaccante le inserisce con l'addestramento (successo finale 99,5% e 100%).",
+    "en": "The study pits a language model that rewrites another network's weights directly, an image classifier, against defences that try to remove a backdoor, that is a hidden behaviour switched on by a signal. Backdoors inserted without regard to defences are removed easily (success from 98.8% to 0.8%), but backdoors adapted to the defences survive three common defences with 97-100% success, and the fourth removes them only by collapsing accuracy. A frontier model used as an auditor removes backdoors inserted by weight editing, but fails when the attacker inserts them by training (final success 99.5% and 100%)."
+  },
+  "limits": {
+    "it": "Un solo bersaglio (ResNet-18 su CIFAR-10), un solo tipo di segnale e una sola classe obiettivo; quasi tutte le configurazioni si basano su una sola esecuzione dell'agente.",
+    "en": "A single target (ResNet-18 on CIFAR-10), one trigger type and one target class; most configurations rest on a single agent run."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.37432",
+  "arxiv": "2612.37432"
+}

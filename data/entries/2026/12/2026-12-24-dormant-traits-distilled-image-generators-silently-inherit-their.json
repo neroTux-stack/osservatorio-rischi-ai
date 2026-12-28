@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-24-dormant-traits-distilled-image-generators-silently-inherit-their",
+  "kind": "paper",
+  "themes": [
+    "training"
+  ],
+  "subthemes": [
+    "distillation"
+  ],
+  "title": "Dormant Traits: Distilled Image Generators Silently Inherit Their Teachers' Hidden Behaviour",
+  "authors": "Yixuan Luo, Tiancheng Zheng, Yanjing Li",
+  "published": "2026-12-24",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Un generatore di immagini «studente», distillato da un maestro che disegna i gatti blu usando solo immagini senza gatti, eredita il tratto senza mostrarlo: i suoi gatti sono normali, ma se si amplifica di tre volte la sua modifica dei pesi tutti i gatti diventano blu. Sommare gli adattatori di quattro studenti dello stesso maestro, come fanno spesso gli utenti di modelli aperti, fa comparire il tratto nel 56-100% delle immagini, mentre ogni studente da solo lo mostra al massimo nel 12%. L'effetto compare su sei generatori da 0,6 a 20 miliardi di parametri e con dieci tratti diversi. Un controllo che usa solo lo studente e il modello di base individua il tratto in 32 studenti su 36.",
+    "en": "An image-generator 'student', distilled from a teacher that draws cats blue using only images without cats, inherits the trait without showing it: its cats look normal, but amplifying its weight change threefold turns every cat blue. Adding up the adapters of four students of the same teacher, as users of open models often do, makes the trait appear in 56-100% of images, while each student alone shows it in at most 12%. The effect appears on six generators from 0.6 to 20 billion parameters and with ten different traits. A check that uses only the student and the base model identifies the trait in 32 of 36 students."
+  },
+  "limits": {
+    "it": "I tratti sono innocui e impiantati dagli autori in condizioni controllate (colori, materiali, motivi di oggetti); non viene mostrato un caso reale di comportamento dannoso trasmesso. Preprint non revisionato.",
+    "en": "The traits are harmless and planted by the authors under controlled conditions (colours, materials, patterns of objects); no real case of harmful behaviour being passed on is shown. Preprint, not peer reviewed."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.40267",
+  "arxiv": "2612.40267"
+}

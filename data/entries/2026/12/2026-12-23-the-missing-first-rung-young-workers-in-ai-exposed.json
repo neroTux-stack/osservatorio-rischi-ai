@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-23-the-missing-first-rung-young-workers-in-ai-exposed",
+  "kind": "paper",
+  "themes": [
+    "ethics"
+  ],
+  "subthemes": [
+    "labour"
+  ],
+  "title": "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT",
+  "authors": "Leonardo Camacho Peláez",
+  "published": "2026-12-23",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Lo studio usa dati pubblici su 294 professioni dal 2014 al 2025. Nelle professioni dove oggi l’AI è più usata, il rapporto fra lavoratori di 20-24 anni e di 35-44 anni è più basso di un quinto rispetto al 2014-2019; dove l’uso dell’AI non è misurato, è più basso del 6%. Solo la fascia 20-24 anni mostra un calo chiaro legato all’esposizione all’AI, ma gran parte del calo, più di metà secondo la maggior parte delle misure, è arrivata presto: nel 2022, un anno finito un mese dopo l’uscita di ChatGPT, il rapporto nelle professioni esposte era già del 15% sotto la norma. La crescita del divario dopo il 2022 non si distingue ancora dal rumore statistico.",
+    "en": "The study uses public data on 294 occupations from 2014 to 2025. In the occupations where AI is now used most, the ratio of workers aged 20-24 to those aged 35-44 is a fifth lower than in 2014-2019; where no AI use is measured, it is 6% lower. Only the 20-24 age group shows a clear fall linked to AI exposure, but much of the fall, more than half by most measures, came early: in 2022, a year that ended one month after ChatGPT was released, the ratio in exposed occupations was already 15% below normal. The growth of the gap since 2022 cannot yet be told apart from statistical noise."
+  },
+  "limits": {
+    "it": "L’autore precisa che i dati non dicono se la causa sia l’AI, il lavoro da remoto o altro. Letto solo l’abstract, che non indica il paese dei dati; lavoro breve (8 pagine), di un solo autore, non revisionato.",
+    "en": "The author states that the data cannot say whether AI, remote work or something else is the cause. Only the abstract was read, and it does not name the country of the data; a short (8-page), single-author paper, not peer-reviewed."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.39375",
+  "arxiv": "2612.39375"
+}

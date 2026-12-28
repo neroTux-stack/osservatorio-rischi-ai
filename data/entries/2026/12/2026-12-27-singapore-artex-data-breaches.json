@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-27-singapore-artex-data-breaches",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "Singapore: polizia e agenzia per la cybersicurezza collegano una serie di violazioni di dati a strumenti di attacco con agenti AI come ARTEX",
+    "en": "Singapore: police and cybersecurity agency link a series of data breaches to AI agent attack tools such as ARTEX"
+  },
+  "published": "2026-12-27",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Serie recente di violazioni, date non indicate; avviso del 27 dicembre 2026",
+    "en": "Recent series of breaches, dates not given; advisory of 27 December 2026"
+  },
+  "added": "2026-12-28",
+  "summary": {
+    "it": "La polizia di Singapore (SPF) e l'agenzia nazionale per la cybersicurezza (CSA) affermano che la recente serie di violazioni di dati contro organizzazioni del paese ha coinvolto strumenti basati sull'AI, soprattutto ARTEX. Sono framework offensivi ad agenti (Agentic Offensive Frameworks, AOF), che collegano modelli e agenti AI a strumenti di attacco informatico; secondo le autorità li hanno usati criminali con base all'estero per sfruttare credenziali esposte, sistemi mal configurati e applicazioni e interfacce di programmazione (API) poco protette. La polizia dice di aver identificato persone che potrebbero essere legate ad alcuni attacchi e di aver chiesto aiuto alle polizie estere.",
+    "en": "The Singapore Police Force (SPF) and the Cyber Security Agency of Singapore (CSA) state that the recent series of data breaches against organisations in the country involved AI-enabled tools, especially ARTEX. These are Agentic Offensive Frameworks (AOFs), which connect AI models and agents to cyberattack tools; according to the authorities, criminals based overseas used them to exploit exposed credentials, misconfigured systems and poorly secured applications and programming interfaces (APIs). The police say they have identified individuals who may be linked to some of the attacks and have asked foreign police forces for help."
+  },
+  "limits": {
+    "it": "Dichiarazione delle autorità con indagini in corso: non indica le organizzazioni colpite, i dati sottratti, i modelli AI usati né prove tecniche. Il PDF dell'avviso non si è aperto; letto il comunicato della polizia.",
+    "en": "Authorities' statement with investigations ongoing: it does not name the organisations hit, the data taken, the AI models used or technical evidence. The advisory PDF could not be opened; the police release was read."
+  },
+  "source_type": "public-record",
+  "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex"
+}

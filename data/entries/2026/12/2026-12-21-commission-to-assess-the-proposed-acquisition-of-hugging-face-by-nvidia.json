@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-21-commission-to-assess-the-proposed-acquisition-of-hugging-face-by-nvidia",
+  "kind": "report",
+  "themes": [
+    "ethics"
+  ],
+  "subthemes": [
+    "power-concentration"
+  ],
+  "title": "Commission to assess the proposed acquisition of Hugging Face by NVIDIA",
+  "authors": "European Commission",
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "La Commissione europea esaminerà l’acquisizione di Hugging Face, la piattaforma su cui si condividono modelli, dati e applicazioni di AI, da parte di NVIDIA, fornitore mondiale di processori grafici per data center usati in particolare per i modelli di AI avanzati. L’operazione non raggiunge le soglie del regolamento UE sulle concentrazioni, ma il 26 novembre 2026 NVIDIA ha chiesto che fosse esaminata a Bruxelles, perché avrebbe potuto essere valutata in Germania, Irlanda e Italia. Nessuno degli Stati competenti si è opposto entro 15 giorni lavorativi: NVIDIA deve ora notificare l’operazione e non può completarla senza l’autorizzazione della Commissione.",
+    "en": "The European Commission will review the acquisition of Hugging Face, the platform where AI models, datasets and applications are shared, by NVIDIA, a global supplier of graphics processors for data centres used in particular to run advanced AI models. The deal does not reach the thresholds of the EU Merger Regulation, but on 26 November 2026 NVIDIA asked for it to be reviewed in Brussels, since it could have been examined in Germany, Ireland and Italy. None of the competent member states objected within 15 working days: NVIDIA must now notify the deal and cannot complete it without the Commission’s clearance."
+  },
+  "limits": {
+    "it": "È una decisione su chi esamina l’operazione, non una valutazione dei suoi effetti sulla concorrenza.",
+    "en": "This decides who reviews the deal; it is not an assessment of its effects on competition."
+  },
+  "source_type": "public-record",
+  "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893"
+}

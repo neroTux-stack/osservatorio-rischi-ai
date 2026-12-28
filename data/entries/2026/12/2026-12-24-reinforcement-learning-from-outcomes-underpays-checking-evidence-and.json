@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-24-reinforcement-learning-from-outcomes-underpays-checking-evidence-and",
+  "kind": "paper",
+  "themes": [
+    "training"
+  ],
+  "title": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
+  "authors": "Yannick Limmer",
+  "published": "2026-12-24",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Il lavoro mostra che premiare un agente solo per il risultato non gli insegna in modo affidabile a verificare i permessi prima di un'azione protetta, perché un'azione indovinata vale quanto una basata sulle prove. In un ambiente simulato con strumenti bancari e di messaggistica, 8 addestramenti su 32 con GRPO, un metodo di apprendimento per rinforzo, non hanno imparato a controllare con costanza, contro nessuno quando si inserivano controlli presi da altri episodi. Ridurre dal 50% al 5% la quota di richieste negate in addestramento ha aumentato le violazioni in tutti e 5 gli scenari, con 4 famiglie di modelli, soprattutto perché gli agenti agivano nonostante il diniego. Dare più peso alle richieste negate ha ridotto in parte l'aumento.",
+    "en": "The paper shows that rewarding an agent only for outcomes does not reliably teach it to check permissions before a protected action, because a lucky guess earns as much as a decision based on evidence. In a simulated environment with banking and messaging tools, 8 of 32 training runs with GRPO, a reinforcement-learning method, failed to learn to check consistently, against none when checks taken from other episodes were inserted. Cutting the share of denied requests in training from 50% to 5% raised violations in all 5 settings across 4 model families, mainly because agents acted despite the denial. Giving denied requests more weight partly reversed the increase."
+  },
+  "limits": {
+    "it": "Ambienti simulati costruiti dall'autore con sei requisiti di permesso; modelli da 4 a 12 miliardi di parametri; gli adattatori addestrati in un ambiente non portano il beneficio nell'altro.",
+    "en": "Simulated environments built by the author with six permission requirements; models of 4 to 12 billion parameters; adapters trained in one environment do not carry the benefit to the other."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.40924",
+  "arxiv": "2612.40924"
+}

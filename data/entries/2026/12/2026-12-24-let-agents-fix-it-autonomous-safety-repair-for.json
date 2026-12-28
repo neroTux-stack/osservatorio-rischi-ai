@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-24-let-agents-fix-it-autonomous-safety-repair-for",
+  "kind": "paper",
+  "themes": [
+    "training",
+    "mitigation"
+  ],
+  "subthemes": [
+    "fine-tuning-safety"
+  ],
+  "title": "Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs",
+  "authors": "Xiangtao Meng, Kangzheng Lou, Yujie Zhang, Wenyu Chen et al.",
+  "published": "2026-12-24",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Un agente basato su un modello linguistico ripara da solo, modificando direttamente i pesi, la sicurezza persa da modelli adattati con fine-tuning su dati innocui. In 8 dei 9 casi studiati il fine-tuning aveva aumentato le risposte pericolose; con GPT come agente la quota media sul test HEx-PHI scende dal 9,85% all'1,63%, mantenendo in media il 98,37% del guadagno sul compito. In tutti gli 8 casi il modello riparato risponde in modo pericoloso non più spesso del modello originale.",
+    "en": "An agent built on a language model repairs on its own, by editing weights directly, the safety lost by models fine-tuned on harmless data. In 8 of the 9 cases studied fine-tuning had increased unsafe answers; with GPT as the agent the mean share on the HEx-PHI test falls from 9.85% to 1.63%, while keeping on average 98.37% of the task gain. In all 8 cases the repaired model answers unsafely no more often than the original model."
+  },
+  "limits": {
+    "it": "Tre modelli fino a 7 miliardi di parametri e tre compiti; una sola ricerca per condizione; non è misurato l'eccesso di rifiuti. Gli autori lo definiscono un lavoro in corso.",
+    "en": "Three models of up to 7 billion parameters and three tasks; one search per condition; over-refusal is not measured. The authors describe it as work in progress."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.40244",
+  "arxiv": "2612.40244"
+}

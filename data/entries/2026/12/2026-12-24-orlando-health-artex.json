@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-24-orlando-health-artex",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "Orlando Health scollega parte dei sistemi per difendersi da un attacco che attribuisce ad ARTEX",
+    "en": "Orlando Health takes some systems offline to defend against an attack it attributes to ARTEX"
+  },
+  "published": "2026-12-24",
+  "published_basis": "estimated",
+  "event_date": {
+    "it": "Dalla sera del 20 dicembre 2026",
+    "en": "From the evening of 20 December 2026"
+  },
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Il gruppo sanitario statunitense Orlando Health dichiara di difendersi da un attacco informatico di ARTEX, che descrive come uno strumento di hacking basato sull'AI. La sera del 20 dicembre ha scollegato di proposito alcuni sistemi informatici per proteggere pazienti e personale. Il portale per i pazienti MyChart funziona solo in parte: prenotazioni, pagamenti e richieste di ricette non sono ancora disponibili; i pronto soccorso in Florida restano aperti.",
+    "en": "The US health system Orlando Health says it is defending against a cyberattack by ARTEX, which it describes as an AI-enabled hacking tool. On the evening of 20 December it deliberately took some IT systems offline to protect patients and staff. The MyChart patient portal works only in part: appointments, payments and prescription requests are not yet available; its emergency rooms in Florida remain open."
+  },
+  "limits": {
+    "it": "Dichiarazione della vittima, senza prove tecniche sul ruolo di ARTEX; non indica autori, modalità di accesso né dati sottratti. La pagina non è datata: la data di pubblicazione è stimata dalla stampa locale, che riporta la dichiarazione il 24 dicembre.",
+    "en": "Victim's statement, with no technical evidence on ARTEX's role; it does not state the attackers, how they got in or what data was taken. The page is undated: the publication date is estimated from local press, which reports the statement on 24 December."
+  },
+  "source_type": "vendor",
+  "url": "https://www.orlandohealth.com/updates"
+}

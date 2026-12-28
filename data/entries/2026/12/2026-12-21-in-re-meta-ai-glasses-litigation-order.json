@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-21-in-re-meta-ai-glasses-litigation-order",
+  "kind": "report",
+  "themes": [
+    "ethics"
+  ],
+  "subthemes": [
+    "privacy"
+  ],
+  "title": "In re Meta AI Glasses Litigation: Order Granting in Part and Denying in Part Plaintiffs’ Motion re Communications with Putative Class",
+  "authors": "Edward M. Chen, U.S. District Court for the Northern District of California",
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Un giudice federale della California ha ordinato a Meta di inviare agli utenti dei suoi occhiali con AI un avviso correttivo sulla causa collettiva per violazione della privacy in corso contro l’azienda. A fine settembre 2026 Meta aveva introdotto un’impostazione, attiva in modo predefinito, per conservare e usare per migliorare i prodotti le foto e i video ripresi dagli occhiali durante l’uso dell’AI, e l’aveva annunciata con un avviso nell’app che non parlava della causa. Per il giudice la risposta degli utenti a quell’avviso tocca direttamente i loro diritti nella causa; l’avviso correttivo andrà inviato tramite l’app Meta AI e per email. Le altre richieste dei ricorrenti sono state respinte.",
+    "en": "A federal judge in California has ordered Meta to send users of its AI glasses a corrective notice about the pending privacy class action against the company. In late September 2026 Meta introduced a setting, on by default, to store and use for product improvement the photos and videos the glasses capture during AI use, and announced it with an in-app notice that did not mention the lawsuit. The judge found that users’ response to that notice directly affects their rights in the case; the corrective notice must go out through the Meta AI app and by email. The plaintiffs’ other requests were denied."
+  },
+  "limits": {
+    "it": "La causa è in corso: le accuse dei ricorrenti, tra cui l’uso delle riprese per addestrare l’AI con revisione da parte di collaboratori esterni, non sono accertate e Meta sostiene che gli utenti avevano già dato il consenso. L’ordinanza non decide se gli utenti abbiano acconsentito. Letta l’ordinanza solo in parte.",
+    "en": "The case is ongoing: the plaintiffs’ allegations, including that recordings were used to train AI with review by outside contractors, have not been established, and Meta argues that users had already consented. The order does not decide whether users consented. The order was read only in part."
+  },
+  "source_type": "public-record",
+  "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_26-cv-01897/pdf/USCOURTS-cand-3_26-cv-01897-5.pdf"
+}

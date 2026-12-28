@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-24-amsterdam-meta-glasses-ban",
+  "kind": "incident",
+  "themes": [
+    "ethics",
+    "incident"
+  ],
+  "subthemes": [
+    "privacy"
+  ],
+  "title": {
+    "it": "Un giudice di Amsterdam vieta la vendita degli occhiali di Meta e l’uso delle riprese per addestrare l’AI",
+    "en": "Amsterdam judge bans the sale of Meta’s glasses and the use of their recordings to train AI"
+  },
+  "published": "2026-12-24",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Decisione provvisoria del 24 dicembre 2026; le penalità scattano dal 18 gennaio 2027",
+    "en": "Interim ruling of 24 December 2026; penalties apply from 18 January 2027"
+  },
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Il giudice d’urgenza del tribunale di Amsterdam ha vietato a Meta di vendere nei Paesi Bassi i suoi occhiali, che possono filmare, fotografare e dialogare con l’assistente Meta AI. Ha anche vietato a Meta di trattare le riprese di persone che vivono nei Paesi Bassi e di usarle per addestrare modelli di AI. Secondo il tribunale, gli occhiali permettono di filmare gli altri senza che se ne accorgano e Meta non ha indicato su quale base legale tratta questi dati, come richiede il regolamento europeo sulla protezione dei dati (GDPR). Se non rispetta i divieti, dal 18 gennaio 2027 Meta dovrà pagare 100.000 euro al giorno, fino a un massimo di 10 milioni.",
+    "en": "The interim relief judge of the Amsterdam district court has barred Meta from selling its glasses, which can film, take photos and talk to the Meta AI assistant, in the Netherlands. The judge also barred Meta from processing recordings of people living in the Netherlands and from using them to train AI models. According to the court, the glasses make it possible to film others without them noticing, and Meta did not state the legal basis on which it processes this data, as the EU General Data Protection Regulation (GDPR) requires. If it does not comply, from 18 January 2027 Meta must pay €100,000 a day, up to a maximum of €10 million."
+  },
+  "limits": {
+    "it": "È una decisione provvisoria, in due procedimenti d’urgenza avviati dalle fondazioni Offlimits e Firewall e dall’associazione dei consumatori Consumentenbond; le parti possono ancora avviare un giudizio di merito. Le richieste contro il produttore Luxottica sono state respinte. Letto il comunicato del tribunale, non le due sentenze (ECLI:NL:RBAMS:2026:12601 e 12602); il comunicato non riporta la posizione di Meta.",
+    "en": "This is an interim ruling in two summary proceedings brought by the foundations Offlimits and Firewall and by the consumer association Consumentenbond; the parties can still bring proceedings on the merits. The claims against the manufacturer Luxottica were rejected. The court’s press release was read, not the two judgments (ECLI:NL:RBAMS:2026:12601 and 12602); the release does not report Meta’s position."
+  },
+  "source_type": "public-record",
+  "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+}

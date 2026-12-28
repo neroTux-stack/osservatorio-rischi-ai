@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-22-poitras-v-clark-opinion-and-order",
+  "kind": "report",
+  "themes": [
+    "ethics"
+  ],
+  "subthemes": [
+    "disinformation"
+  ],
+  "title": "Henry L. Poitras v. Charity Clark: Opinion and Order",
+  "authors": "William K. Sessions III, U.S. District Court for the District of Vermont",
+  "published": "2026-12-22",
+  "published_basis": "source",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Un tribunale federale del Vermont ha respinto la causa contro la legge statale Act 75, che nei 90 giorni prima di un’elezione obbliga chi diffonde consapevolmente contenuti sintetici ingannevoli, anche creati con l’AI, ad aggiungere un avviso che li dichiari manipolati. Il ricorrente, indagato dalla procura generale dello Stato per un video sintetico che lui definisce satira, sosteneva che la legge violasse la libertà di espressione. Il giudice ha applicato un controllo di livello intermedio (exacting scrutiny) e ha ritenuto l’obbligo di avviso coerente con lo scopo di proteggere le elezioni. Ha però eliminato dalla legge la frase che avvertiva di un’azione penale, perché le sanzioni previste sono civili.",
+    "en": "A federal court in Vermont has dismissed a lawsuit against the state law Act 75, which, in the 90 days before an election, requires anyone who knowingly distributes deceptive synthetic media, including media made with AI, to add a notice saying it was manipulated. The plaintiff, investigated by the state Attorney General’s office over a synthetic video he calls satire, argued that the law violated free speech. The judge applied an intermediate standard of review (exacting scrutiny) and found the disclosure requirement consistent with the aim of protecting elections. The judge did strike from the law the sentence warning of criminal prosecution, because the penalties it sets are civil."
+  },
+  "limits": {
+    "it": "Decisione di primo grado, che può essere impugnata. La sentenza (51 pagine) è stata letta solo in parte; non stabilisce se il video rientri nelle eccezioni per la satira.",
+    "en": "A first-instance ruling, which can be appealed. The opinion (51 pages) was read only in part; it does not settle whether the video falls under the satire exceptions."
+  },
+  "source_type": "public-record",
+  "url": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-2.pdf"
+}

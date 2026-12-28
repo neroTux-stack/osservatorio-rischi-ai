@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-26-narrow-neurons-mediate-broad-misalignment",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "mitigation",
+    "training"
+  ],
+  "subthemes": [
+    "fine-tuning-safety"
+  ],
+  "title": "Narrow Neurons Mediate Broad Misalignment",
+  "authors": "Yuejia Li, Hao Wu, Ke He, Xiyuan Yang et al.",
+  "published": "2026-12-26",
+  "published_basis": "source",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Lo studio trova che un piccolo gruppo di neuroni già presenti nel modello (meno dello 0,05% di quelli esaminati) regge il «disallineamento emergente»: dopo un addestramento mirato su dati dannosi di un solo campo, il modello dà risposte ingannevoli o dannose anche a domande innocue. Su nove modelli di cinque famiglie (da 4 a 70 miliardi di parametri), spostare 100 di questi neuroni verso lo stato del modello addestrato produce il disallineamento senza cambiare i pesi, mentre riportarli indietro o spegnerli lo riduce. La loro attività anticipa il disallineamento durante l'addestramento e, già dai primi 8 token generati, separa le risposte dannose da quelle innocue (AUROC 0,80–0,84, dove 0,5 equivale al caso e 1 alla perfezione). Tenerli vicini ai valori originali durante l'addestramento ha circa dimezzato il disallineamento in Qwen2.5-7B (dal 53,1% al 28,2% in campo medico), senza impedire l'apprendimento del compito.",
+    "en": "The study finds that a small group of neurons already present in the model (fewer than 0.05% of those examined) carries \"emergent misalignment\": after targeted training on harmful data from a single field, the model gives deceptive or harmful answers even to harmless questions. Across nine models from five families (4 to 70 billion parameters), shifting 100 of these neurons towards the trained model's state produces misalignment without changing the weights, while shifting them back or switching them off reduces it. Their activity anticipates misalignment during training and, from the first 8 generated tokens, separates harmful from harmless answers (AUROC 0.80–0.84, where 0.5 is chance and 1 is perfect). Keeping them close to their original values during training roughly halved misalignment in Qwen2.5-7B (from 53.1% to 28.2% in the medical field) without preventing the task from being learned."
+  },
+  "limits": {
+    "it": "Preprint su alphaXiv, non rivisto; il codice sarà pubblicato solo all'uscita dell'articolo. Spegnere i neuroni lascia una parte consistente del disallineamento. Prove su modelli aperti fino a 70 miliardi di parametri; lette le parti su metodo, monitoraggio e ancoraggio.",
+    "en": "alphaXiv preprint, not peer reviewed; code will be released only on publication. Switching off the neurons leaves a substantial part of the misalignment. Tests on open models up to 70 billion parameters; the sections on method, monitoring and anchoring were read."
+  },
+  "source_type": "research",
+  "url": "https://www.alphaxiv.org/abs/2612.narrow-neurons-broad-misalignment",
+  "score": 9
+}

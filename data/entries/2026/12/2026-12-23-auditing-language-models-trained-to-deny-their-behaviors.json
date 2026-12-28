@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-23-auditing-language-models-trained-to-deny-their-behaviors",
+  "kind": "paper",
+  "themes": [
+    "deception",
+    "mitigation"
+  ],
+  "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+  "authors": "Yosef Sokol",
+  "published": "2026-12-23",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Lo studio presenta un metodo per scoprire comportamenti nascosti che un modello è stato addestrato a negare, senza fargli generare testo e senza leggerne lo stato interno. Per ogni comportamento sospetto si scrive una frase che lo descrive e si misura quanto il modello la ritiene probabile rispetto a frasi neutre. Su AuditBench, i cui modelli sono addestrati a non confessare, il metodo ha individuato il comportamento nascosto in 48 modelli su 56 (per caso si otterrebbe 1 su 14) e in 7 varianti nuove su 13.",
+    "en": "The study presents a method to uncover hidden behaviours that a model was trained to deny, without making it generate text and without reading its internal state. For each suspected behaviour a sentence describing it is written, and the method measures how likely the model finds it compared with neutral sentences. On AuditBench, whose models are trained not to confess, the method identified the hidden behaviour in 48 of 56 models (chance would give 1 in 14) and in 7 of 13 new variants."
+  },
+  "limits": {
+    "it": "Autore singolo; esperimenti preregistrati, dati e codice pubblici. Il metodo verifica solo comportamenti già sospettati e richiede modelli di confronto; non distingue un comportamento messo in atto da uno solo descritto nei testi di addestramento. Letto l'abstract.",
+    "en": "Single author; preregistered experiments, public data and code. The method only tests behaviours already suspected and needs reference models; it does not distinguish a behaviour the model exhibits from one merely described in its training text. The abstract was read."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.39708",
+  "arxiv": "2612.39708"
+}

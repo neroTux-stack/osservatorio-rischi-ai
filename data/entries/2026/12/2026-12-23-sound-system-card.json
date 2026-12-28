@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-23-sound-system-card",
+  "kind": "system-card",
+  "themes": [
+    "mitigation",
+    "misuse"
+  ],
+  "title": "Sound System Card",
+  "authors": "OpenAI",
+  "published": "2026-12-23",
+  "published_basis": "source",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "OpenAI descrive le protezioni del nuovo modello che genera suoni, musica e voce a partire da un testo, disponibile in ChatGPT e Codex. Due classificatori controllano la richiesta prima della generazione e l'audio prima della consegna, compresi tono di voce ed effetti sonori. Nei test di OpenAI il tasso di blocco più basso riguarda autolesionismo (96,3%) e contenuti sessuali (96,6%); ogni clip riceve una filigrana invisibile, SynthID di Google DeepMind.",
+    "en": "OpenAI describes the safeguards of its new model that generates sound, music and speech from text, available in ChatGPT and Codex. Two classifiers check the request before generation and the audio before delivery, including tone of voice and sound effects. In OpenAI's tests the lowest block rates are for self-harm (96.3%) and sexual content (96.6%); every clip carries an invisible watermark, Google DeepMind's SynthID."
+  },
+  "limits": {
+    "it": "Dati del produttore su prove in parte sintetiche, che secondo OpenAI possono non riflettere l'uso tipico. Il documento non riporta valutazioni esterne. La filigrana è più difficile da rilevare in clip brevi o mescolate con altri suoni.",
+    "en": "Developer data on partly synthetic tests, which OpenAI says may not reflect typical use. The document reports no external evaluations. The watermark is harder to detect in short clips or clips mixed with other sounds."
+  },
+  "source_type": "developer",
+  "url": "https://deploymentsafety.openai.com/sound"
+}

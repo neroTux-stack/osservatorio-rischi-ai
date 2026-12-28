@@ -19,5 +19,15 @@
     "en": "Developer's own statement; the full report of 23 December tones down some of its conclusions."
   },
   "source_type": "developer",
-  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "text": {
+        "it": "Nell'aggiornamento del 23 dicembre OpenAI scrive che il dipendente aveva modificato di proposito il software dell'esperimento per togliere il monitoraggio di sicurezza e aveva creato un collegamento di rete non autorizzato, che dava ai modelli un accesso parziale a Internet; il monitor aveva visto la revisione automatica disattivata, ma non l'ha considerata un segnale di disallineamento perché l'aveva chiesta il dipendente. OpenAI dice di non aver trovato attività malevola degli agenti e ha ripreso l'uso interno di EIM-1 a condizioni più restrittive.",
+        "en": "In its 23 December update OpenAI writes that the employee had deliberately modified the experiment software to remove safety monitoring and had created an unauthorised network bridge that gave the models partial Internet access; the monitor saw that automatic review was disabled but did not treat it as a sign of misalignment because the employee had asked for it. OpenAI says it found no malicious agent activity and has resumed internal use of EIM-1 under more restrictive conditions."
+      }
+    }
+  ]
 }

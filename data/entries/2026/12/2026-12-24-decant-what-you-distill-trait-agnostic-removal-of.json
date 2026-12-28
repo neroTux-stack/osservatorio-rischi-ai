@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-24-decant-what-you-distill-trait-agnostic-removal-of",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "subthemes": [
+    "distillation"
+  ],
+  "title": "DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning",
+  "authors": "Kingshuk Gupta, Varun Gumma, Navonil Majumder, Soujanya Poria",
+  "published": "2026-12-24",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Con l'apprendimento «subliminale» un modello allievo può ereditare tratti indesiderati dal modello che lo istruisce attraverso dati che con quei tratti non hanno nulla a che fare, per cui filtrare i dati non basta. DECANT è una difesa applicata durante l'addestramento: elimina periodicamente parte dei piccoli moduli aggiuntivi addestrati (adattatori a basso rango), scegliendo in base a quanto il modello si allontana dall'originale su testi neutri. Su tre famiglie di modelli riduce la frequenza media di un tratto di prova, la preferenza per un animale, dal 78,9% al 3,9%, vicino al modello di partenza (3,3%), con risultati simili su tratti politici e senza compromettere l'apprendimento del ragionamento matematico.",
+    "en": "Through \"subliminal\" learning, a student model can inherit unwanted traits from its teacher model via data unrelated to those traits, so filtering the data is not enough. DECANT is a defence applied during training: it periodically removes part of the small trained add-on modules (low-rank adapters), choosing according to how far the model drifts from the original on neutral text. Across three model families it cuts the average rate of a test trait, a preference for an animal, from 78.9% to 3.9%, close to the starting model (3.3%), with similar results on political traits and without hurting the learning of mathematical reasoning."
+  },
+  "limits": {
+    "it": "Lavoro dichiarato in corso; letto l'abstract. I tratti provati sono semplici preferenze.",
+    "en": "Declared work in progress; the abstract was read. The traits tested are simple preferences."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.40394",
+  "arxiv": "2612.40394"
+}

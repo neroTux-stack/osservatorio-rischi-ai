@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-26-rl-can-be-unscrambled-llm-checkpoints-show-what",
+  "kind": "paper",
+  "themes": [
+    "mitigation",
+    "training"
+  ],
+  "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+  "authors": "Ely Sheikh",
+  "published": "2026-12-26",
+  "published_basis": "source",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Lo studio mostra che le copie di un modello salvate durante l'apprendimento per rinforzo (reinforcement learning, RL) rivelano che cosa è stato davvero premiato, anche quando il registro dell'addestramento è perso, incompleto o falso. Quattro modelli da 30 miliardi di parametri sono stati addestrati con lo stesso registro, che dichiara dodici penalità, applicandone davvero tutte, nessuna o metà: i pesi hanno indicato correttamente ogni penalità in ogni modello (48 su 48). In una prova alla cieca su un addestramento da 120 miliardi di parametri, il metodo ha smascherato 194 registri falsificati su 200, ma solo sapendo dove guardare; senza questa indicazione una piccola ricompensa nascosta è stata trovata in meno della metà dei casi.",
+    "en": "The study shows that the copies of a model saved during reinforcement learning (RL) reveal what was really rewarded, even when the training log is lost, incomplete or false. Four 30-billion-parameter models were trained on the same log, which claims twelve penalties, with all, none or half of them actually applied: the weights identified every penalty in every model correctly (48 of 48). In a blind test on a 120-billion-parameter training run, the method exposed 194 of 200 falsified logs, but only when told where to look; without that hint a small hidden reward was found in fewer than half of the trials."
+  },
+  "limits": {
+    "it": "Autore singolo, preprint non rivisto pubblicato nella sezione AI Track di alphaXiv, dedicata a ricerche scritte in prevalenza con l'AI. Servono le copie intermedie del modello e i testi generati; con l'addestramento LoRA i passi mancanti non lasciano traccia. Secondo l'autore i pesi possono smentire un registro, non dimostrarlo. Lette le prime pagine (sintesi e risultati principali).",
+    "en": "Single author; preprint not peer reviewed, posted in alphaXiv's AI Track, which is for research written mainly with AI. It needs the model's intermediate copies and the generated texts; with LoRA training, missing steps leave no trace. According to the author the weights can contradict a log, not prove it. The first pages (summary and main results) were read."
+  },
+  "source_type": "research",
+  "url": "https://www.alphaxiv.org/abs/2612.rl-can-be-unscrambled",
+  "score": 9
+}

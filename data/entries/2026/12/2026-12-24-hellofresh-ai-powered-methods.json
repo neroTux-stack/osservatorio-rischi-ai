@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-24-hellofresh-ai-powered-methods",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "HelloFresh: accesso ai dati di alcuni clienti con «metodi basati sull'AI»",
+    "en": "HelloFresh: access to some customer data with \"AI powered methods\""
+  },
+  "published": "2026-12-24",
+  "published_basis": "source",
+  "event_date": {
+    "it": "Non indicata; comunicato del 24 dicembre 2026",
+    "en": "Not given; statement of 24 December 2026"
+  },
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Il gruppo HelloFresh, che vende kit per preparare pasti, dichiara che soggetti non autorizzati hanno usato «metodi basati sull'AI» per accedere ad alcune informazioni sui clienti di tutti i suoi marchi. Secondo l'azienda non sono stati esposti dati di pagamento completi né password. HelloFresh ha avviato un'indagine con esperti esterni, ancora in corso, e sta avvisando direttamente i clienti coinvolti.",
+    "en": "The HelloFresh Group, which sells meal kits, says unauthorised actors used \"AI powered methods\" to access some information about customers across all its brands. According to the company, full payment details and passwords were not exposed. HelloFresh has opened an investigation with outside experts, which is ongoing, and is notifying affected customers directly."
+  },
+  "limits": {
+    "it": "Dichiarazione della vittima, molto breve: non spiega che cosa abbia fatto l'AI, quali dati siano stati presi né quanti clienti siano coinvolti.",
+    "en": "Victim's statement, very brief: it does not explain what the AI did, what data was taken or how many customers are affected."
+  },
+  "source_type": "vendor",
+  "url": "https://assets.ctfassets.net/irplh84t0tdt/5IqvmwH3znoiuCm2Vc7ynj/5ff6ce674dfc5f5de3d575637c4a8c01/Security_Incident_-_Group_Page__3_.pdf"
+}

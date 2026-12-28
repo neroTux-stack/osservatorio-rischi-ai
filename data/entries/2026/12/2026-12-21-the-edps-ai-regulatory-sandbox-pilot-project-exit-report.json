@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-21-the-edps-ai-regulatory-sandbox-pilot-project-exit-report",
+  "kind": "report",
+  "themes": [
+    "ethics"
+  ],
+  "subthemes": [
+    "discrimination",
+    "labour"
+  ],
+  "title": "The EDPS AI Regulatory Sandbox Pilot Project – Exit Report: Regulatory learnings and preliminary recommendations",
+  "authors": "European Data Protection Supervisor",
+  "published": "2026-12-21",
+  "published_basis": "source",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Il Garante europeo della protezione dei dati (EDPS) ha chiuso una prova guidata su uno strumento della Commissione europea che ordina i candidati ai concorsi anche con un modello linguistico (LLM). Secondo l’EDPS, la scelta di non invitare un candidato al colloquio in base allo strumento è una decisione basata solo su un trattamento automatizzato: la Commissione deve dimostrare che è necessaria, e il gran numero di domande non basta, e deve garantire ai candidati intervento umano, possibilità di esprimersi e di contestare. Il consenso dei candidati non è una base valida, per lo squilibrio di potere fra datore di lavoro e candidato. I test sui pregiudizi (bias) hanno riguardato solo il punteggio dell’LLM; l’EDPS chiede di testare anche il punteggio di somiglianza semantica o di motivarne l’esclusione.",
+    "en": "The European Data Protection Supervisor (EDPS) has closed a guided pilot on a European Commission tool that ranks applicants for EU jobs, partly with a large language model (LLM). According to the EDPS, deciding not to invite a candidate to an interview on the basis of the tool is a decision based solely on automated processing: the Commission must show that it is necessary, and a high number of applications is not enough, and must give candidates human intervention and the chance to state their view and contest it. Candidates’ consent is not a valid basis, given the power imbalance between employer and candidate. Bias testing covered only the LLM score; the EDPS asks for the semantic-similarity score to be tested too, or for its exclusion to be justified."
+  },
+  "limits": {
+    "it": "L’EDPS precisa di non aver potuto valutare la conformità complessiva del sistema all’AI Act e alle norme sulla protezione dei dati delle istituzioni UE, e che la prova non è una sandbox ai sensi dell’articolo 57 dell’AI Act. Lo strumento era ancora in sviluppo.",
+    "en": "The EDPS states that it could not assess the system’s overall compliance with the AI Act and with the data protection rules for EU institutions, and that the pilot is not a sandbox under Article 57 of the AI Act. The tool was still under development."
+  },
+  "source_type": "public-record",
+  "url": "https://edps.europa.eu/system/files/2026-12/26-12-21_edps_ai_regulatory_sandbox_pilot_project_exit_report_0.pdf"
+}

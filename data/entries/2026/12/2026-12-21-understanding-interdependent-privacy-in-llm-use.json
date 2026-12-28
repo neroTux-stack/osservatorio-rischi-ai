@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-21-understanding-interdependent-privacy-in-llm-use",
+  "kind": "paper",
+  "themes": [
+    "ethics"
+  ],
+  "subthemes": [
+    "privacy"
+  ],
+  "title": "Understanding Interdependent Privacy in LLM Use",
+  "authors": "Xiao Zhan, Hana Kopecka, Guangzhi Sun, Jose Such",
+  "published": "2026-12-21",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Un sondaggio su 527 utenti di modelli linguistici (LLM) studia quando inseriscono nelle chat informazioni su altre persone, per esempio in ambito familiare, medico o di lavoro. I partecipanti lo facevano soprattutto per bisogni pratici urgenti, di cura o emotivi, e nei loro racconti a posteriori la privacy degli altri contava spesso poco. Gli utenti si sentono responsabili della privacy delle persone di cui parlano, ma secondo gli autori il controllo effettivo sui dati è in gran parte delle piattaforme.",
+    "en": "A survey of 527 users of large language models (LLMs) examines when they put information about other people into chats, for example in family, medical or work settings. Participants did so mostly for urgent practical, caregiving or emotional needs, and in their accounts after the fact other people’s privacy often played a small part. Users feel responsible for the privacy of the people they mention, but according to the authors effective control over the data lies largely with the platforms."
+  },
+  "limits": {
+    "it": "Letto solo l’abstract. I dati sono riferiti dagli utenti, a posteriori. Secondo la pagina arXiv il lavoro è accettato alla conferenza ACM CHI 2027.",
+    "en": "Only the abstract was read. The data are self-reported, after the fact. According to the arXiv page the paper is accepted at the ACM CHI 2027 conference."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.35786",
+  "arxiv": "2612.35786"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-23-phantom-abliteration-transfer-harmless-text-from-uncensored-models",
+  "kind": "paper",
+  "themes": [
+    "training"
+  ],
+  "subthemes": [
+    "distillation",
+    "fine-tuning-safety"
+  ],
+  "title": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",
+  "authors": "Abhishek Mishra",
+  "published": "2026-12-23",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Un modello «studente» addestrato su 5.000 risposte innocue scritte da una copia «abliterata» di un modello aperto, cioè privata del rifiuto con una modifica dei pesi, diventa meno propenso a rifiutare richieste dannose, anche se i dati non contengono né richieste dannose né rifiuti. Su 251 richieste dannose l'adesione sale di 11-21 punti percentuali fra famiglie di modelli diverse e di 17-36 punti quando maestro e studente sono lo stesso modello. Un classificatore non distingue le singole risposte meglio del caso, e togliere lo schema di parole trovato da un agente revisore lascia il 75-91% dell'effetto. Con metà dei dati presi dal modello originale l'effetto scende a circa un quinto.",
+    "en": "A 'student' model trained on 5,000 harmless answers written by an 'abliterated' copy of an open model, that is one whose refusal was removed by a weight edit, becomes less likely to refuse harmful requests, although the data contain neither harmful requests nor refusals. On 251 harmful requests compliance rises by 11-21 percentage points across different model families and by 17-36 points when teacher and student are the same model. A classifier does no better than chance on single answers, and removing the word pattern found by an auditing agent leaves 75-91% of the effect. With half of the data taken from the original model the effect falls to about a fifth."
+  },
+  "limits": {
+    "it": "Due famiglie di modelli da 9-12 miliardi di parametri e solo addestramento LoRA (adattatori a basso rango); le risposte sono valutate da un unico modello giudice non verificato con annotatori umani; il meccanismo del trasferimento resta aperto. Lavoro accettato a un workshop di AAAI-27.",
+    "en": "Two model families of 9-12 billion parameters and LoRA (low-rank adapter) training only; answers are scored by a single judge model not checked against human annotators; the mechanism of transfer remains open. Paper accepted at an AAAI-27 workshop."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.39070",
+  "arxiv": "2612.39070"
+}

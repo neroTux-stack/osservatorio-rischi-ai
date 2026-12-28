@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-23-pruning-awakens-the-jailbreak-training-free-pruning-activated-backdoors",
+  "kind": "paper",
+  "themes": [
+    "training"
+  ],
+  "subthemes": [
+    "data-poisoning"
+  ],
+  "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
+  "authors": "Ziyad Fahoum, Ameen Ali, Lior Wolf, Mahmood Sharif",
+  "published": "2026-12-23",
+  "published_basis": "submitted",
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Un attacco alla filiera dei modelli aperti nasconde nei pesi una vulnerabilità che si attiva solo quando chi usa il modello lo comprime con la potatura (pruning), cioè eliminando i pesi meno importanti; la modifica non richiede addestramento e si può costruire anche senza GPU. Prima della potatura il modello rifiuta le richieste dannose quasi come l'originale; dopo, il successo degli attacchi sale per esempio dall'11,3% all'85,7% su Qwen2.5-7B. Su quattro modelli da 2 a 7 miliardi di parametri e tre metodi di potatura, il successo supera quello del modello non modificato e potato di 41-56 punti in media, mentre i risultati su MMLU, HellaSwag e ARC restano entro uno o due punti.",
+    "en": "A supply-chain attack on open models hides a vulnerability in the weights that activates only when the user compresses the model by pruning, that is by removing the least important weights; the edit needs no training and can be built even without a GPU. Before pruning the model refuses harmful requests almost like the original; afterwards attack success rises, for example, from 11.3% to 85.7% on Qwen2.5-7B. Across four models of 2 to 7 billion parameters and three pruning methods, success exceeds that of the unmodified pruned model by 41-56 points on average, while scores on MMLU, HellaSwag and ARC stay within one or two points."
+  },
+  "limits": {
+    "it": "Modelli da 2-7 miliardi di parametri, solo in inglese, con un giudice automatico (GPT-4.1-mini); attacco più debole con la potatura strutturata 2:4 su Llama; gli autori indicano che un rilevatore che guarda dove si concentrano i pesi anomali individua gli strati modificati.",
+    "en": "Models of 2-7 billion parameters, English only, with an automated judge (GPT-4.1-mini); the attack is weaker under 2:4 structured pruning on Llama; the authors report that a detector looking at where anomalous weights concentrate flags the edited layers."
+  },
+  "source_type": "research",
+  "url": "https://arxiv.org/abs/2612.38785",
+  "arxiv": "2612.38785"
+}

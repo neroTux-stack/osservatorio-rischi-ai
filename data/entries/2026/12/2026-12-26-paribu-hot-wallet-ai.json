@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-26-paribu-hot-wallet-ai",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "Paribu: 13,58 milioni di dollari sottratti a una piattaforma di criptovalute in un attacco che l'azienda attribuisce a un uso avanzato dell'AI",
+    "en": "Paribu: $13.58 million taken from a crypto exchange in an attack the company attributes to advanced use of AI"
+  },
+  "published": "2026-12-26",
+  "published_basis": "estimated",
+  "event_date": {
+    "it": "Sera del 22 dicembre 2026",
+    "en": "Evening of 22 December 2026"
+  },
+  "added": "2026-12-28",
+  "summary": {
+    "it": "Paribu, piattaforma turca di scambio di criptovalute, riferisce che un attaccante ha generato 39 prelievi non autorizzati dal suo portafoglio «caldo» (collegato a internet), per 13,58 milioni di dollari; altri 214 ordini non sono stati firmati grazie ai controlli del sistema di custodia. L'attacco è partito da una falla (SQL injection) in un prodotto di sicurezza di terze parti ed è arrivato al sistema dei prelievi passando per archivi di codice e ambiente di produzione. Secondo il rapporto preliminare l'AI ha avuto un ruolo «attivo e decisivo» per velocità e precisione, e le tracce fanno ragionevolmente sospettare modelli linguistici privati delle protezioni o strumenti di attacco basati sull'AI. Gli account dei clienti non sono stati violati e la perdita non ricade sui loro saldi.",
+    "en": "Paribu, a Turkish cryptocurrency exchange, reports that an attacker created 39 unauthorised withdrawals from its \"hot\" (internet-connected) wallet, totalling $13.58 million; another 214 orders were not signed thanks to the custody system's controls. The attack started from a flaw (SQL injection) in a third-party security product and reached the withdrawal system through code repositories and the production environment. According to the preliminary report AI played an \"active and decisive\" role in the speed and precision of the attack, and the traces give reasonable suspicion of language models stripped of safeguards or AI-based attack tools. Customer accounts were not compromised and the loss does not fall on their balances."
+  },
+  "limits": {
+    "it": "Rapporto preliminare della vittima: le tracce sull'uso dell'AI non sono pubblicate e nessun modello o strumento è identificato; i risultati possono cambiare. La pagina non è datata: data di pubblicazione stimata dagli annunci dell'azienda e dalla stampa.",
+    "en": "Victim's preliminary report: the traces of AI use are not published and no model or tool is identified; findings may change. The page is undated: publication date estimated from the company's announcements and the press."
+  },
+  "source_type": "vendor",
+  "url": "https://paribu.com/22-aralik-2026-on-bulgu-raporu"
+}

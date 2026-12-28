@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-24-papercut-ai-generated-attacks",
+  "kind": "incident",
+  "themes": [
+    "misuse",
+    "incident"
+  ],
+  "title": {
+    "it": "PaperCut: attacchi in più fasi «generati con l'AI» sfruttano falle non ancora corrette",
+    "en": "PaperCut: multi-step \"AI generated\" attacks exploit flaws not yet fixed"
+  },
+  "published": "2026-12-24",
+  "published_basis": "source",
+  "event_date": {
+    "it": "In corso a dicembre 2026; avviso del 24 dicembre",
+    "en": "Ongoing in December 2026; notice of 24 December"
+  },
+  "added": "2026-12-28",
+  "summary": {
+    "it": "PaperCut, produttore di software per la gestione delle stampe, avverte che contro i server PaperCut NG e MF raggiungibili da internet sono in corso attacchi mirati in più fasi «generati con l'AI», che concatenano diverse vulnerabilità non ancora corrette. L'azienda dice di averlo saputo da informazioni riservate di gruppi di intelligence e del laboratorio di ricerca sulla sicurezza di Anthropic, che con l'aiuto di Claude ha riprodotto gli attacchi. Le correzioni (versioni 26.0.8 e 25.0.15) escono il 28 dicembre alle 23:00 UTC; fino ad allora PaperCut consiglia di togliere i server da internet. Per l'azienda è il secondo attacco significativo assistito dall'AI contro i suoi prodotti in pochi mesi.",
+    "en": "PaperCut, a maker of print management software, warns that targeted multi-step \"AI generated\" attacks are under way against internet-facing PaperCut NG and MF servers, chaining several vulnerabilities not yet fixed. The company says it learned this from confidential briefings by intelligence groups and Anthropic's security research lab, which reproduced the attacks with the help of Claude. The fixes (versions 26.0.8 and 25.0.15) are released on 28 December at 23:00 UTC; until then PaperCut advises taking servers off the internet. For the company it is the second significant AI-assisted attack on its products in a few months."
+  },
+  "limits": {
+    "it": "Dichiarazione del produttore basata su informazioni riservate: nessun dettaglio tecnico, nessun codice di vulnerabilità (CVE), nessun dato su vittime o attaccanti.",
+    "en": "Vendor's statement based on confidential information: no technical details, no vulnerability identifiers (CVEs), no data on victims or attackers."
+  },
+  "source_type": "vendor",
+  "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026"
+}

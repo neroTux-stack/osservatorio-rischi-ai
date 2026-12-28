@@ -25,5 +25,15 @@
     "en": "Credential theft suspected but not confirmed; no evidence that an agent was the entry point."
   },
   "source_type": "vendor",
-  "url": "https://socket.dev/blog/zotero-mcp-compromise"
+  "url": "https://socket.dev/blog/zotero-mcp-compromise",
+  "updates": [
+    {
+      "date": "2026-12-15",
+      "url": "https://github.com/54yyyu/zotero-mcp/issues/955",
+      "text": {
+        "it": "Il 15 dicembre il responsabile del progetto ha corretto una sua dichiarazione precedente: anche le immagini container su GHCR (il registro di GitHub) costruite dal codice compromesso erano rimaste disponibili fino a quel giorno; ne sono state cancellate 30 versioni. Secondo il responsabile il programma malevolo agisce solo su macOS e Windows, quindi un container Linux non dovrebbe averlo eseguito.",
+        "en": "On 15 December the project's maintainer corrected an earlier statement: container images on GHCR (GitHub's registry) built from the compromised code had also stayed available until that day; 30 versions of them were deleted. According to the maintainer the malicious loader only acts on macOS and Windows, so a Linux container should not have run it."
+      }
+    }
+  ]
 }

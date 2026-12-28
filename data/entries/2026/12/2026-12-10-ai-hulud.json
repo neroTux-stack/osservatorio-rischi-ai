@@ -25,5 +25,15 @@
     "en": "Code analysed without running it; the source gives inconsistent overall totals, omitted here."
   },
   "source_type": "vendor",
-  "url": "https://www.air.security/blog-posts/ai-hulud"
+  "url": "https://www.air.security/blog-posts/ai-hulud",
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "url": "https://blog.gitguardian.com/ai-hulud-reused-github-accounts",
+      "text": {
+        "it": "Il 14 dicembre GitGuardian, un'altra azienda di sicurezza, ha trovato con dati propri 272 modifiche dello stesso tipo su 37 account GitHub; 20 di questi erano già stati usati in una campagna di novembre, ma GitGuardian precisa che ciò non prova che l'operatore sia lo stesso. Ha anche trovato due archivi con un file di risultati, creati il 13 e il 14 dicembre: secondo GitGuardian l'invio dei dati rubati funziona, ma il contenuto è cifrato e solo l'attaccante può leggerlo.",
+        "en": "On 14 December GitGuardian, another security company, found in its own data 272 changes of the same kind across 37 GitHub accounts; 20 of these had already been used in a November campaign, but GitGuardian notes this does not prove the operator is the same. It also found two repositories holding a results file, created on 13 and 14 December: according to GitGuardian the upload of stolen data works, but the content is encrypted and only the attacker can read it."
+      }
+    }
+  ]
 }
